@@ -133,7 +133,7 @@ const meFaculty: Faculty[] = [
   { id: "dr-srinivasa-k", name: "Dr.Srinivasa K", designation: "Professor", qualification: "BE,M.Tech,Ph.D", doj: "13/09/2010", image: "/__l5e/assets-v1/1d1fac01-0255-4e42-8d7c-09a9510ac37f/srinivasa.jpg", cvUrl: "https://atme.edu.in/mechanical-engineering/mechanical-faculty-profile/" },
   { id: "mr-devaraj-m-r", name: "Mr. Devaraj M R", designation: "Associate Professor", qualification: "BE,M.Tech", doj: "19/08/2022", image: "/images/me/devaraj-m-r.jpg", cvUrl: "https://atme.edu.in/mechanical-engineering/mechanical-faculty-profile/" },
   { id: "mr-rohith-s", name: "Mr.Rohith S", designation: "Assistant Professor", qualification: "BE,M.Tech", doj: "04/07/2016", image: "/images/me/rohith-s.jpg", cvUrl: "https://atme.edu.in/mechanical-engineering/mechanical-faculty-profile/" },
-  { id: "mr-chetan-s", name: "Mr. Chetan S", designation: "Assistant Professor", qualification: "BE,M.Tech,Ph.D", doj: "03/02/2023", image: "/__l5e/assets-v1/1d1fac01-0255-4e42-8d7c-09a9510ac37f/srinivasa.jpg", cvUrl: "https://atme.edu.in/mechanical-engineering/mechanical-faculty-profile/" },
+  { id: "mr-chetan-s", name: "Dr. Chetana S", designation: "Assistant Professor", qualification: "BE,M.Tech,Ph.D", doj: "03/02/2023", image: "/__l5e/assets-v1/1d1fac01-0255-4e42-8d7c-09a9510ac37f/srinivasa.jpg", cvUrl: "https://atme.edu.in/mechanical-engineering/mechanical-faculty-profile/" },
   { id: "mr-sukruth-sagar-b-p", name: "Mr.Sukruth Sagar B P", designation: "Assistant Professor", qualification: "BE,M.Tech", doj: "14/06/2024", image: "/__l5e/assets-v1/1d1fac01-0255-4e42-8d7c-09a9510ac37f/srinivasa.jpg", cvUrl: "https://atme.edu.in/mechanical-engineering/mechanical-faculty-profile/" },
 ];
 
