@@ -13832,4 +13832,173 @@ Completed Mooc courses on:
 
 - Professor`,
   },
+  "ms-bhavana-v-r": {
+    name: "Ms. Bhavana V R",
+    url: "",
+    md: `## Professional Experience
+
+- Teaching: 0 yrs
+- Research: -
+- Industry: -
+
+## Contact Details
+
+- **Email ID:** Official: [bhavanavr.cc@atme.edu.in](mailto:bhavanavr.cc@atme.edu.in)
+- **Vidwan ID:** 727779
+- **Google Scholar ID:** <https://scholar.google.co.in/citations?hl=en&user=vM8mMF6BdQMC>
+- **Scopus ID:** -
+- **Orcid ID:** <https://orcid.org/0009-0006-0174-1267>
+- **Web of Science Researcher ID:** QMR-9499-2026
+- **LinkedIn ID:** <https://www.linkedin.com/in/bhavana-v-r-88a320216>
+
+## Academic Details
+
+- **Qualification**
+- **PG** – M. Tech in Computer Science & Engineering, Vidyavardhaka College of Engineering, Mysuru, Karnataka
+- **UG** – B.E in Computer Science & Engineering, Maharaja Institute of Technology Thandavapura, Mysuru, Karnataka
+
+## Areas of Interest
+
+- Artificial Intelligence and Machine learning
+- Cloud Computing
+
+## Publication Details
+
+**National:**
+
+- -
+
+**International:**
+
+- “SquidGameandMusicSynchronization”, International Research Journal of Engineering and Technology (IRJET), Vol. 10, Issue 04, April 2023.
+- “A Comprehensive Review of Machine Learning-based Approaches for Automated Autism Spectrum Disorder Detection” was made into a technical paper & Presented in Fourth International Conference on Augmented Intelligence and Sustainable Systems (ICAISS-2026).
+- “Analysis and Detection of Autism Spectrum Disorder Using Machine Learning and Deep Learning Techniques” was made into a technical paper & Presented in Fourth International Conference on Self Sustainable Artificial Intelligence Systems (ICSSAS2026).
+
+## Membership in Professional Bodies
+
+- -
+
+## Honours/Awards/Achievements
+
+- -
+
+## FDPs/Conferences/Workshops/STTP/MOOC Certification
+
+**FDPs**
+
+- Attended 2 days FDP on “Business Mathematics and Data Analytics” Organized by the Dept of Mathematics VVCE Mysuru.
+
+**Conferences**
+
+- “SquidGameandMusicSynchronization”, International Research Journal of Engineering and Technology (IRJET), Vol. 10, Issue 04, April 2023.
+- “A Comprehensive Review of Machine Learning-based Approaches for Automated Autism Spectrum Disorder Detection” was made into a technical paper & Presented in Fourth International Conference on Augmented Intelligence and Sustainable Systems (ICAISS-2026).
+- “Analysis and Detection of Autism Spectrum Disorder Using Machine Learning and Deep Learning Techniques” was made into a technical paper & Presented in Fourth International Conference on Self Sustainable Artificial Intelligence Systems (ICSSAS2026).
+
+**Workshops**
+
+- Attended 1 day workshop on “Writing Effective Research Papaers” - organized by VVCE, Mysuru
+
+**STTP**
+
+- Attended Three-Day STTP on “Artificial Intelligence & Machine Learning” Organized by Dept. Of Computer Science & Engineering, VVCE
+
+**MOOC Certification**
+
+- Research Methodology- NPTEL
+- Introduction On Intellectual Property To Engineers And Technologies- NPTEL
+- TCSiONCareer Edge-Young Professional Issued by TCS
+- DataAnalytics and Visualization Job Simulation Issued by Forage
+- Python Certificate Issued by LinkedIn
+
+## Proposal/Funding/Project Financial Assistance
+
+- -
+
+## Patent
+
+**National:**
+
+- **Title:**
+- **Published/Granted:**
+- **Patent No:**
+
+**International:**
+
+- **Title:**
+- **Published/Granted:**
+- **Patent No:**
+
+## Roles and Responsibilities: Institute Level
+
+- -
+
+## Roles and Responsibilities: Department Level
+
+- -`,
+  },
+  "ms-drushya-dechacca-a-m": {
+    name: "Ms. Drushya Dechacca A M",
+    url: "",
+    md: `## Professional Experience
+
+- Teaching: 1 Month
+- Research:
+- Industry:
+
+## Contact Details
+
+- **Email ID:** Official: [drushyadechacca.cc@atme.edu.in](mailto:drushyadechacca.cc@atme.edu.in)
+- **Vidwan ID:** -
+- **Google Scholar ID:** -
+- **Scopus ID:** -
+- **Orcid ID:** -
+- **Web of Science Researcher ID:** -
+- **LinkedIn ID:** <https://www.linkedin.com/in/drushya-dechacca/>
+
+## Academic Details
+
+- **Qualification**
+- **PG** – M.Tech in CSE
+- **UG** - BE
+
+## Areas of Interest
+
+- Cyber Security
+- Artificial Intelligence
+- Machine Learning
+
+## Publication Details
+
+**International:**
+
+- [AuraHer-An AI Integrated Emotional And Women's Health Support System With Preventive Guidance](https://ijcrt.org/viewpaperforall.php?paper=IJCRT2605957)
+
+## FDPs/Conferences/Workshops/STTP/MOOC Certification
+
+**MOOC Certification**
+
+- Certificate of Completion Artificial intelligence by vtu.
+- Certificate of Completion: Reinforcement Learning by vtu.
+- Certificate of Completion: IPR by vtu.
+- Certificate of Completion: Design by vtu
+
+## Patent
+
+**National:**
+
+- **Title:**
+- **Published/Granted:**
+- **Patent No:**
+
+**International:**
+
+- **Title:**
+- **Published/Granted:**
+- **Patent No:**
+
+## Roles and Responsibilities: Department Level
+
+- NSS Coordinator (Dept. Cyber Security)
+- PE Coordinator (Dept. Cyber Security)`,
+  },
 };
