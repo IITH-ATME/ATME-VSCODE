@@ -34,6 +34,7 @@ const LABEL_PATTERNS: { label: string; test: RegExp }[] = [
   { label: "Orcid ID",          test: /orc(id|hid)/i },
   { label: "Web of Science",    test: /web\s*of\s*science|researcher\s*id/i },
   { label: "LinkedIn ID",       test: /linke?d?in/i },
+  { label: "Research Gate",     test: /research\s*gate/i },
 ];
 
 // Personal Email must be tested before Email ID, otherwise the generic

@@ -11,7 +11,7 @@ import { facultyPool, homeProfilePath } from "@/data/facultyRoster";
 import { mergeFaculty, parseQualificationList } from "@/data/facultyDerived";
 import { formatFacultyName } from "@/lib/facultyName";
 
-import { ArrowLeft, Mail, GraduationCap, BookOpen, Award, Globe, Linkedin, ExternalLink } from "lucide-react";
+import { ArrowLeft, Mail, GraduationCap, BookOpen, Award, Globe, Linkedin, ExternalLink, Trophy, Search } from "lucide-react";
 import { categorize } from "@/components/site/FacultyDirectory";
 import { sanitizeMarkdown } from "@/data/sanitizeMarkdown";
 import { rewritePdfUrls } from "@/data/pdfRewrite";
@@ -37,6 +37,11 @@ const scrapedMdComponents = {
 const DEPT_PROFILE_LABEL: Record<string, string> = {
   bca: "Bachelor of Computer Applications (BCA)",
 };
+
+// Profiles taken word for word from a full faculty document: keep every
+// item, repeat and heading exactly as given (no dedup or re-sorting between
+// cards) and highlight the Awards section.
+const FULL_DOCUMENT_PROFILES = new Set<string>(["dr-s-r-bhagyashree"]);
 
 const facultyIdAliases: Record<string, string> = {
   "dr-puttegowda-d": "dr-putte-gowda-d",
@@ -310,6 +315,7 @@ const CONTACT_ROWS: { key: string; label: string; icon: React.ComponentType<{ cl
   { key: "orcid",          label: "ORCID ID",           icon: Award,         match: (k) => /orc(id|hid)/i.test(k) },
   { key: "webOfScience",   label: "Web of Science",     icon: Globe,         match: (k) => /web\s*of\s*science|researcher\s*id/i.test(k) },
   { key: "linkedin",       label: "LinkedIn",           icon: Linkedin,      match: (k) => /linkedin/i.test(k) },
+  { key: "researchGate",   label: "ResearchGate",       icon: Search,        match: (k) => /research\s*gate/i.test(k) },
 ];
 
 // Vidwan profiles only open at https://vidwan.inflibnet.ac.in/profile/<numeric id>.
@@ -352,6 +358,7 @@ function ContactDetailsTable({ email, ids }: { email?: string; ids: Record<strin
       case "orcid":         return `https://orcid.org/${encodeURIComponent(id)}`;
       case "webOfScience":  return `https://www.webofscience.com/wos/author/record/${encodeURIComponent(id)}`;
       case "linkedin":      return `https://www.linkedin.com/in/${encodeURIComponent(id)}`;
+      case "researchGate":  return `https://www.researchgate.net/profile/${encodeURIComponent(id)}`;
       default:              return v;
     }
   };
@@ -428,6 +435,7 @@ const CANONICAL_SECTIONS: { title: string; aliases: string[] }[] = [
 const normalize = (s: string) => s.toLowerCase().replace(/\s+/g, " ").trim();
 
 function ScrapedProfileContent({ facultyId, md: raw, isStaff }: { facultyId: string; md: string; isStaff: boolean }) {
+  const fullDocument = FULL_DOCUMENT_PROFILES.has(facultyId);
 
   const itemProse =
     "prose prose-sm md:prose-base prose-slate max-w-none prose-a:text-[#129199] prose-strong:text-foreground prose-p:my-0 prose-p:leading-relaxed text-left";
@@ -488,12 +496,14 @@ function ScrapedProfileContent({ facultyId, md: raw, isStaff }: { facultyId: str
       // (e.g. "Patents Published" matching "Publications Details" via the
       // "patent" alias substring), emit the subheading itself as a bold
       // label item first instead of silently discarding it.
-      if (!exactMatch) {
+      // Full-document profiles keep every source heading, including ones that
+      // happen to equal a card alias (e.g. "AWARDS", "BOOK CHAPTERS").
+      if (!exactMatch || (fullDocument && norm !== normalize(targetTitle))) {
         const sub = { num: null as number | null, text: `**${s.title.replace(/[:*]+$/, "").trim()}**` };
-        if (!bucket.some((b) => normalize(b.text) === normalize(sub.text))) bucket.push(sub);
+        if (fullDocument || !bucket.some((b) => normalize(b.text) === normalize(sub.text))) bucket.push(sub);
       }
       for (const it of s.items) {
-        if (!bucket.some((b) => normalize(b.text) === normalize(it.text))) bucket.push(it);
+        if (fullDocument || !bucket.some((b) => normalize(b.text) === normalize(it.text))) bucket.push(it);
       }
       byCanonical.set(targetTitle, bucket);
       if (match) lastMatchTitle = match.title;
@@ -513,6 +523,7 @@ function ScrapedProfileContent({ facultyId, md: raw, isStaff }: { facultyId: str
       /\bcertification\s+course/i.test(t);
     const certBucket = byCanonical.get(CERT_TITLE) ?? [];
     for (const [title, bucket] of byCanonical) {
+      if (fullDocument) break;
       if (title === CERT_TITLE || title === HONOURS_TITLE) continue;
       const keep: ProfileItem[] = [];
       for (const it of bucket) {
@@ -534,7 +545,7 @@ function ScrapedProfileContent({ facultyId, md: raw, isStaff }: { facultyId: str
     const isDeptRole = (t: string) => /\b(department|dept\.?|departmental)\b/i.test(t);
     const instBucket = byCanonical.get(INST_TITLE) ?? [];
     const deptBucket = byCanonical.get(DEPT_TITLE) ?? [];
-    if (instBucket.length > 0) {
+    if (!fullDocument && instBucket.length > 0) {
       const keep: ProfileItem[] = [];
       for (const it of instBucket) {
         if (isDeptRole(it.text) && !it.columns) {
@@ -573,6 +584,7 @@ function ScrapedProfileContent({ facultyId, md: raw, isStaff }: { facultyId: str
       }
     }
     for (const [title, bucket] of byCanonical) {
+      if (fullDocument) break;
       const seen = new Set<string>();
       const out: ProfileItem[] = [];
       for (const it of bucket) {
@@ -657,7 +669,9 @@ function ScrapedProfileContent({ facultyId, md: raw, isStaff }: { facultyId: str
                 {c.title}
               </div>
               <div className="p-4 md:p-6 min-h-[1.5rem]">
-                {c.title === "Professional Experience" ? (
+                {fullDocument ? (
+                  items.length > 0 ? <SectionItems items={items} proseClass={itemProse} sectionTitle={c.title} fullDocument /> : null
+                ) : c.title === "Professional Experience" ? (
                   <>
                     <ExperienceTable items={items} />
                     {(() => {
@@ -915,13 +929,13 @@ function ExperienceTable({ items }: { items: ProfileItem[] }) {
   );
 }
 
-function SectionItems({ items, proseClass, sectionTitle }: { items: ProfileItem[]; proseClass: string; sectionTitle?: string }) {
+function SectionItems({ items, proseClass, sectionTitle, fullDocument = false }: { items: ProfileItem[]; proseClass: string; sectionTitle?: string; fullDocument?: boolean }) {
   // Honours/Awards/Achievements is also exempt: an award that happens to
   // name NPTEL/SWAYAM/MOOC (e.g. "Recognized as NPTEL Discipline Star") is a
   // genuine achievement, not a course certification, and must never be
   // split out into a synthetic "Certification Courses" sub-group.
   const sectionCoversCert =
-    !!sectionTitle && /(certificat|FDP|workshop|MOOC|SWAYAM|NPTEL|conference|honour|honor|award)/i.test(sectionTitle);
+    fullDocument || (!!sectionTitle && /(certificat|FDP|workshop|MOOC|SWAYAM|NPTEL|conference|honour|honor|award)/i.test(sectionTitle));
   // Publications Details and Patents get a yellow underline on every
   // hyperlink so citation links stand out.
   const isPublicationsSection = !!sectionTitle && /publications?\s*details|^patents$/i.test(sectionTitle);
@@ -1177,6 +1191,8 @@ function SectionItems({ items, proseClass, sectionTitle }: { items: ProfileItem[
 
   };
 
+  if (fullDocument) return <FullDocumentGroups groups={groups} renderBullets={renderBullets} proseClass={proseClass} />;
+
   return (
     <div className="space-y-5">
       {groups.map((g, gi) =>
@@ -1199,4 +1215,83 @@ function SectionItems({ items, proseClass, sectionTitle }: { items: ProfileItem[
   );
 }
 
+const YEAR_HEADING_RE = /^\d{4}(\s*[-–]\s*\d{2,4})?$/;
 
+/** Full-document profiles: every heading from the source document is kept —
+ *  section labels (e.g. "AWARDS", "TPC MEMBER") as headings, year headings
+ *  ("2024-2025") as small labels — and the AWARDS section is shown as
+ *  highlighted award cards. */
+function FullDocumentGroups({
+  groups,
+  renderBullets,
+  proseClass,
+}: {
+  groups: { heading?: string; bullets: ProfileItem[] }[];
+  renderBullets: (bullets: ProfileItem[]) => React.ReactNode;
+  proseClass: string;
+}) {
+  let section = "";
+  return (
+    <div className="space-y-4">
+      {groups.map((g, gi) => {
+        const heading = g.heading?.trim() ?? "";
+        const isYear = YEAR_HEADING_RE.test(heading);
+        if (heading && !isYear) section = heading;
+        const inAwards = /^awards?$/i.test(section);
+        return (
+          <div key={gi}>
+            {heading && !isYear && (
+              <div className={`flex items-center gap-2 ${gi > 0 ? "mt-6" : ""} mb-3`}>
+                <span className="h-5 w-1 rounded-full" style={{ backgroundColor: "#f5c518" }} />
+                <h3 className="font-display font-semibold text-base md:text-lg" style={{ color: "#0e7a80" }}>
+                  {heading}
+                </h3>
+              </div>
+            )}
+            {isYear && !inAwards && (
+              <div className="mb-2">
+                <span className="inline-block rounded-full px-3 py-0.5 text-xs font-semibold text-white" style={{ backgroundColor: "#129199" }}>
+                  {heading}
+                </span>
+              </div>
+            )}
+            {g.bullets.length > 0 &&
+              (inAwards ? (
+                <AwardCards bullets={g.bullets} year={isYear ? heading : ""} proseClass={proseClass} />
+              ) : (
+                renderBullets(g.bullets)
+              ))}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+function AwardCards({ bullets, year, proseClass }: { bullets: ProfileItem[]; year: string; proseClass: string }) {
+  return (
+    <div className="grid gap-3 md:grid-cols-2">
+      {bullets.map((b, i) => (
+        <div
+          key={i}
+          className="flex gap-3 rounded-xl border p-4 shadow-sm"
+          style={{ borderColor: "rgba(245,197,24,0.7)", background: "linear-gradient(135deg, #fffbeb 0%, #ffffff 70%)" }}
+        >
+          <div className="grid h-10 w-10 shrink-0 place-items-center rounded-full" style={{ backgroundColor: "#f5c518", color: "#0d3438" }}>
+            <Trophy className="h-5 w-5" />
+          </div>
+          <div className="min-w-0">
+            {year && (
+              <span className="inline-block rounded-full px-2 py-0.5 text-[11px] font-semibold text-white" style={{ backgroundColor: "#129199" }}>
+                {year}
+              </span>
+            )}
+            <div className={`mt-1 text-sm md:text-[15px] leading-relaxed text-foreground/90 ${proseClass} [&_p]:!text-left`}>
+              <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeRaw]} components={scrapedMdComponents}>{b.text}</ReactMarkdown>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}

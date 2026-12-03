@@ -1588,7 +1588,1030 @@ Attender
   "dr-s-r-bhagyashree": {
     name: "Dr. S R Bhagyashree",
     url: "https://old.atme.edu.in/dr-s-r-bhagyashree/",
-    md: "## Education Details\n- **Diploma (Telecommunication Engineering)**\n- **B.E (Electronics & Communication Engineering)**\n- **M.Tech (VLSI & Embedded systems Design)**\n- **PhD (Electronics)**\n\n## Professional Experience\n- Currently Working as Dean Research & Professor Dept. of Electronics & Communication Engineering, ATMECE, Mysuru since 6th August 2020.\n- Working as Professor Dept. of Electronics & Communication Engineering, ATMECE, Mysuru since Jan 2017.\n- Worked as Associate Professor & Head Dept. of Electronics & Communication Engineering, ATMECE, Mysuru from 1st October 2014 to 31st December 2016.\n- Worked as Assistant Professor & Head Dept. of Electronics & Communication Engineering, ATMECE, Mysuru from 15th July 2011 to 30th September 2014.\n- Worked as. Senior Lecturer & HOD, Department of Telecommunication Engineering, GSSSIETW, Mysuru, from 6th May 2008 to 17th June 2011.\n- Worked as Lecturer, Dept. of Electronics & Communication Engineering, GSSSIETW, Mysuru from 16th August 2006 to 5th May 2008.\n- Worked as Lecturer, Dept. of Electronics & Communication Engineering, Srimath Polytechnic, Mysuru from 10th July 2003 to 14th August 2006.\n- Worked as Design Engineer, Smart Micro Systems, Mysuru \u00a0 from \u00a0 18th October 1993 to 30th June 2002\n- Worked as Supervisor ACE Components & Electronics Pvt. Ltd., Mysuru, 1st January 1993 to 16th October 1993\n- Worked as Lab Instructor SBRR Mahajana\u2019s First Grade college, Mysuru, 1st November 1991 to 30th May 1992\n\n## Publication Details\n**Text Book:**\n\nDr. S R Bhagyashree, Guru Prasad K N, Pradeep Kumar Y, Shalini V S, Harini R on \u201dBasic Electronics\u201d,\u00a0 ISBN No 978-1-64429-040-8, May 2021\n\n**Book Chapters:**\n\n1. Garg S., Dr. Bhagyashree S.R. (2020) Detection and Classification of Tumors Using Medical Imaging Techniques: A Survey. In: Balaji S., Rocha \u00c1., Chung YN. (eds) Intelligent Communication Technologies and Virtual Mobile Networks. ICICV 2019. Lecture Notes on Data Engineering and Communications Technologies, Vol. 33. Springer, Cham, https://doi.org/10.1007/978-3-030-28364-3\\_35, Online ISBN978-3-030-28364-3\n2. Sheetal Garg, and S. R. Bhagyashree Spinal Cord MRI Segmentation Techniques and Algorithms: A Survey, SN Computer Science\u00a02.3 (2021): 1-9. [[10.1007/s42979-021-00618-4](https://doi.org/10.1007/s42979-021-00618-4)](https://link.springer.com/article/[10.1007/s42979-021-00618-4](https://doi.org/10.1007/s42979-021-00618-4)), May 2021\n3. Dr. Bhagyashree S R, Sonal Singh T and Likhitha S Padmini Kiran J \u201cVehicle Speed Warning System and Wildlife Detection Systems to Avoid Wildlife-Vehicle Collisions\u201d, Springer Lecture Notes in Electrical Engineering, Vol .545, pp961-968, April 2019, DOI:\u00a0[10.1007/978-981-13-5802-9\\_84](https://doi.org/10.1007/978-981-13-5802-9\\_84),Part of [ISBN 978-981-13-5802-9](https://www.worldcat.org/isbn/9789811358029)\n4. Dr. Bhagyashree S R, Dr. Murali Krishna, \u201cInvestigating the Impact of Various Feature Selection Techniques on the Attributes used in the Diagnosis of Alzheimer\u2019s Disease\u201d, Springer Lecture Notes in Electrical Engineering, Vol .30, pp1815-1823, Jan 2019, DOI:\u00a0[10.1007/978-3-030-00665-5\\_166](https://doi.org/10.1007/978-3-030-00665-5\\_166), Part of\u00a0ISBN:\u00a0[ISBN 978-3-030-00664-8](https://www.worldcat.org/isbn/9783030006648)\n5. Dr. Bhagyashree S R, Dr. Sheshadri H S, Alzheimer\u2019s disease, DEMENTIA: ADVANCES AND TREATMENT, pp1-16, May 2018, ISBN:\u00a0[978-93-87500-12-9](https://www.worldcat.org/isbn/9789387500129)\n6. Dr. H S Sheshadri, Dr. A. Kandaswamy, Dr. Arunkumar M.N, Bhagyashree S R, Manoj kumar.S. B, Manojkumar S.B, C. Anjanappa \u201cMEDICAL IMAGE ANALYSIS A RESEARCH OUTCOME\u201d, published by RIP \u00a0 Research India Publications, ISBN: 978-93-84443-21-4, 2016\n\n**H-Indexed journals**\n\n1. Sheetal Garg, and S. R. Bhagyashree. \u201cCOMPARATIVE ANALYSIS OF VARIOUS FILTERS FOR DENOISING OF THE SPINAL CORD MRIs.\u201d\u00a0Biomedical Engineering: Applications, Basis and Communications\u00a0(2022): 2250027, DOI:\u00a0[[10.4015/S1016237222500272](https://doi.org/10.4015/S1016237222500272)](http://dx.doi.org/10.4015/S1016237222500272), June 2022( **Scopus Indexed, Q4 Rank, H index -23**)\n2. Dr. S R Bhagyashree, Kiran Nagaraj, Fall Caroline H.\u00a0D.\u00a0Martin Prince & Murali Krishna, \u201cDiagnosis of Dementia by Machine learning methods in Epidemiological studies: a pilot exploratory study from south India\u201d, Springer-Social psychiatry and psychiatric epidemiology, 53(1), pp 77-86, July 2017, ISSN 0933-7954, DOI: [10.1007/s00127-017-1410-0](https://doi.org/10.1007/s00127-017-1410-0), ( **Scopus Indexed, Q1 Rank, H index -108**)\n3. Bhagya Shree S R and Dr. H S Sheshadri, \u201cDiagnosis of Alzheimer\u2019s disease using na\u00efve Bayesian classifier\u201d, Springer \u2013NCAA, vol. 27, Issue-6, pp 1-10, Aug-16, ISSN: 0941-0643, doi.org/ 10.1007/s00521-016-2416-3, ( **Scopus Indexed, Q2 Rank, H index -57**)\n4. S R Bhagya Shree, Dr. H S Sheshadri, Dr. Murali Krishna \u201cDiagnosis of Alzheimer\u2019s Disease Using Rule Based Approach\u201d, Indian Journal of Science and Technology, Vo9, Issue3, PP 1-6, April 2016, ISSN: 9746846, DOI:\u00a0[[10.17485/ijst/2016/v9i13/84496](https://doi.org/10.17485/ijst/2016/v9i13/84496)](http://dx.doi.org/10.17485/ijst%2F2016%2Fv9i13%2F84496)( **Scopus Indexed, Q2 Rank(2016),\u00a0 H index -33**)\n\n**IEEE Proceedings**\n\n1. Dr. Bhagyashree S R and Murali krishna, \u201cDiagnosis of Alzheimer\u2019s Disease using Multi-Layer Perceptron Network,\u201d 2022 IEEE India Council International Subsections Conference (INDISCON), August 2022, pp. 1-5, IEEE ISBN:978-1-6654-6601-1, DOI: [10.1109/INDISCON54605.2022.9862895](https://doi.org/10.1109/INDISCON54605.2022.9862895)\n2. Dr. Bhagyashree S R and Muralikrishna, \u201cClinical Diagnosis of Alzheimer\u2019s Disease Employing Support Vector Machine,\u201d 2022 IEEE International Conference on Distributed Computing and Electrical Circuits and Electronics (ICDCECE), June 2022, pp. 1-5, IEEE ISBN:978-1-6654-8316-2 DOI: [10.1109/ICDCECE53908.2022.9792897](https://doi.org/10.1109/ICDCECE53908.2022.9792897).\n3. Dr. Bhagyashree S R and Prajwala simha S N \u201c\u00a0 Image Encryption using Discrete Radon Transformation and Non chaotic Substitution\u201d Proc. of IEEE International Conference on Signal Processing and Communication, Vol. 2, Tamilnadu, India,\u00a0 November 2017 ,\u00a0 pp. 1-4, IEEE ISBN: 978-1-5090-3239-6, 2017,\u00a0 DOI:\u00a0[[10.1109/ICECCT.2017.8117847](https://doi.org/10.1109/ICECCT.2017.8117847)](https://doi.org/10.1109/ICECCT.2017.8117847)\n4. Dr. H S Sheshadri, S R Bhagya Shree and Murali Krishna, \u201cDiagnosis of Alzheimer\u2019s disease employing neuropsychological and classification techniques\u201d, Kaulalampur, Malaysia August 24th-27th, 2015, IEEE ISBN: 978-1-4673-6537-6/15,\u00a0 DOI:\u00a0[[10.1109/ICITCS.2015.7292973](https://doi.org/10.1109/ICITCS.2015.7292973)](https://doi.org/10.1109/ICITCS.2015.7292973)\n5. S R Bhagya Shree, Dr. H S Sheshadri, R Shiva Kumar and H S Vinay Kumar, \u201cDesign of Embedded system for tracking and locating the patient suffering from Alzheimer\u2019s disease\u201d, PARK College of Engineering and Technology, Coimbatore-641659, Tamilnadu, India, Dec 18th \u2013 20th, 2014, IEEE ISBN: 978-1-4799-3975-6, \u00a0DOI:\u00a0[[10.1109/ICCIC.2014.7238291](https://doi.org/10.1109/ICCIC.2014.7238291)](https://doi.org/10.1109/ICCIC.2014.7238291)\n6. S R Bhagya Shree and Dr. H S Sheshadri, \u201cAn initial investigation in the diagnosis of Alzheimer's disease using various classification techniques\u201d, PARK College of Engineering and Technology, Coimbatore-641659, Tamilnadu, India Dec 18th \u2013 20th, 2014, IEEE Digital explore IEEE ISBN: 978-1-4799-3975-6,\u00a0 DOI:[10.1109/ICCIC.2014.7238300](https://doi.org/10.1109/ICCIC.2014.7238300)\n7. Bhagya Shree S R and Dr. H S Sheshadri, \u201cAn approach to preprocess data in the diagnosis of Alzheimer's disease\u201d Changchun, China 13-14 Dec., 2014. IEEE Digital explore IEEE ISBN No 978-1-4799-4765-2, pp135-139, EI Compendex Accession No. 2015160075195 Article no. 7062522\u2033,\u00a0 DOI:[10.1109/CCIOT.2014.7062522](https://doi.org/10.1109/CCIOT.2014.7062522)\n8. S R Bhagya Shree, P Chandra Shekar, A Arjun, GR Manoj, A Nithin and Ravitheja S Raj, \u201cAutomated Medication Dispensing System\u201d, K L University, Vijayawada, AP, 11th -13th September,2014, IEEE Digital explore IEEE ISSN: 2151-7703\u00a0 DOI:[10.1109/WOCN.2014.6923079](https://doi.org/10.1109/WOCN.2014.6923079)\n9. Manoj Kollam, S R Bhagyashree, \u201cZigBee wireless sensor for better interactive Industrial automation\u201d , Anna University, Chennai 6-8 Dec 2011, pp 304-308, IEEE Digital explore IEEE ISBN:978-1-4673-0671-3,\u00a0 DOI:[10.1109/ICoAC.2011.6165193](https://doi.org/10.1109/ICoAC.2011.6165193)\n\n**International Journals:**\n\n01. Bhagyashree S R, Pradeep Kumar \u201cMachine Learning and EEG in Diagnosing Depression: A Survey\u201d, INTERNATIONAL RESEARCH JOURNAL OF ENGINEERING AND TECHNOLOGY (IRJET) 7, 560-565, June 2020, ISSN, 2395-0056, Google Scholar\n02. Bhagyashree S R, Sukrutha A Jain, Pooja R, Swathi B S Review on Technological Aspects of Magnetic Resonance Imaging and Functional Magnetic Resonance Imaging IJETT, \u2013 Volume 59, Issue 2, pp 96-104, May 2018, ISSN: 2231-5381, Google Scholar\n03. Bhagyashree S R, Prajwala Simha S N, Sukrutha A Jain, and Pooja B G, \u201cReview on Diagnosis of Alzheimer\u2019s Disease using MRI\u201d, International Journal of Innovative Research in Science, Engineering and Technology, Vol. 6, Issue 1, PP-1246-1249, Jan 2017, doi.org/10.115680/IJIRSET.2017.0601135\n04. Bhagyashree S R, Chandan G N, and Girish M, \u201cImage Compression using AMBTC\u201d, International Journal of Electronics, Electrical and Computational System Vol.5, Issue-10, pp 46-54, Oct-16, ISSN 2348-117X\n05. Bhagya Shree S R and Vidya, \u201cFirefly Algorithm based data hiding technique\u201d, International Research Journal of Engineering and Technology (IRJET) Vol.9, issue 8, August- 2016, ISSN 2395-0056\n06. S R Bhagya Shree, Dr.\u00a0 H S Sheshadri and S Joshi, \u201cA Review on the Method of Diagnosing Alzheimer\u2019s Disease using Data Mining\u201d, International Journal of Engineering Research & Technology (IJERT), vol. \u2013 3, Issue-3, pp 2417-2420, Mar-14, ISSN: 2278-0181\n07. Bhagya Shree S R, Yathisha L \u201cDesign of UPS using SOC Technology\u201d, International Journal of Electronics, Electrical and Computational System\u201d Vol.-2, Issue-2, pp 135 \u2013 139, Feb-14, ISSN 2348-117X\n08. S R Bhagya Shree, \u201cAn Approach in the Diagnosis of Alzheimer Disease \u2013 A Survey\u201d, International Journal of Engineering Trends and Technology (IJETT) Vol. 7, issue- 1, pp 41-43, Jan-14, doi.org/10.1109/CCIOT.2014.7062522, ISSN: 2231-5381\n09. Chandan G N, S R Bhagya shree and Pavithra A C, \u201cWired and Wireless Online Transaction System on ARM9\u201d, IJCA, pp 19-23, Jul-15, ISBN 973-93-80888-47-3\n10. S R Bhagya Shree, Anitha Raghavendra and Supraja Pranesh \u201cMICROCONTROLLER BASED OIL DISPENSING UNIT\u201d, IJEEDC Vol.1 issue 10 ISSN: 2320-2084 pp 1 \u2013 2, Dec-13.\n\n**International Conference:**\n\n01. Bhagyashree S R and Murali Krishna\u00a0 \u201c [Diagnosis of Alzheimer\u2019s using Multi-Layer Perceptron Network](https://ieeexplore.ieee.org/abstract/document/9792897/)\u201d IEEE India Council (INDISCON 2022), organized by IEEE Bhubaneshwar Sub-section, Odisha during 15th \u2013 17th July 2022\n02. Bhagyashree S R, Dhanush, Chetan, Mahadeva Deepak \u201cImpact of music on Depression \u2013 A Survey\u201d, ICRTST 2022, ATME College of Engineering, Mysuru, 14th and 15th July 2022.\n03. Bhagyashree S R, Dhanush, Chetan, Mahadeva Deepak \u201cImpact of Pranayama on Health care\u201d, ICRTST 2022, ATME College of Engineering, Mysuru, 14th and 15th July 2022.\n04. Bhagyashree S R, Dhanush, Chetan, Mahadeva Deepak \u201cImpact of Yoga on Health care\u201d, ICRTST 2022, ATME College of Engineering, Mysuru, 14th and 15th July 2022.\n05. Bhagyashree S R and Murali Krishna\u00a0 \u201c [Clinical Diagnosis of Alzheimer\u2019s Disease Employing Support Vector Machine](https://ieeexplore.ieee.org/abstract/document/9792897/)\u201d 2022 IEEE International Conference on Distributed Computing and Electrical Circuits and Electronics (ICDCECE), organized by Ballari Institute of Technology & Management, Ballari, India on 23rd & 24th April 2022\n06. Bhagyashree S R, Pradeep Kumar Y \u201cA survey on Neuropsychiatric Tools and Machine Learning Approaches used in the Diagnosis of Depression\u201d in ICRTST-2021 organized by ATME College of Engineering, Mysuru, 8th and 9th July 2021\n07. Dr Bhagyashree S R, Chaitra B, Dhanush M C, Chandan R V, D Rajkumar \u201cAutomatic watering to the plants and detection of wild animals around the field\u201d, ICRTST 2021, ATME College of Engineering, Mysuru, 8th and 9th July 2021.\n08. Dr S R Bhagyashree, Ragashree P, Ananya C and Thanya M. \u201cA REVIEW ON COVID-19, ICRTST 2021, ATME College of Engineering, Mysuru, 8th and 9th July 2021.\n09. Sheetal Garg & Dr. Bhagyashree S R,\u201d Comparative analysis of the various filters for denoising of spinal card MRIs\u201d, ICRTST 2021, ATME College of Engineering, Mysuru, 8th and 9th July 2021.\n10. Bhagyashree S R, Sangeetha V, Shruthi A, Saima Sadaf \u201cSampark-IoT Based Display Board\u201d, ICRTST 2021, ATME College of Engineering, Mysuru, 8th and 9th July 2021.\n11. Bhagyashree S R, Abhishek S, Priya Prasad, Ranjitha N \u201cSelf Activated Medicaments Dispensing System\u201d, ICRTST 2021, ATME College of Engineering, Mysuru, 8th and 9th July 2021.\n12. Dr Bhagyashree S R, Pradeep Kumar Y \u201cMachine Learning and EEG in Diagnosing Depression: A Survey\u201d ICRTST 2020, ATME College of Engineering, Mysuru, 17th & 18th June 2020.\n13. Dr Bhagyashree S R \u201cDiagnosis of Alzheimer\u2019s Disease using multi-layer perceptron network for urban population\u201d ICRTST 2020, ATME College of Engineering, Mysuru, 17th & 18th June 2020.\n14. Sheetal Garg & Dr. Bhagyashree S R, \u201cDetection and Classification of tumors using Medical Imaging Techniques: A Survey\u201d, ICICV 2019, Francis Xavier Engineering College, Tirunelveli, 14thand 15th February 2019.\n15. Bhagyashree S R, Sonal Singh T, Likhitha S Padmini and Kiran J, \u201cVehicle speed warning system and wildlife detection system to avoid wildlife-vehicle collisions\u201d, ICERECT \u2013 2018, PESCE, Mandya, August 2018.\n16. Bhagyashree S R and Prajwala simha S N, \u201cImage Encryption using Discrete Radon Transformation and Non chaotic Substitution\u201d Proc. of IEEE International Conference on Signal Processing and Communication, Coimbatore, Tamilnadu, India, Feb 2017 (IEEE ISBN: 978-1-5090-3239-6, 2017 Vol. 2, pp. 1-4).\n17. Bhagya Shree S R, Dr Caroline HD Fall and Dr Martin Prince, Dr. Murali Krishna, Dr. Sheshadri H S, Dr. Kumaran Kalyanaraman, Dr. Vijay Dhanivas \u201cDiagnosis of Dementia using Rule Based Approach in the Community in South India\u201d, World Psychiatric Congress, Cochin, Sept.2015.\n18. H S Sheshadri, S R Bhagya Shree and Murali Krishna, \u201cDiagnosis of Alzheimer\u2019s disease employing neuro psychological and classification techniques\u201d, Kaulalampur, Malaysia, 24th -27th August 2015(IEEE Digital explore IEEE ISBN: 978-1-4673-6537-6/15, doi.org/10.1109/ICITCS.2015.7292973)\n19. S R Bhagya Shree, Kiran, Chandan, Pradeep, Hamsini, Revathi and Apoorva, \u201cAutomated moisture level control of irrigation field for improving a yield of a crop\u201d, at 2nd International conference On Networks information and communication, ICNIC \u2013 2015, 18th -20th May 2015 at SVCE, Bangalore.\n20. Bhagyashree S R and Dr. H S Sheshadri, \u201cAn approach to preprocess data in the diagnosis of Alzheimer's disease\u201d Changchun, China 13-14 Dec., 2014. (IEEE Digital explore IEEE ISBN No 978-1-4799-4765-2, pp135-139, EI Compendex Accession No. 2015160075195 Article no. 7062522\u2033, doi.org/10.1109/CCIOT.2014.7062522)\n21. S R Bhagyashree, P Chandra Shekar, A Arjun, GR Manoj, A Nithin and Ravitheja S Raj, \u201cAutomated Medication Dispensing System\u201d, K L University, Vijayawada, AP, 11th -13th September, 2014 (IEEE Digital explore IEEE ISSN: 2151-7703 doi.org/10.1109/WOCN.2014.6923079)\n22. R. Bhagya Shree G. N. Chandan, R. Anitha, P. Supraja and L. Shwethashree, \u201cA Vital Parameter Monitoring System using GSM\u201d, Elsevier proceedings, Sri Venkateshwara College of Engineering, ICNIC-2014, 18th\u2013 20th May 2014, SVCE, Bangalore.\n\n## Funding Projects\n- Funded by AICTE under the scheme MODROB- ASP for establishing \u201cCyber security in Power systems\u201d. March 2022, F.No.9-ssllDC/MOD- ASP/Policy -l 12021 -22\n- Funded from AICTE to conduct ATAL FDP on \u201cImplementation of National Education Policy 2020\u201d from 24th January 2022 to 28th January 2022. F.No.2-23/AICTE/ATAL-HQ/2021-22/2101\n- Funded from Cognitive Science Research Initiative (CSRI) DST for a multicentric work with the title \u201cImproving diagnosis and access to health care services for persons with dementia using Android based applications by community health workers\u201d for the years 2018-2021.\n\n## Patent\n1. Dr. Bhagyashree S R, Pavithra A C, Dhanush H V,\u00a0 Chethan P, Mahadevdeepak P, Nikhith Urs \u201cMACHINE LEARNED CROP PREDICTION SYSTE\u201d with patent application Number 202241042713 published on 19/08/2022\n2. Dr. Bhagyashree S R (EC), Pooja R, Sheethal N , SUKRUTHA A JAIN ,SWATHI B S \u201cA HANDHELD VISITOR GUIDANCE DEVICE, A SYSTEM AND A METHOD\u201d with patent application Number 202241007931 with publication Date 25/02/2022\n3. Dr. Bhagyashree S R, Keerthi A Kumbar, Mohammed Umar, Mohammed Adnan, Nayana N Poornima S \u201cIOT BASED INFECTIOUS DISEASE EXAMINATION SYSTEM AND METHOD\u201d with patent application Number 202141056445 with publication Date 11/02/2022\n4. Dr. Bhagyashree S R along with Chandrashekhar P Assistant Professor, students Priya Prasad, Abhishek S, N Ranjitha, Manoj G R, Arjun A, Nithin, Ravitheja S Raj has applied for patent on \u201cSMART Medication Dispensing System\u201d with patent application Number 201841011210.\n\n## Achievements\n**PC Member:**\n\n- International Conference on Computer science and Machin learning, January 2-3, 2023, Zurich, Switzerland https://aisca2023.org/csml/committee\n- 9th\u00a0International Conference on Artificial Intelligence and Applications (AIFU 2023), March 18-19, 2023, Vienna, Austria https://www.ccsea2023.org/aifu/committee\n- 4th\u00a0International Conference on Artificial Intelligence and Big Data (AIBD 2023), January 28-29, 2023, Copenhagen, Denmark https://acsty2023.org/aibd/committee\n- 4th\u00a0International Conference on Machine Learning and Soft Computing (MLSC 2023), January 28-29, 2023, Copenhagen, Denmark https://acsty2023.org/mlsc/committee\n- 4th\u00a0International Conference on Natural Language Processing, Information Retrieval and AI (NIAI 2023)\u00a0February 18-19, 2023, Dubai, UAE \u00a0https://ccseit2023.org/niai/committee\n- 8th\u00a0International Conference on Software Security (ICSS 2022) on December 23 ~ 24, 2022, Sydney, Australia https://cndc2022.org/icss/committee\n- 3rd\u00a0International Conference on Data Science and Applications (DSA 2022) on December 23 ~ 24, 2022, Sydney, Australia https://cndc2022.org/dsa/committee\n- 9th International Conference on Artificial Intelligence & Applications (ARIA 2022), September 17~18, 2022, Copenhagen, Denmark\n- 8th International Conference on Information Technology Converge Services (ITCON 2022)\n- November 19 ~ 20, 2022, Zurich, Switzerland\n- 8th International Conference on Fuzzy Logic Systems (Fuzzy 2022), November 19 ~ 20, 2022, Zurich, Switzerland\n- 8th International Conference on Artificial Intelligence (ARIN 2022)\u00a0to be held in\u00a0Sydney, Australia\u00a0on\u00a0June 18 ~ 19, 2022.\n- 8th International Conference on Artificial Intelligence and Soft Computing (AIS 2022) Conference held in\u00a0 \u00a0August 20~21, 2022, Chennai, India. \u00a0https://csit2022.org/ais/committee\n- 3rd International Conference on Natural Language Processing and Applications (NLPA 2022), August 20 -21, 2022, Chennai, India \u2013 \u00a0https://csit2022.org/nlpa/committee\n- 5th International Conference on Civil Engineering and Urban Planning (CEU 2022)\n- [International Conference on Advances in Computing & Information Technologies (CACIT 2021)](https://inwes2021.org/cacit/committee)\n- International Conference On Electronics, Communication, Computer Technologies and Optimization Techniques (ICEECCOT-2017), 15 \u2013 16 December 2017, GSSS Institute of Engineering & Technology for Women\n\n**Editorial Board member:**\n\n- Member of Editorial Team International Journal of Applied Mathematics and Machine Learning IJAMML (ISSN NO: 2394-2258)\n- Board Member IJETT (Seventh Sense Research Group) Thomson Reuters, Google Scholar\n- Editorial Board member IRJET Google Scholar\n- Member of Program Committee ICITCS 2017 IEEE\n- Editorial Panel member EC Psychology and Psychiatry PubMed\n- Editorial Board Member Journal of Child and Adolescent psychiatry Scopus\n- Editorial Board Member Journal of Precision Medicine and Public Health Google Scholar, PubMed\n- Editorial Board member international journal of thyroid research\n- Editorial Board member \u00a0 Journal of Child and Adolescent psychiatry Scopus\n- Editorial Board member \u00a0 Journal of Precision Medicine and Public Health Google Scholar, PubMed\n- Editorial Panel Member Surgery Clinics Journal\n- Editorial Panel member SM Journal of Clinical & Diagnostic Research\n- Member of Editorial Team International Journal of Applied Mathematics and Machine Learning IJAMML (ISSN NO: 2394-2258)\n- Board Member IJETT (Seventh Sense Research Group) Thomson Reuters, Google Scholar\n- Editorial Board member \u00a0 IRJET \u00a0 Google Scholar\n- Member of Program Committee ICITCS 2017 IEEE\n- Editorial Panel member EC Psychology and Psychiatry \u00a0 PubMed\n\n**Session Chair:**\n\n- Session Chair for IEEE International conference IEEE International Conference on Data Science and Information systems ICDSIS\u00a0 2022 organized by Malnad College of Engineering, Hassan, India on 29th & 30th July 2022.\n- Session chair for IEEE international conference on Distributed computing and electrical circuits and electronics ICDCECE- 2022 organized by Ballari Institute of Technology and Management, Ballari, on 23rh & 24th April 2022.\n- Session chair for IETE National conference held in IETE Mysore center on Saturday, 4th May 2019.\n- Session chair for IEEE International conference ICNTET organized by GRT Institute of Engineering &Technology, Tiruttani, Tamilnadu on 7th & 8th September 2018\n- Session chair for IEEE International conference ICIETS 2018 organized by NIE Institute of Technology, Mysore on 20th & 21st September 2018\n- Session Chair for National Conference held at GMIT Davanagere on 4th September 2015\n\n**Jury member:**\n\n- Jury member for the National level project exhibition organized by NIE Mysuru on 27th April 2022.\n- Jury member for the Open Day Project Exhibition Shakthi Sthaavara- 2019 organized by the Dept. of Electrical and Electronics Engineering, GSSSIETW, Mysore on Friday, 3rd May 2019\n- Jury Member for Project expo organized at IETE, Mysore on 4th May 2019\n- Jury Member for Project expo organized by the Dept. of Electrical and Electronics Engineering, ATMECE, Mysore on 10th May 2019\n- Jury Member for TechNIEIT 2016 held on 2nd May 2016\n\n**Reviewer:**\n\n- IEEE MYSURUCON 2022\n- IEEECONNECT2022\n- ICDCECE 2022\n- IEEECONNECT2021\n- IEEE Region10 Humanitarian Technology Conference R10HTC2021\n- 2021 International conference on Circuits, Controls and Communications CCUBE-21\n- International Conference on Mobile Networks and Wireless Communications (ICMNWC-2021)\n- Inderscience Submissions \u2013 \u00a0IJMEI\n- Brain Imaging and Behavior, Springer Nature, Scopus Indexed Journal\n- IEEE MYSURUCON 2021\n- IEEE B-HTC 2020\n- IEEE ICEECCOT 2018\n- ERCICA, 2018\n- IEEE ICETC2017\n- IEEE ICEECCOT 2017\n- Reviewer of International conference 4th International Conference on Emerging Research in Computing, Information, Communication and Applications (Springer) ERCICA 2016\n- IEEE ICEECCOT 2016\n- IEEE Conference TENCON2016\n- IJERT ISSN: 2278-0181 Google Scholar\n- SM Journal of Psychiatry & Mental Health\n- Archives of Gerontology and Geriatrics Elsevier\n- Advanced Practices in Nursing OMICS Publishing Group Medical Journals\n- BMC Neurology SCImago, SCOPUS, PubMed\n- Reviewer IJERT ISSN: 2278-0181 Google Scholar\n- SM Journal of Psychiatry & Mental Health\n- Archives of Gerontology and Geriatrics Elsevier\n- Advanced Practices in Nursing OMICS Publishing Group Medical Journals\n\n**Resource person:**\n\n- Resource person on the topic \u201cHuman Values; The Panacea for Humanity\u201d\u00a0an ATAL FDP dated\u00a06-03-2022 organized by VTU.\n- Resource person on the topic \u201cResearch policy and Initiatives\u201d held on 27th April 2021 during the FDP held between 26th to 28th April 2021.\n- Developing e-content for _Digital System Design_ under e-Shikshana Programme-04 from 14th September to 30th January 2021\n- Developing e-content for _Microcontroller_ under e-Shikshana Programme-03 from 12th February 2021 to 15th May 2021\n- Developing e-content for _Basic Electronics_ under e-Shikshana Programme-01 from 18th February 2019 to 10th May 2019.\n- Resource person for LATEX workshop organized for PG students on 29th & 30th March 2016 at ATMECE Mysuru\n- Resource person for LATEX workshop organized for UG students from 22nd & 27th February 2016 at ATMECE Mysuru\n- Resource person for One-day international Symposium on neurocognitive disorders held at AIISH on 29th September 2015.\n- Resource person for FDP on LATEX at on 22nd 2015 at IETE Mysuru.\n- Resource person for LATEX workshop organized for UG students on 9th Feb 2015 at Dept. CSE, ATMECE Mysuru.\n- Guest Lecture on \u201cIntroduction to electronics\u201d on 11th Oct 2012 at Vidya Vikas Institute of Engineering and Technology, Mysore\n- Guest lecture in JSS Polytechnic for Women, Mysore\n- Resource person for \u201cLATEX\u201d workshops organized by IETE and ATMECE Mysuru.\n\n**Other achievements:**\n\n- Participated as a mentor in the Grand Finale Smart India Hackathon 2022 held at Crescent University Chennai, from 24th August 2022 to 29th August 2022.\n- Member of Management Committee, Sadvidhya Education Institutions, Mysuru since 2022\n- VTU Nominee for Final year student innovative project 2021-2022\n- Member of LIC VTU 2022\n- Member of Advisory board of e-Shikshana of Visweswaraya Technological University 2020-21\n- Member of Governing Body of Sadvidhya Education Institutions, Mysuru since 2020\n- Member of Governing council ATME college of Engineering since 28th September 2017\n- VTU Nominee for Final year student innovative project 2020-2021\n- Initiated MOU with Intellect Bastion, New Delhi\n- Initiated MoU with Aspire For Her, Bombay\n- Participated\u00a0 as a mentor for a shortlisted team of Toycathon2021\n- Member of Advisory board of e-Shikshana of Visweswaraya Technological University 2019-20\n- Subject expert for staff selection held at NIEIT, Mysore on 4th May 2019 and 6th May 2019.\n- Member of Advisory board of e-Shikshana of Visweswaraya Technological University 2018-19\n- Participated as a mentor in Smart India Hackathon 2017 held at Amritsar on 1st and 2nd April 2017\n- BOE Member NIE 2018-19\n- BOE Member NIE 2017-18\n- BOE member KSOU 2015\n- BOE member KSOU 2014\n- BOE Member NIE 2013-14\n- Initiated ISF (National Level Professional body) at ATME college of Engineering 2013\n- BOE Member NIE 2012-13\n- BOE Member NIE 2011-12\n- Director of Alumni Association JSS Polytechnic for Women, Mysore.\n\n## Certifications\n**MOOC/ ARPIT/ SWAYAM certifications**\n\n- Completed \u201cAgile Leadership Principles and Practices\u201d on January 17, 2022, a course of study offered by USMx, an online learning initiative of the University System of Maryland.\n- Completed SWAYAM's \u201cANNUAL REFRESHER PROGRAMME IN TEACHING (ARPIT) \u2013 2021\u201d during 2020-21.\n- Completed SWAYAM's \u201cBasic course in Bio Medical Research\u201d May- June 2020\n- Completed GSE3x: Introduction to Data Wise: A Collaborative Process to Improve Learning & Teaching, a course of study offered by HarvardX, an online learning initiative of Harvard University. 17th May 2020\n\n**FDP/ Workshop attended:**\n\n- Participated in AICTE-ISTE approved Orientation/Refresher Programme on \u201cAccreditation: An Accelerator for Quality Improvement in Engineering Education\u201d held during 22nd April 2021 to 28th April 2021 organized by S.D.M. College of Engineering and Technology, Dharwad, Karnataka.\n- Participated in FDP on \u201cNew Avenues and Role of Faculty in Effective Implementation of NEP-2020 in HEIs\u201d organized on 29th January 2021 by ATME College of Engineering, Mysuru\n- Participated in the National Education conclave on \u201cRe- imagining University Education with a Heart- centered approach\u201d on 12th & 13th January 2021organized by Heart Fullness Education Trust\n- Participated in the Three Days Faculty Development Program on \u201cImportance of NAAC Accreditation in Higher Education Institutions\u201d from 09-11-2020 to 11-11-2020, Organized by ATME College of Engineering, Mysuru.\n\n- Participated and successfully completed the online workshop on Universal Human Value on the theme \u201cInculcating Universal Human Values in Technical Education\u201d during 26th -30th May, 2020 as organized by All India Council for Technical Education(AICTE).\n- Participated and successfully completed the online workshop on Universal Human Value on the theme \u201cInculcating Universal Human Values in Technical Education\u201d during 2nd \u2013 6th May, 2020 as organized by All India Council for Technical Education(AICTE).\n- Participated and successfully completed 3-days \u201cFaculty Development Program for Student Induction (FDP-SI)\u201d during 18th \u2013 20th June, 2018 at Sahyadri College of Engineering and Management, Mangalore organized by All India Council for Technical Education(AICTE).\n- Participated in three days FDP on \u201cARM Cortex and M3 controllers\u201d from 14th December to 16th December 2017, organized by Department of ECE, ATMECE, Mysuru in association with VTU Belagavi, ALS Bengaluru & IETE Mysuru center.\n- Participated in one-day National level workshop on \u201cInterfacing innovation and IPR for Diffusion of Technology\u201d organized by ATME College of Engineering, Mysuru on 19th January 2015.\n- Participated in FDP on \u201cLabVIEW\u201d organized by Department of ECE, ATME College of Engineering, Mysuru on 8th January 2015.\n\n**Webinar/seminar/ attended:**\n\n- Participated in National webinar on \u201cNEP 2020: Vision to Action\u201d on 13th May 2021, IIIT Kalyani\n- Participated in the Webinar on \u201cHow to write Proposals for Funding\u201d organized on 31st December 2020 by ATME College of Engineering in association with IEEE Student Branch Bangalore Section\n- Participated in the Webinar on \u201cImportance of Citations and Indexing\u201d on 21st October 2020 organized by ATME College of Engineering in association with IEEE Student Branch Bangalore Section.\n- Participated in the Webinar on \u201cScientific Writing for journals\u201d on 30th September 2020 organized by Springer Nature in collaboration with VTU\n- Participated in the Webinar on \u201cTeaching Pedagogy\u201d on 17th July 2020, organized by the Department of Electronics and Communication Engineering, ATME College of Engineering, Mysuru.\n- Participated in the Webinar on \u201cLong-term Impact of COVID-19 Pandemic on Healthcare Scenario in India\u201d, held on 13 JULY 2020 organized by Field Outreach Bureau, Mysuru,Ministry of Information and Broadcasting in association with Sarada Vilas College of Pharmacy, Mysuru, Alzheimer\u2019s & Related Disorders Society of India, Mysuru (ARDSI),Apna Desh, Mysuru, Association of Pharmaceutical Scientists & Educators (APSE)\n\n- Participated in three days\u2019 webinar on \u201cLatest Technologies\u201d (Cloud Computing, Machine Learning, Artificial Intelligence), from 9th July 2020 to 11th July 2020, organized by Department of Computer Science and Engineering, ATME College of Engineering, Mysuru,\n- Participated in online Webinar on the topic \u201cWomen Rights under Constitution\u201d and \u201cVishaka Guidelines on Sexual Harassment\u201d on 04th July 2020, organized under Women Cell, Visvesvaraya Technological University, \u201cJnana Sangama\u201d, Belagavi\n- Participated in Webinar series on \u201cHumanitarian Technologies\u201d during 13th to 23rd April 2020, Organized by IEEE Bangalore section\n\n## Roles and Responsibility\n**Convener**\n\n- Convener of an awareness program on Women Empowerment at Varuna village on 11-05-2022.\n- Convener of a webinar on \u201cGender equality today for a sustainable tomorrow\u201d by Dr N Vanishree on 16th March 2022.\n- Convener of International Women's Day celebrations 2022\n- Convener of \u00a0 Webinar on \u201cINFOCUS Session 6: Journalism in Digital Age \u201d by Rica Roy and Prachi Jatania on 14-12-2021.\n- Convener of World Human Rights Day held on 10th December 2021\n- Convener of \u00a0 Webinar on \u201cINFOCUS Session 5: Critic & Analysis of Film Credits \u201d by Rashi Lamba and Deepti Gupta on 08- 12-2021.\n- Convener of \u00a0 Webinar on \u201cStory Telling & Film Production\u201d by Chhitra Subramaniam on 02-12-2021.\n- Convener of Webinar on \u201cINFOCUS Session 3: Destress With Drama\u201d by Raell Padamsee, Managing Director & CEO Ace Productions Pvt Ltd\u201d Raell Padamsee. On 23-11-2021.\n- Convener of Webinar on \u201cINFOCUS Session 2: How to turn Passion into Profession \u201d by Meghna Ghai Puri and Arati Kadav on 16-11-2021\n- Convener of Webinar on \u201cINFOCUS: Film, Broadcasting, Journalism\u201d by Megha Tata , M D Discovery Communications( South Asia), Madhura Das Guptha Sinha, Founder &, CEO of Aspire For Her on\u00a0 11 \u2013 11-2021.\n- Convener of Webinar on \u201cMaximize your Potential\u201d by Navya Nanda and Apurva\u00a0 Purohit on\u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 09- 11-2021.\n- Convener of Webinar on \u201cA TETE \u2013ATETE\u201d with two EntrepreNaaris by Ms. Navya Nanda, Founder Project Naveli Co-Founder Aara Health and Ms. Masoom Mainawala, Fashion Influencer Founder, Empower on 22-10-2021.\n- Convenor of Webinar on \u201cMindfulness\u201d in association with AFH, IBM-on 20th September 2021\n- Convenor of Webinar on \u201cBig DATA 101\u201d in association with AFH, IBM-on 18th September 2021\n- Convener of Webinar on \u201cPatent Registration Procedure and Enforcement Scenario\u201d on 3rd September 2021\n- Convenor of Webinar on \u201cPrinciples of Visual Design\u201d in association with AFH, IBM-on 28th August 2021\n- Convenor of Webinar on \u201cA process Approach to Writing Research Articles \u2013for Beginners\u201d in association with CSI on 26th August 2021\n- Convenor of Webinar on \u201cIntroduction to Data science\u201d in association with AFH, IBM, on 23rd August 2021\n- Convenor of Webinar on \u201cIntroducing AFH (Aspire For Her) and Career Opportunities\u201d in association with AFH on 19th August 2021\n- Convener of Webinar on \u201cAwareness on Women Safety at Work Place\u201d on 18th August 2021\n- Convenor of Webinar on \u201cUsage of MS Word and EndNote for Writing Technical Papers\u201d in association with CSI on 17th August 2021\n- Convened IETE Chairpersons' conclave held at GSSSIETW on 3rd & 4th August 2021.\n- Convenor of Webinar on \u201cMind and Health\u201d by Shakunthala Venugopal on 23rd June 2021\n- Convened Webinar on \u201cIntelligent receiver design and future communication for 6G technology\u201d organized by IETE Mysuru Centre held on 13th March 2021.\n- Convened Webinar on \u201cImage processing and machine learning applications\u201d organized by IETE Mysuru Centre held on 19th February 2021.\n- Convened Webinar on IETE Students\u2019 Day organized by IETE Mysuru Centre held on 01st February 2021\n- Convened IETE Students\u2019 Day organized by IETE Mysuru Centre held on 01st February 2021\n- Convened Webinar on \u201cDeep learning for Disaster Management\u201d organized by IETE Mysuru Centre held on 30th January 2021\n- Convened Webinar on \u201cCareer Insights & Way forward- Post Covid\u201d organized by IETE Mysuru Centre held on 15th January 2021.\n- Convened Webinar on \u201cOrientation towards MS program\u201d organized by IETE Mysuru Centre held on 30th December 2020.\n- Convened Webinar on \u201cJoy of Computing\u201d organized by IETE Mysuru Centre held on 15th December 2020.\n- Convened Webinar on \u201cAn AI Decision system for Secure cyber network Architecture\u201d organized by IETE Mysuru Centre held on 17th November 2020.\n- Convened Webinar on \u201c67th IETE Foundation Day\u201d organized by IETE Mysuru Centre held on 2nd November 2020.\n- Convened Webinar on \u201cUnderstanding online Falsehood: the virus on Social media\u201d organized by IETE Mysuru Centre held on 31st October 2020.\n- Convened Webinar on \u201cSkills & attitude for New-Normal\u201d organized by IETE Mysuru Centre held on 30th October 2020.\n- Convened International Webinar on \u201c6G: Vision, Requirements, Technical Challenges, Standardization & Implementations\u201d organized by IETE Mysuru Centre held on 15th October, 2020.\n- Convened Webinar on \u201cApplying Artificial Intelligence to Improve Business Value\u201d organized by IETE Mysuru Centre held on 30th September, 2020.\n- Convened Webinar on \u201cStress Management\u201d organized by IETE Mysuru Centre held on 31st August 2020.\n- Convener of 2nd national conference held in IETE on 21st June 2020\n- Convener for webinar series of IETE 2020-2021\n- Convener of activities of IETE 2019- to date\n- Panel member for Webinar organized by ARDSI, Mysuru\n- Convener of International Women's Day celebrations 2020-21\n- Convened Webinar series on \u201cATMANIRBHARA BARATH\u201d in association with Field Outreach Bureau, Ministry of Information and Broadcasting, Mysuru, 2020-21\n- Convener of three-week Student Induction program for first-year students \u2013 2019-20\n- Convener of International Women's Day celebrations 2019-20\n- Convener of three-week Student Induction program for first-year students \u2013 2018-19\n- Convener of FDP on FDP on ARM CORTEX M3 and Microcontrollers held from 14/12/2017 To \u00a0 16/12/2017\n- Convener of ATMEeya Vidhaaya 2015, 2016, 2017, 2018\n- Convener of Graameena Kreede organized for staff of ATMECE during ATMEeya 2K18\n- Convener of an awareness program at the Institutional level on \u201cLegal rights of women\u201d, Initiated by National Commission for Women, India, funded by NCW, New Delhi, 2017-18.\n- Convener of International Women's Day celebrations 2018-19\n- Convener of FDP's, Workshops, Internship Programmes and Industrial visits conducted in the Department 2011-2016.\n- Convener of the webinar on \u201cImportance of citation & Indexing\u201d on 21.10. 2020.\n- Convener of the webinar on \u201c IPR and its role in research and innovation\u201d on\u00a0 20.11.2020.\n- Convener of the webinar on \u201cPatent Registration Procedures and Enforcement Scenario\u201d on 03.09.2021.\n\n- Convener of the webinar on \u201cUser Awareness Program on the usage of IEEE and Springer\u00a0 \u00a0 \u00a0 Nature E-Resources\u201d on 24 Nov 2021.\n\n- Convener of the webinar on \u201c A process Approach to writing Research Articles \u2013for Beginners\u201d on 26.08.2021.\n- \u00a0Convener of the webinar on \u201cHow to Write Proposals for Funding\u201d on 30. 12. 2020.\n- Convener of the webinar on \u201cUsage of M S Word & End Note for Writing Technical Papers\u201d on 17.08.2021.\n\n**Chairperson**\n\n- Chairperson of CICC \u2013 2022-23\n- Chairperson of Women\u2019s cell -2022-23\n- Chairperson of Research Publication & co-curricular activity committee- 2022-23\n- Chairperson of CICC \u2013 2021-22\n- Chairperson of Women\u2019s cell\n- Chairperson of Research Publication & co-curricular activity committee 2021-22\n- Chairperson of CICC \u2013 2020-21\n- Chairperson of CICC \u2013 2019-20\n- Chairperson of TLP & Classroom Teaching Evaluation committee- 2018-19\n- Chairperson of Research Committee -2018-19\n- Chairperson for Internal squad team for Internals 2018-19\n- Chairperson of CICC \u2013 2018-19\n- Chairperson for Internal squad team for Internals 2018-19\n- Chairperson of CICC initiated during the academic year 2018-19\n- Chairperson of stage program committee for the formal function of ATMEeya 2K18.\n- Chairperson for Internal squad team for Internals 2017-18\n- Chairperson of CICC during the academic year 2017-18\n\n**Coordinator**\n\n- Member of Institutional committees\n- Coordinator of EC-IRC cell 2017-18\n- Coordinator of Echelon\n\n**Member**\n\n- Member of Advisory Committee of ICRTST 2022\n- Member of organizing committee of International conference in Recent Trends in Science and Technology \u2013 ICRTST 2021\n- Member of organizing committee of International conference in Recent Trends in Science and Technology \u2013 ICRTST 2020\n- Member Laboratory Requirement and Evaluation Committee -2018-19\n- Member of Program Assessment Committee 2018-19\n- Member of Department Advisory Committee 2018-19\n\n**Other role & responsibilities**\n\n- Student Counsellor for academic year from 2011-12 till 2021\n- Setting up of laboratories\n- Guiding UG and PG students\n- Preparation of teaching material and imparting knowledge through Innovative methods\n- Preparation of scientific papers and publishing, participating in National and International conferences\n\n## Professional body membership\n- Vice-Chairperson IETE Mysore Chapter 2022- 24.\n- Vice-Chairperson IETE Mysore Chapter 2020- 22.\n- Joint Secretary ARDSI Mysore Chapter 2020-22.\n- Fellow IEI since 4th August 2021\n- Honorary Secretary IETE Mysore Chapter 2018- 20.\n- Joint Secretary ARDSI Mysore Chapter 2018-20.\n- Senior Member IEEE\n- Fellow IETE\n- Joint Secretary ARDSI Mysore chapter 2016-18\n- Treasurer- IETE 2010-12\n- EC member \u2013 ARDSI Mysore chapter since 2012\n- EC member \u2013 IETE since 2009\n- Chartered Engineer\n- Member Association for Computing Machinery\n- Life member ISTE\n\n## Research and Ph.D Guidance\n- Mr. Pradeep Kumar \u2013 Course work Completed\n- Mrs. Sheetal\u00a0 Garg \u2013 Comprehensive Viva-Voce Completed\n\n## Research area of Interest\nMachine learning, Power electronics, Embedded system, Neuro psychology\n\n",
+    md: `## Contact Details
+
+- **Email ID:** Official: [bhagyashreesr_ec@atme.edu.in](mailto:bhagyashreesr_ec@atme.edu.in)
+- **Vidwan ID:** 169640
+- **Web of Science Researcher ID:** <https://www.webofscience.com/wos/author/record/AAZ-9949-2020>
+- **Scopus ID:** <https://www.scopus.com/authid/detail.uri?authorId=58656393900>
+- **Orcid ID:** <https://orcid.org/0000-0001-7679-9726>
+- **LinkedIn ID:** <https://www.linkedin.com/in/dr-bhagyashree-s-r-52825578/>
+- **Research Gate:** <https://www.researchgate.net/profile/Bhagyashree-S-R>
+- **Google Scholar ID:** <https://scholar.google.com/citations?user=3PD5Fy4AAAAJ&hl=en>
+
+## Academic Details
+
+- Diploma (Telecommunication Engineering) -1991
+- B.E (Electronics & Communication Engineering) -2002
+- MTech (VLSI & Embedded Systems Design) - 2007
+- PhD (Electronics) -2016
+
+## Professional Experience
+
+- Governing Council Member, ATMECE since Oct 2017.
+- Dean Research & Professor, Dept. of Electronics & Communication Engineering, ATMECE, Mysuru since 6th August 2020.
+- Professor, Dept. of Electronics & Communication Engineering, ATMECE, Mysuru since Jan 2017.
+- Associate Professor & Head, Dept. of Electronics & Communication Engineering, ATMECE, Mysuru, from 1st October 2014 to 31st December 2016.
+- Assistant Professor & Head, Dept. of Electronics & Communication Engineering, ATMECE, Mysuru from 15th July 2011 to 30th September 2014.
+- Senior Lecturer & HOD, Department of Telecommunication Engineering, GSSSIETW, Mysuru, from 6th May 2008 to 17th June 2011.
+- Lecturer, Dept. of Electronics & Communication Engineering, GSSSIETW, Mysuru, from 16th August 2006 to 5th May 2008.
+- Lecturer, Dept. of Electronics & Communication Engineering, Srimath Polytechnic, Mysuru from 10th July 2003 to 14th August 2006.
+- Design Engineer, Smart Micro Systems, Mysuru from 18th October 1993 to 30th June 2002
+- Supervisor ACE Components & Electronics Pvt. Ltd., Mysuru, 1st January 1993 to 16th October 1993
+- Lab Instructor, SBRR MFGC, Mysuru, from 1-11 91 to 30-5-92
+
+## Membership in Professional Bodies
+
+**MEMBERSHIP OF PROFESSIONAL BODIES**
+
+- Senior Member IEEE
+- Member IET (Institution of Engineering and Technology)
+- FELLOW IETE
+- FELLOW IEI
+- Chartered Engineer IEI
+- Life member ARDSI (Alzheimer's and Related Disorders Society of India.)
+- Life member ISTE
+
+**ASSOCIATION WITH PROFESSIONAL BODIES**
+
+- Senior Member IEEE
+- Member of the IET (Institution of Engineering and Technology)
+- FELLOW IETE
+- FELLOW IEI
+- Chartered Engineer IEI
+- Life Member ARDSI (Alzheimer's and Related Disorders Society of India.)
+- Life Member ISTE
+- Joint Secretary, IEEE ITS (Information Theory Society) Bangalore Chapter 2025
+- ExCom Member IEEE CEDA (Council on Electronic Design Automation) Bangalore Chapter 2025
+- EXECOM Member IEEE Mysore Section 2024
+- EXECOM Member IEEE Mysore Section 2023
+- Vice-Chairperson IETE Mysore Chapter 2022- 24.
+- Vice-Chairperson IETE Mysore Chapter 2020- 22.
+- Joint Secretary ARDSI Mysore Chapter 2020-22.
+- Honorary Secretary, IETE Mysore Chapter 2018- 20.
+- Joint Secretary ARDSI Mysore Chapter 2018-20.
+- Joint Secretary ARDSI Mysore chapter 2016-18
+- Treasurer- IETE 2010-12
+- EC Member – ARDSI Mysore chapter since 2012
+- EC Member – IETE since 2009.
+
+## Honours/Awards/Achievements
+
+**AWARDS**
+
+**2025**
+
+- The recipient of the INSPERA AWARDS 2025 under the category of “WOMEN IN TECH LEADERSHIP IMPACT AWARD” at the conference CISCom 2025 held at Melaka on the 26th and 27th of November 2025.
+- The recipient of the “INDIAN EDUCATION AWARD 2025”, presented to the top 100 impactful Educationists for extraordinary teaching Acumen, Continued dedication and contribution in the field of Education, presented by Education Connect Plus on 31st October 2025.
+- The recipient of the NATIONAL FACULTY AWARD 2025 under the “AWARD OF EXCELLENCE IN RESEARCH BY NOVEL RESEARCH ACADEMY”, Puducherry, on 15th September 2025.
+- The recipient of the “NAARI SHAKTI AWARD 2025”, presented by Mysore Radio and Vasan Eye Care, in recognition of exceptional leadership and dedicated service to the field of Technical Education on 15th March 2025
+
+**2024**
+
+- The recipient of the “INTERNATIONAL OUTSTANDING ACADEMICIAN AWARD 2024” presented by the Honorable Education Minister of Tamil Nadu, Mr. Anbil Mahesh Poyyamozhi, in the conference “International Science, Technology & Research awards” for outstanding results and conduct in the research field and academics on 20th October 2024
+
+**ACHIEVEMENT**
+
+**2026-2027**
+
+- Director Sadvidya Educational Institutions, Mysore
+- VTU Nominee to the Board of studies of Electronics & Communication Engineering, Maharaja Institute of Technology, Mysore, from August 2026 to July 2029.
+- Panel member of Global Higher Education & AI Readiness Summit organised by Higher EdBPO Private Bengaluru held on 27th October 2026
+- Session organiser for an international conference CISCom 2026 held in Malta, Europe on 14-16th October 2026
+- AICTE-nominated Observer for 5 days, face-to-face Universal Human Values - II FDP, convened by HKBK College of Engineering, Bangalore from 21st July to 25th July 2026.
+- Served as an External Expert for the 4th Semester MCA Project Poster Presentation at the department of Studies in computer Science, University of Mysuru, on 14th July 2026.
+- Member of Interview Panel of Recruitment of Sadvidya Educational Institutions 6th April 2026.
+- Expert member for selection committee for National conference tilted “Indian Knowledge System with special reference to School education: Pedagogical Integration, Curriculum, innovation & holistic development.” held at Regional Institute of Education (RIE), Mysore on 8th and 9th October 2026
+
+**2025-2026**
+
+- General Body Member, Sadvidya Educational Institutions, Mysore
+- External Audit member for Department of Electronics and Communication Engineering, Sri Jayachamarajendra College of Engineering, JSS Mahavidyapeetha, JSS Science and Technology University on 27th March 2026
+- Chief guest for 30th Annual Day celebration of APOORVA MAHILA SAMAJA held on 28-2- 2026 at Neelanjana Mahesh Prasad, MYSORE
+- Served as an External Examiner for the Pre-Ph.D. Comprehensive Viva-voce at the Department of Electrical and Electronics Engineering. at NIE Mysuru, on 11th June 2026.
+- Member of the Subject Expert will be held at Sadvidya PU College on 06th April 2026.
+- Participated in Round table conference on the “Viksit Bharat Shiksha Adhishtan Bill 2025: Principles, perspectives and Praxis” convened by Vidya Bharati Uchcha Shiksha Sansthan (VBUSS), on 28th January 2026 held at LDCIL Conference Hall, CIIL, Mysuru.
+- Panel member for the International Conference on Computational Intelligence and Soft Computing (CISCom 2025) will be held at Universiti Teknikal Malaysia Melaka (UTeM), Melaka, Malaysia, on 26–27 November 2025
+- The Chairperson for the 3rd Party Inspection of the Biomedical Equipment Procured for the establishment of the Centralised Research & Development Facility at CDOE, VTU, is convened on 11th July 2025.
+- Karnataka Digital Economy Mission (KDEM) -A Government of Karnataka Initiative Women Work (W@W) Leaders Roundtable on the theme: “Advancing Women in Tech and Emerging Industries: Pathways to Inclusive Growth” on 4th July 2025, Director, Infosys Campus, Mysuru
+
+**2024-2025**
+
+- General Body Member, Sadvidya Educational Institutions, Mysore
+- Member of Organizing committee of two state-level seminars on Yoga Pranayama held at GSSSIETW on 19th and 20th June 2025, convened by SPFT, Mysuru in association with ATMECE, RVCE, IYA.
+- Attended VTU-meeting for VTU Research, innovation, and capacity building in emergency technologies established by Visvesvaraya Research and innovation on 05-June 2025
+- Member for VTU University level Implementation of SEEL Virtual Lab Platform 2025 (Ref. No. VTU/BGM/SAP/CW1/29/T-679/2024- 25/6219, dated 7th March 2025
+- Member for 3rd party inspection firewall and 4 U SmartTrack to VTU, Code, Mysuru on 13th January 2025
+- AICTE-nominated Observer for 3 days, face-to-face (Self-funded) FDP on Universal Human Values, convened by Navkis College of Engineering, HASSAN, Karnataka, from 20-22 December 2024
+- Karnataka Digital Economy Mission (KDEM) -A Government of Karnataka Initiative, W@W Leaders Roundtable on 19th September 2024 (Thursday), Infosys
+
+**2023-2024**
+
+- Director Sadvidya Educational Institutions, Mysore 2021-2024.
+- Participation in the Open Day, First Open Day on May 16, 2024, at the INFLIBNET Centre, Infocity, Gandhinagar, Gujarat
+- External Audit member for Department of Electronics and Communication Engineering, Sri Jayachamarajendra College of Engineering, JSS Mahavidyapeetha, JSS Science and Technology University on 04th May 2024
+
+**2021-2022**
+
+- Director of Sadvidya Education Institutions, Mysore 2021-2024
+- Participated as a mentor in the Grand Finale Smart India Hackathon 2022 held at Crescent University, Chennai, from 24th August 2022 to 29th August 2022.
+- VTU Nominee for Final Year Student Innovative Project 2021-2022
+- Member of LIC VTU 2022
+- Certified Post-Graduation Diploma in Pranayama from Yoga University of the Americas- Florida, USA in 2022
+
+**2020-2021**
+
+- Member of the Advisory Board of e-Shikshana of Visweswaraya Technological University
+- Formation of Central Mentoring-cum-Counseling committee VTU-10-01-2020
+- Observer for the Conduct of NEET (UG) 2020, held on 13 September 2020
+- Member of the Governing Body of Sadvidhya Education Institutions, Mysuru since 2020
+- Observer for the conduct of NEET (UG) 2020 to be held on 13 September 2020
+- VTU Nominee for Final year student innovative project 2020-2021
+- Initiated MOU with many institutions & Industries that include Intellect Bastion, New Delhi, Aspire for Her, Mumbai, Renalyx, Health System Pvt. Ltd, Vinayas Innovative Technologies Ltd etc.
+- Participated as a mentor for a shortlisted team of Toycathon 2021
+
+**2019-2020**
+
+- Member of Advisory Board of e-Shikshana of Visweswaraya Technological University 2019- 20
+
+**2018-2019**
+
+- Member of Advisory Board of e-Shikshana of Visweswaraya Technological University 2018- 19
+- Subject expert for staff selection held at NIEIT, Mysuru on 4th May 2019 and 6th May 2019.
+- BOE Member NIE 2018-19
+
+**2017-18**
+
+- Member of the Governing council of ATME college of Engineering since 28th September 2017
+- BOE Member NIE 2017-18
+
+**2016-2017**
+
+- Participated as a mentor in Smart India Hackathon 2017 held at Amritsar on 1st and 2nd April 2017
+
+**2015**
+
+- BOE member KSOU 2015
+
+**2013-2014**
+
+- BOE member KSOU 2014
+- BOE Member NIE 2013-14
+
+**2012-2013**
+
+- Initiated ISF (National Level Professional body) at ATME college of Engineering 2013
+- BOE Member NIE 2012-13
+
+**2011-2012**
+
+- BOE Member NIE 2011-12
+- Director of Alumni Association JSS Polytechnic for Women, Mysore.
+
+**RESOURCE PERSON**
+
+**2024-2025**
+
+- Resource person for an awareness program for high school students of Kanakagiri Government High School, Mysore on the topic "Sustainability and E-Waste", on 22nd February 2025 organised by IWC Mysore Midtown.
+- Resource person on the topic "Enhancing the Teaching and Learning Process using ICT Tools", an FDP dated 4th to 8th November 2024, organised by PES College of Engineering, Mandya.
+
+**2023-2024**
+
+- Keynote Speaker in an “Intellectual Property Rights Conclave” held at BNMIT, Bangalore on 14th and 15th of March 2024
+- Resource person on the topic "Art of Writing Research Articles", an ATAL FDP dated 23rd December 2023, organised by ATME College of Engineering, Mysuru.
+
+**2021-2022**
+
+- Resource person on the topic "Human Values: The Panacea for Humanity", an ATAL FDP dated 6th March 2022, organised by VTU.
+
+**2020-2021**
+
+- Developing e-content for Microcontroller under e-Shikshana Programme-03 from 12th February 2021 to 15th May 2021
+- Resource person on the topic “Research policy and Initiatives” held on 27th April 2021 during the FDP held between 26th to 28th April 2021.
+- Developing e-content for Digital System Design under e-Shikshana Programme-04 from 14th September to 30th January 2021
+
+**2018-2019**
+
+- Developing e-content for Basic Electronics under e-Shikshana Programme-01 from 18th February 2019 to 10th May 2019.
+
+**2016-2017**
+
+- Resource person for LATEX workshop organized for PG students on 29th & 30th March 2016 at ATMECE Mysuru
+- Resource person for LATEX workshop organized for UG students from 22nd & 27th February 2016 at ATMECE Mysuru
+
+**2015-2016**
+
+- Resource person for a one-day international Symposium on neurocognitive disorders held at AIISH on 29th September 2015.
+- Resource person for FDP on LATEX on 22nd 2015 at IETE Mysuru.
+
+**2014-2015**
+
+- Resource person for LATEX workshop organized for UG students on 9th Feb 2015 at Dept. CSE, ATMECE Mysuru.
+
+**2012-2013**
+
+- Guest Lecture on “Introduction to Electronics” on 11th Oct 2012 at Vidya Vikas Institute of Engineering and Technology, Mysore
+- Guest lecture “Project planning and execution” in JSS Polytechnic for Women, Mysore
+- Resource person for “LATEX” workshops organized by IETE and ATMECE Mysuru.
+
+**TPC MEMBER**
+
+**2026-2027**
+
+- 9th International Conference on Soft Computing, Control and Mathematics (SCM 2026) December 30-31, 2026, Virtual Conference https://scm2026.org/
+- 12th International Conference on Natural Language Computing (NATL 2026) to be held in Sydney, Australia on December 19 ~ 20, 2026 https://dmdbs.org/natl/
+- 18th International Conference on Web services & Semantic Technology (WeST 2026) to be held in Zurich, Switzerland on November 27 ~ 28, 2026. https://nlpta2026.org/west/index
+- 16th International Conference on Digital Image Processing and Pattern Recognition (DPPR 2026)" to be held in Zurich, Switzerland on November 27 ~ 28, 2026. https://www.dppr2026.org/
+- 4th International Conference on Information Technology, Control and Automation (ITCAU 2026) to be held in Melbourne, Australia on November 14 ~ 15, 2026 https://csitai2026.org/itcau/index
+- 18th International Conference on Wireless & Mobile Network (WiMo 2026) " to be held in October 24 ~ 25, 2026, Vienna, Austria https://www.wimo2026.org/committee
+- 15th International Conference of Networks and Communications (NECO 2026) to be held on September 19 ~ 20, 2026, Copenhagen, Denmark. https://wimoa2026.org/neco/committee
+- 4th International Conference on Computer Graphics, Animation & Signal Processing (CGASP 2026) ” to be held in August 27 ~ 28, 2026, virtually. https://www.cgasp2026.org/committee
+- 7th International Conference on VLSI & Embedded Systems (VLSIE 2026)" to be held on August 15 ~ 16, 2026, Melbourne, Australia https://cst2026.org/vlsie/committee
+- 17th International Conference on Data, AI and Machine Learning Systems (DAIMLS 2026) to be held on August 15 ~ 16, 2026, Melbourne, Australia https://dms2026.org/committee
+- 5th International Conference on IOT, Cloud and Big Data (IOTCB 2026) ” to be held in July 29 ~ 30, 2026, Virtually https://iotcb2026.org/committee
+- 18th International Conference on Wireless & Mobile Networks (WiMoNe 2026) " to be held in July 16 ~ 17, 2026, London, United Kingdom https://www.wimo2026.org/committee
+
+**2025-2026**
+
+- 10th International Conference on Chemical Engineering (CHEME 2026)April 25 ~ 26, 2026, Copenhagen, Denmark. https://meche2026.org/cheme/committee
+- 5th International Conference on AI, Machine Learning in Communications and Networks (AIMLNET 2025) to be held on October 18-19, 2025, Sydney, Australia
+- 11th International Conference on Signal and Image Processing (SIGPRO 2025), October 25 ~ 26, 2025, Vienna, Austria
+- 11th International Conference on Software Engineering (SOFT 2025), May 17~ 18, 2025, Zurich, Switzerland
+
+**2023-2024**
+
+- 10th International Conference on Cryptography and Information Security (CRIS 2024) to be held in April 20 ~ 21, 2024, on Melbourne, Australia https://sites.google.com/view/cris- 2024/program-committee
+- 10th International Conference on Software Engineering (SEC 2024), April 20 ~ 21, 2024, Melbourne, Australia, https://sites.google.com/view/sec-2024/program-committee
+- 2nd International Conference on Education in Post-Pandemic (EDUPAN 2024)
+- March 09 ~ 10, 2024, Virtual Conference https://edupan2024.org/committee
+- 5th International Conference on Machine Learning, IOT and Blockchain (MLIOB 2024), February 17 ~ 18, 2024, Dubai, https://sites.google.com/view/mliob-2024/program-committee
+- 4th International Conference on Advances in Software Engineering (ASOFT 2023), September 16 ~ 17, 2023, Copenhagen, Denmark, https://sites.google.com/view/asoft-2023/program- committee
+- 9th International Conference on Computing and Informatics (ICOCI2023) is scheduled on 13 and 14 September 2023 in Kuala Lumpur. https://soc.uum.edu.my/icoci/2023
+- 12th International Conference on Digital Image Processing and Vision (ICDIPV 2023), July 29 -30, 2023, London, United Kingdom, https://itcse2023.org/icdipv/committee
+- 8th International Conference on Data Mining & Knowledge Management (DaKM 2023), July 22 ~ 23, 2023, Toronto, Canada https://ccsit2023.org/dakm/committee
+
+**2022-2023**
+
+- 9th International Conference on Software Engineering (SEC 2023), May 20 ~ 21, 2023, Zurich, Switzerland https://sites.google.com/view/sec-2023/program-committee
+- 4th International Conference on Big Data (CBDA 2023), May 20 ~ 21, 2023, Zurich, Switzerland https://cosit2023.org/cbda/committee
+- 4th International Conference on Machine Learning & Trends (MLT 2023), March 25- 26, 2023, Sydney, Australia
+- 9th International Conference on Artificial Intelligence and Applications (AIFU 2023), March 18-19, 2023, Vienna, Austria https://www.ccsea2023.org/aifu/committee
+- 4th International Conference on Natural Language Processing, Information Retrieval and AI (NIAI 2023) February 18-19, 2023, Dubai, UAE https://ccseit2023.org/niai/committee
+- 4th International Conference on Machine Learning and Soft Computing (MLSC 2023), January 28-29, 2023, Copenhagen, Denmark https://acsty2023.org/mlsc/committee
+- 4th International Conference on Artificial Intelligence and Big Data (AIBD 2023), January 28- 29, 2023, Copenhagen, Denmark https://acsty2023.org/aibd/committe
+- International Conference on Computer Science and Machine Learning, January 2-3, 2023, Zurich, Switzerland https://aisca2023.org/csml/committee
+- 8th International Conference on Software Security (ICSS 2022) on December 23 ~ 24, 2022, Sydney, Australia https://cndc2022.org/icss/committee
+- 3rd International Conference on Data Science and Applications (DSA 2022) on December 23 ~ 24, 2022, Sydney, Australia https://cndc2022.org/dsa/committee
+- 8th International Conference on Information Technology Convergent Services (ITCON 2022) November 19 ~ 20, 2022, Zurich, Switzerland https://sites.google.com/view/itcon2022/program-committee
+- 8th International Conference on Fuzzy Logic Systems (Fuzzy 2022), November 19 ~ 20, 2022, Zurich, Switzerland https://sites.google.com/view/fuzzy-2022/program-committee
+- 9th International Conference on Artificial Intelligence & Applications (ARIA 2022), September 17~18, 2022, Copenhagen, Denmark https://sites.google.com/view/aria--- 2022/program-committee
+- 8th International Conference on Artificial Intelligence and Soft Computing (AIS 2022) Conference held in August 20~21, 2022, Chennai, India. https://csit2022.org/ais/committee
+- 3rd International Conference on Natural Language Processing and Applications (NLPA 2022), August 20 -21, 2022, Chennai, India - https://csit2022.org/nlpa/committee
+- 5th International Conference on Civil Engineering and Urban Planning (CEU 2022)
+
+**2021-2022**
+
+- 8th International Conference on Artificial Intelligence (ARIN 2022) to be held in Sydney, Australia on June 18 ~ 19, 2022 https://sites.google.com/view/arin-2022/program-committee
+- International Conference on Advances in Computing & Information Technologies (CACIT 2021) https://sites.google.com/view/cacit-2022/program-committee
+
+**2017-2018**
+
+- International Conference on Electronics, Communication, Computer Technologies and Optimization Techniques (ICEECCOT-2017), 15 - 16 December 2017, GSSS Institute of Engineering & Technology for Women.
+
+**EDITORIAL BOARD MEMBER**
+
+- Editorial board member of IJECE-Seventh Sense Research Group (https://www.internationaljournalssrg.org/IJECE/editorial-board.html)
+- Board Member IJETT (Seventh Sense Research Group), Thomson Reuters, Google Scholar
+- Editorial Board member IRJET Google Scholar
+- Member of Program Committee, ICITCS 2017 IEEE
+- Editorial Board Member, Journal of Child and Adolescent Psychiatry, Scopus
+- Editorial Board member, International Journal of Thyroid Research
+- Member of Editorial Team, International Journal of Applied Mathematics and Machine Learning (IJAMML) (ISSN NO: 2394-2258)
+
+**SESSION CHAIR**
+
+**2025-2026**
+
+- Second International Conference on AI, Computation, Communication and Network Security (AICCoNS 2026) held at the University of Wollongong in Dubai, 28-30 April 2026.
+- IEEE International Conference on Communication, Computer, and Information Technology (IC3IT-2025) scheduled for October 24–25, 2025, convened by The Mysuru Royal Institute of Technology, Mandya
+
+**2024-2025**
+
+- 9th International Conference on Human Values in Higher Education (ICHVHE 2024) Value- based Education for Humane Society (including SDGs) Worldwide Online, 22nd to 24th November 2024, Convened by SRM University in association with AICTE
+- Session Chair for IEEE International Conference on Data Science and Information Systems, IEEE Mysorecon 2024, organised by Vidya Vikas College of Engineering, Mysuru, India, held on 30th & 31st August 2024.
+- Session chair for the 2nd IEEE International Conference on Networks, Multimedia and Information Technology (NMITCON-2024) at NITTE Meenakshi Institute of Technology on 9th-10th August 2024.
+
+**2023-2024**
+
+- Session chair for IEEE MysuruCON-2023, the 3rd edition of the Flagship international conference series of IEEE Mysuru subsection, hosted by Malnad College of Engineering, Hassan, on 1-2 December 2023.
+- Session chair for IEEE INDISCON-2023 organised by IEEE Mysuru subsection at GSSS Institute of Engineering & Technology for Women on 5th August-7th August 2023
+
+**2022-2023**
+
+- Session Chair for IEEE International Conference on Data Science and Information Systems, ICDSIS 2022, organised by Malnad College of Engineering, Hassan, India, on 29th & 30th July 2022.
+
+**2021-2022**
+
+- Session chair for IEEE International Conference on Distributed Computing and Electrical Circuits and Electronics (ICDCECE-2022), organised by Ballari Institute of Technology and Management, Ballari, on 23rd & 24th April 2022.
+
+**2018-2019**
+
+- Session chair for IETE National Conference held in IETE Mysore centre on Saturday, 4th May 2019.
+- Session chair for the IEEE International Conference ICIETS 2018, organised by NIE Institute of Technology, Mysore, on 20th & 21st September 2018
+- Session chair for the IEEE International Conference ICNTET organised by GRT Institute of Engineering &Technology, Tiruttani, Tamil Nadu, on 7th & 8th September 2018
+
+**2015-2016**
+
+- Session Chair for National Conference held at GMIT Davanagere on 4th September 2015
+
+**JURY MEMBER**
+
+**2025-2026**
+
+- Jury member for PRAKALP: State Level Project Presentation organised by NIE IEEE Student Branch, in collaboration with the IEEE Mysore Subsection and the Department of Electronics and Communication Engineering, NIE, held on 15th November 2025.
+
+**2024-2025**
+
+- Jury member for IEEE Project Expo 2025 held on 29th April 2025, organised by Navkis College of Engineering, Hassan (NCEH), Hassan
+- Judge during the "Internal Hackathon, for SIH 2024" on 10th September 2024, Organised by the Department of Computer Science, School of Computing, Amrita Vishwa Vidyapeetham, Mysuru Campus, Mysuru.
+
+**2022-2023**
+
+- External Supervisor for final year VTU students' innovative projects held at Bahubali College of Engineering, Shravana Belagola, Hassan, on 11th July 2022
+
+**2021-2022**
+
+- Jury member for the National-level project exhibition organised by NIE Mysuru on 27th April 2022.ICDSIS
+- External Evaluator for the online event of the National level project exhibition 2022, NIE, Mysuru, associated with IETE, Mysuru, on 27th April 2022
+- Jury member for International Women’s Day 2022, ATMECE.
+
+**2020-2021**
+
+- Jury member for International Women’s Day 2020, ATMECE.
+
+**2018-2019**
+
+- Jury Member for Project Expo organised by the Dept of Electrical and Electronics Engineering, ATMECE, Mysore on 10th May 2019
+- Jury Member for Project Expo organised at IETE, Mysore on 4th May 2019
+- Jury member for the Open Day Project Exhibition Shakthi Sthaavara- 2019, organised by the Dept of Electrical and Electronics Engineering, GSSSIETW, Mysore, on Friday, 3rd May 2019
+
+**2015-2016**
+
+- Jury Member for TechNIEIT 2016 held on 2nd May 2016
+
+**REVIEWER**
+
+**2025-2026**
+
+- IEEE International Conference on Communication, Computer, and Information Technology (IC3IT-2025), organised at Mysuru Royal Institute of Technology, Mandya, 24th October 2025
+- International Conference on NMITCON organised by Nitte Meenakshi Institute of Technology, Bengaluru, on 1st and 2nd August 2025.
+
+**2024-2025**
+
+- International Conference on Intelligent Computing and Knowledge Extraction (ICICKE- 2025) organised by the School of Engineering and Technology, CMR University, Bengaluru,6th-7th June 2025.
+- International Conference on ICISCN-2025 organised by Lingaraj Appa Engineering College, Bidar.24-25 January 2025.
+- 2nd International Conference on ICIICS-2024 organised by Sharnbasava University, Kalburgi, 2023 November,2024
+- International Conference on Software, Systems and Information Technology (SSITCON- 2024) organised by the Department of Computer Science Engineering and Department of Information Science Engineering, Sri Siddhartha Institute of Technology, Tumakuru on 18th -19th October 2024.
+- IEEE International Conference on Distributed Systems, Computer Networks and Cybersecurity ICDSCNC 2024 organised by Sri Krishna Institute of Technology, Bangalore, 20th -21st September 2024.
+- IEEE Mysurucon 2024- 4th edition of the flagship international conference of the IEEE Mysuru subsection in association with the IEEE Bangalore section, hosted by Vidya Vikas Institute of Engineering & Technology, Mysuru, on 30th and 31st August 2024
+- International Conference on Intelligent Algorithms for Computational Intelligence Systems (IACIS) organised by Navik’s College of Engineering, Hassan (NCEH), 23rd- 24h August 2024.
+
+**2023-2024**
+
+- IEEE International Conference on Emerging Technologies in Computer Science for Interdisciplinary Applications (ICETCS) conference, 22nd to 23rd April 2024, held at BMS College of Engineering, Bangalore
+- 2nd International Conference on Integrated Circuits and Communication Systems (ICICACS - 2024) organised by Department of Electronics and Communication Engineering, H.K.E. SOCIETY'S Sir M Visvesvaraya College of Engineering, Raichur, during 23rd & 25th February 2024
+- First International Conference on ICIICS-2024 organised by Sharan Basava University, Kalburgi,24-25 November 2023
+- IEEE International Conference on Evolutionary Algorithms and Soft Computing Techniques (EASCT 2023) Organised by RV Institute of Technology & Management, Bengaluru, 20th - 21st October 2023
+- AICTE Sponsored IEEE International Conference on Networks, Multimedia and Information Technology (NMITCON) is organised at Nitte Meenakshi Institute of Technology, Bengaluru, India, during 1st and 2nd September 2023 in association with IEEE Bangalore Section.
+
+**2022-2023**
+
+- IEEE International Conference on Applied Intelligence and Sustainable Computing (ICAISC 2023) Organised by SDM, Dharwad, 16th -17th June 2023
+- International Conference on Applied Intelligence and Sustainable Computing (ICAISC- 2023) from 16th to 17th June 2023.
+- International Conference on Health Informatics (HEIN 2023)
+- 2nd IEEE conference on Distributed Computing and Electrical Circuits and Electronics (ICDCECE-2023) organised by Bellari Institute of Technology and Management, Ballari, India, in association with Bangalore section on 29th-30th April 2023
+- ICMNWC-2022 conference on 2nd-3rd December 2022.
+- CISCON-2022, October 28 & 29, 2022, Biomedical Engineering-Applications, Basis and Communications (Scopus Indexed)
+- IEEE MYSURUCON 2021 -The 2nd edition of the Mysuru subsection Flagship International Conference on 16th & 17th October 2022.
+- 8th International Conference on Electronics, Computing and Communication Technologies, IEEE CONECCT on July 08-10, 2022.
+- 10th International Conference of Artificial Intelligence and Fuzzy Logic (AI & FL 2022).
+
+**2021-2022**
+
+- International Conferences on Circuits, Controls & Communications (CCUBE) 23 Dec-24 Dec 2021, RNSIT
+- IEEE MYSURUCON 2021 -The First edition of the Flagship International Conference Series in association with IEEE Bangalore Section at NAVKIS College of Engineering, Hassan on 24th & 25th October 2021
+- IEEE Region Humanitarian Technology Conference, R10 HTC, 30 Sep-2 Oct 2021, IEEE Bangalore section at Bangalore.
+
+**2020-2021**
+
+- IEEE Bangalore Humanitarian Technology Conference (B-HTC) , 08th October 2020.
+
+## Publication Details
+
+**TEXTBOOK**
+
+**2021-2022**
+
+- Dr. S R Bhagyashree, Guru Prasad K N, Pradeep Kumar Y, Shalini V S, Harini R on” Basic Electronics”, ISBN No 978-1-64429-040-8, May 2021
+
+**BOOK CHAPTERS**
+
+**2026**
+
+- Ashvini Alashetty, Saliha Bathool, H. R. Archana, Shaista Tarannum, A. P. Jyothi, Shreyanka Subbarayappa & S R Bhagyashree “A Longitudinal Analysis of Crop Production Trends and Economic Value Across Canadian Provinces” Published 01 May 2026 Publisher Name Springer, Cham https://link.springer.com/chapter/10.1007/978-3-032-21013-5_33
+- Tarannum, S., Jyothi, A. P., Balaji, S. H., Patel, V., Jayaprasad, K. N., Kumbar, S. S., Veerbhan Patel, K. N. Jayaprasad, Shashank S. Kumbar, S. R. Bhagyashree, Shreyanka Subbarayappa, and N. Bhavatarini (2025, August). Intelligent Monitoring and Threat Classification: A Machine Learning-Driven Framework for Enhancing Cybersecurity in SDN- Based Healthcare Networks. In International Conference on Computing and Communication Networks (pp. 206-219). Cham: Springer Nature Switzerland. Published 25 January 2026 https://link.springer.com/chapter/10.1007/978-3-032-14189-7_19
+- R Thilagavathy, K A Sumithradevi, S R Bhagyashree, A Anisha, M P Saagar “Design, development and performance analysis of microstrip array antenna for fifth-generation application”, Information and Communication Systems, CRC Press, pp No 959-965, Volume 1, 2026,
+- Jyothi, A. P., Tarannum, S., Subbarayappa, S., Bhavatarini, N., & Bhagyashree, S. R. (2025, August). ANF-DRL: Adaptive Neuro Fuzzy and Deep Reinforcement Learning for Optimized Energy Efficiency in Wireless Sensor Networks. In International Conference on Computing and Communication Networks (pp. 74-86). Cham: Springer Nature Switzerland.
+
+**2025**
+
+- Sindi, A., Asha, M., Bhagyashree, S. R., & Pavithra, A. C., “Energy Efficiency Analysis in Network-on-Chip Transceivers with Adaptive Methods” In World Conference on Information Systems for Business Management (pp. 611-620). Singapore: Springer Nature Singapore, Lecture Notes in Networks and Systems, LNNS, volume 1255, pp 611–620, https://link.springer.com/chapter/10.1007/978-981-96-1747-0_50
+- Bhagyashree, S. R., Joyce, L., Chandrakanath, J., Hannan, A. K., & Chetana, S. (2024, September). Bridging the Gap in Micro Grid Solutions for Reliable and Continuous Renewable Energy. In World Conference on Information Systems for Business Management (pp. 395- 403). Singapore: Springer Nature Singapore, Smart Innovation, Systems and Technologies, SIST, Volume 430, pp 395–403, https://link.springer.com/chapter/10.1007/978-981-96-1206- 2_30
+
+**2024**
+
+- Garg, Sheetal, and S. R. Bhagyashree. "Improving Efficiency of Spinal Cord Image Segmentation Using Transfer Learning Inspired Mask Region-Based Augmented Convolutional Neural Network." International Conference on Data Analytics & Management. Singapore: Springer Nature Singapore, Jan 2024, Lecture Notes in Networks and Systems, volume 785, 245-262, https://link.springer.com/chapter/10.1007/978-981-99-6544-1_19
+
+**2023**
+
+- Bhagyashree, S.R., Sukrutha, A.J., Pooja, R., Sheetal, N., Swathi, B.S. (2023). A Handheld Visitor Guidance Device. In: Shakya, S., Papakostas, G., Kamel, K.A. (eds) Mobile Computing and Sustainable Informatics. Lecture Notes on Data Engineering and Communications Technologies, vol 166. Springer, Singapore. https://doi.org/10.1007/978-981- 99-0835-6_46, May 2023, https://link.springer.com/chapter/10.1007/978-981-99-0835-6_46
+
+**2021**
+
+- Sheetal Garg, and S. R. Bhagyashree “Spinal Cord MRI Segmentation Techniques and Algorithms: A Survey”, SN Computer Science 2.3 (2021): 1-9. 10.1007/s42979-021-00618-4, May 2021, https://link.springer.com/article/10.1007/s42979-021-00618-4
+
+**2019**
+
+- Garg S., Dr. Bhagyashree S.R. (2020) “Detection and Classification of Tumors Using Medical Imaging Techniques: A Survey. In: Balaji S., Rocha Á., Chung YN. (eds) Intelligent Communication Technologies and Virtual Mobile Networks. ICICV 2019. Lecture Notes on Data Engineering and Communications Technologies, Vol. 33. Springer, Cham,, Online ISBN 978-3-030-28364-3 https://link.springer.com/chapter/10.1007/978-3-030-28364-3_35
+- Dr. Bhagyashree S R, Sonal Singh T and Likhitha S Padmini Kiran J “Vehicle Speed Warning System and Wildlife Detection Systems to Avoid Wildlife-Vehicle Collisions”, Springer Lecture Notes in Electrical Engineering, Vol .545, pp961-968, April 2019, DOI: 10.1007/978- 981-13-5802-9_84, Part of ISBN 978-981-13-5802-9, 2019
+- Dr. Bhagyashree S R, Dr. Murali Krishna, “Investigating the Impact of Various Feature Selection Techniques on the Attributes used in the Diagnosis of Alzheimer’s Disease”, Springer Lecture Notes in Electrical Engineering, Vol .30, pp 1815-1823, Jan 2019, DOI: 10.1007/978-3-030-00665-5_166, Part of ISBN: ISBN 978-3-030-00664-8
+
+**2018**
+
+- Dr. Bhagyashree S R, Dr. Sheshadri H S, Alzheimer's disease, DEMENTIA: ADVANCES AND TREATMENT, pp1-16, May 2018, ISBN: 978-93-87500-12-9
+
+**2016**
+
+- Dr. H S Sheshadri, Dr. A. Kandaswamy, Dr. Arunkumar M.N, Bhagyashree S R, Manoj Kumar. S. B, Manojkumar S. B., C. Anjanappa, “MEDICAL IMAGE ANALYSIS A RESEARCH OUTCOME”, published by RIP Research India Publications, ISBN: 978-93- 84443-21-4, 2016.
+
+**H-INDEXED JOURNALS**
+
+**2026**
+
+- S. R. Bhagyashree, Guddappa Halligudra, Anupama Sindagi, Madhu Nagaraj, C. Shyamala, Shaista Tarannum, R. Thailagavathy, T. R. Yashavantha Kumar, “Implementation of the soil health monitoring system to achieve better yield”, IJAPE, Vol.15, Issue 1,2026 https://ijape.iaescore.com/index.php/IJAPE/article/view/2175
+- Chetana, S., Kavitha, R. S., Halligudra, G., & Bhagyashree, S. R. (2025). Investigation and Characterisation of Nanoparticles from Temple Bell Composites for Regulating Microorganisms in Temple Environments. Journal of The Institution of Engineers (India): Series D, 1-11. https://link.springer.com/article/10.1007/s40033-025-00932-8
+
+**2024**
+
+- Garg, Sheetal, and Bhagyashree Raghavan. "Comparison of machine learning algorithms for the classification of spinal cord tumor." Irish Journal of Medical Science (1971-) Volume 193, pages 571–575, 2024, https://link.springer.com/article/10.1007/s11845-023- 03487-3, 2024 (Scopus Indexed, Q3 Rank, H index -38)
+
+**2022**
+
+- Sheetal Garg, and S. R. Bhagyashree. "COMPARATIVE ANALYSIS OF VARIOUS FILTERS FOR DENOISING OF THE SPINAL CORD MRIs." Biomedical Engineering: Applications, Basis and Communications (2022): 2250027, DOI: 10.4015/S1016237222500272, June 2022(Scopus Indexed, Q4 Rank, H index -23)
+
+**2017**
+
+- Dr. S R Bhagyashree, Kiran Nagaraj, Fall Caroline H. D. Martin Prince & Murali Krishna, “Diagnosis of Dementia by Machine learning methods in Epidemiological studies: a pilot exploratory study from south India”, Springer-Social psychiatry and psychiatric epidemiology, 53(1), pp 77-86, July 2017, ISSN 0933-7954, DOI: 10.1007/s00127-017-1410-0, (Scopus Indexed, Q1 Rank, H index -108)
+- Bhagya Shree S R and Dr. H S Sheshadri, “Diagnosis of Alzheimer’s disease using naïve Bayesian classifier”, Springer –NCAA, vol. 27, Issue-6, pp 1-10, Aug-16, ISSN: 0941-0643, doi.org/ 10.1007/s00521-016-2416-3, (Scopus Indexed, Q2 Rank, H index -57)
+
+**2016**
+
+- S R Bhagya Shree, Dr. H S Sheshadri, Dr. Murali Krishna “Diagnosis of Alzheimer’s Disease Using Rule Based Approach”, Indian Journal of Science and Technology, Vo9, Issue3, PP 1-6, April 2016, ISSN: 9746846, DOI: 10.17485/ijst/2016/v9i13/84496(Scopus Indexed, Q2 Rank (2016), H index -33)
+
+**IEEE PROCEEDINGS**
+
+**2023**
+
+- S. Garg and B. S.R, "Design of an Efficient Bioinspired Multi-Domain Feature Processing Model for Identification of Spinal Cord Tumours via Convolutional Networks," 2023 IEEE World Conference on Applied Intelligence and Computing (AIC), Sonbhadra, India, 2023, pp. 703-714, doi: 10.1109/AIC57670.2023.10263973.
+
+**2022**
+
+- Dr. Bhagyashree S R and Murali Krishna, "Diagnosis of Alzheimer’s Disease using Multi- Layer Perceptron Network," 2022 IEEE India Council International Subsections Conference (INDISCON), August 2022, pp. 1-5, IEEE ISBN:978-1-6654-6601-1, DOI: 10.1109/INDISCON54605.2022.9862895
+- Dr. Bhagyashree S R and Muralikrishna, "Clinical Diagnosis of Alzheimer’s Disease Employing Support Vector Machine," 2022 IEEE International Conference on Distributed Computing and Electrical Circuits and Electronics (ICDCECE), June 2022, pp. 1-5, IEEE ISBN:978-1-6654-8316-2 DOI: 10.1109/ICDCECE53908.2022.9792897.
+
+**2017**
+
+- Dr. Bhagyashree S R and Prajwala Simha S N “Image Encryption using Discrete Radon Transformation and Non-chaotic Substitution” Proc. of IEEE International Conference on Signal Processing and Communication, Vol. 2, Tamil Nadu, India, November 2017, pp. 1-4, IEEE ISBN: 978-1-5090-3239-6, 2017, DOI: 10.1109/ICECCT.2017.8117847
+
+**2015**
+
+- Dr. H S Sheshadri, S R Bhagya Shree and Murali Krishna, “Diagnosis of Alzheimer’s disease employing neuropsychological and classification techniques”, Kuala Lumpur, Malaysia, August 24th-27th, 2015, IEEE ISBN: 978-1-4673-6537-6/15, DOI: 10.1109/ICITCS.2015.7292973
+
+**2014**
+
+- S R Bhagya Shree, Dr. H S Sheshadri, R Shiva Kumar and H S Vinay Kumar, “Design of Embedded system for tracking and locating the patient suffering from Alzheimer’s disease”, PARK College of Engineering and Technology, Coimbatore-641659, Tamil Nadu, India, Dec 18th – 20th, 2014, IEEE ISBN: 978-1-4799-3975-6, DOI: 10.1109/ICCIC.2014.7238291
+- S R Bhagya Shree and Dr. H S Sheshadri, “An initial investigation in the diagnosis of Alzheimer\`s disease using various classification techniques”, PARK College of Engineering and Technology, Coimbatore-641659, Tamil Nadu, India, Dec 18th – 20th, 2014, IEEE Digital Explore IEEE ISBN: 978-1-4799-3975-6, DOI:10.1109/ICCIC.2014.7238300
+- Bhagya Shree S R and Dr. H S Sheshadri, “An approach to preprocess data in the diagnosis of Alzheimer\`s disease”, Changchun, China, 13-14 Dec. 2014. IEEE Digital explores IEEE ISBN No 978-1-4799-4765-2, pp135-139, EI Compendex Accession No. 2015160075195 Article no. 7062522, DOI:10.1109/CCIOT.2014.7062522
+- S R Bhagya Shree, P Chandra Shekar, A Arjun, GR Manoj, A Nithin and Ravitheja S Raj, “Automated Medication Dispensing System”, K L University, Vijayawada, AP, 11th -13th September 2014, IEEE Digital explore IEEE ISSN: 2151-7703 DOI:10.1109/WOCN.2014.6923079
+
+**2011**
+
+- Manoj Kollam, S R Bhagyashree, “ZigBee wireless sensor for better interactive Industrial automation”, Anna University, Chennai, 6-8 Dec 2011, pp 304-308, IEEE Digital Explore, IEEE ISBN:978-1-4673-0671-3, DOI:10.1109/ICoAC.2011.6165193.
+
+**INTERNATIONAL JOURNALS**
+
+**2021**
+
+- Dr. Bhagyashree S R, Pradeep Kumar A Survey on Neuropsychiatric Tools and Machine Learning Approaches used in the Diagnosis of Depression, INTERNATIONAL RESEARCH JOURNAL OF ENGINEERING AND TECHNOLOGY (IRJET) 8, 114-121, Oct 2021, Google Scholar.
+- Dr S R Bhagyashree, Ragashree P, Ananya C and Thanya M. “A REVIEW ON COVID-19”, International Research Journal of Engineering and Technology (IRJET) e-ISSN: 2395-0056 Volume: 08, Special Issue | Oct 2021, Google Scholar
+
+**2020**
+
+- Dr. Bhagyashree S R, Pradeep Kumar “Machine Learning and EEG in Diagnosing Depression: A Survey”, INTERNATIONAL RESEARCH JOURNAL OF ENGINEERING AND TECHNOLOGY (IRJET) 7, 560-565, June 2020, ISSN 2395-0056, Google Scholar
+
+**2018**
+
+- Dr. Bhagyashree S R, Sukrutha A Jain, Pooja R, Swathi B S Review on Technological Aspects of Magnetic Resonance Imaging and Functional Magnetic Resonance Imaging IJETT, – Volume 59, Issue 2, pp 96-104, May 2018, ISSN: 2231-5381, Google Scholar
+
+**2017**
+
+- Dr. Bhagyashree S R, Prajwala Simha S N, Sukrutha A Jain, and Pooja B G, “Review on Diagnosis of Alzheimer’s Disease using MRI”, International Journal of Innovative Research in Science, Engineering and Technology, Vol. 6, Issue 1, pp. 1246- 1249, Jan 2017, doi.org/10.115680/IJIRSET.2017.0601135, January 2017
+
+**2016**
+
+- Bhagyashree S R, Chandan G N, and Girish M, “Image Compression using AMBTC”, International Journal of Electronics, Electrical and Computational System Vol.5, Issue-10, pp 46-54, Oct-16, ISSN 2348-117X, 2016
+- Bhagya Shree S R and Vidya, “Firefly Algorithm based data hiding technique”, International Research Journal of Engineering and Technology (IRJET) Vol. 9, Issue 8, August- 2016, ISSN 2395-0056
+
+**2014**
+
+- S R Bhagya Shree, Dr. H S Sheshadri and S Joshi, “A Review on the Method of Diagnosing Alzheimer’s Disease using Data Mining”, International Journal of Engineering Research & Technology (IJERT), vol. 3, Issue-3, pp 2417-2420, Mar-14, ISSN: 2278-0181
+- Bhagya Shree S R, Yathisha L “Design of UPS using SOC Technology”, International Journal of Electronics, Electrical and Computational System” Vol.-2, Issue-2, pp 135 – 139, Feb-14, ISSN 2348-117X.
+- S R Bhagya Shree, “An Approach in the Diagnosis of Alzheimer Disease – A Survey”, International Journal of Engineering Trends and Technology (IJETT) Vol. 7, issue- 1, pp 41- 43, Jan-14, doi.org/10.1109/CCIOT.2014.7062522, ISSN: 2231-5381
+- Chandan G N, S R Bhagya Shree and Pavithra A C, “Wired and Wireless Online Transaction System on ARM9”, IJCA, pp 19-23, Jul-15, ISBN 973-93-80888-47-3
+- S R Bhagya Shree, Anitha Raghavendra and Supraja Pranesh “MICROCONTROLLER BASED OIL DISPENSING UNIT”, IJEEDC Vol.1 issue 10 ISSN: 2320-2084 pp 1 – 2, Dec-13.
+
+**INTERNATIONAL CONFERENCE**
+
+**2026-2027**
+
+- Bhagyashree S R , Bhuvan H, Yatheesh S, Gagan K B, Vismith P U “Design and implementation of an IoT–Enabled Solar–Powered wireless charging station for electric vehicles " 2nd International Conference (ICCIDC 2026) Held in Bali, Indonesia from 26-28 November 2026
+
+**2025-2026**
+
+- Ashvini Alashetty, Saliha Bathool, H. R. Archana, Shaista Tarannum, A. P. Jyothi, Shreyanka Subbarayappa & S R Bhagyashree “A Longitudinal Analysis of Crop Production Trends and Economic Value Across Canadian Provinces” Published 01 May 2026
+- Dr. Bhagyashree S R, presenter of the paper titled ANF-DRL: Adaptive Neuro Fuzzy and Deep Reinforcement Learning for Optimized Energy Efficiency in wireless sensor networks, presented at ICCCNet-2025 on 1st-3rd August.
+- Dr. Bhagyashree S R, presenter of the paper titled MCAD: A Machine Learning-Based Cyberattacks Detector in Software -Defined Networking (SDN) for Healthcare Systems, presented at ICCCNet-2025 on 1st-3rd August.
+
+**2023-2024**
+
+- Dr. Bhagyashree S R participated as a delegate in the 9th International Conference on Human Values in Higher Education (ICHVHE 2024).
+- Dr. Bhagyashree S R participated /presented in a two-day conference on Education 2.0: NEW HORIZON IN TEACHING, LEARNING, AND ASSESSMENT jointly organised by the Teaching & Learning Centre of BITS-Pilani, Hyderabad campus, the Teaching and Learning Centre BITS Pilani KK Birla, Goa campus, and Bhavan's Vivekananda College of Science, Humanities and Commerce, Sainikpuri, Telangana on 3rd-4th January 2024.
+- Dr Bhagyashree S R, Lavita Joyce, Chandrakant J, Hannan A, K Chethan S “Bridging the gap in micro grid solutions for reliable and continuous renewable energy” in the 3rd World Conference on Bangkok, Thailand.
+
+**2022-2023**
+
+- Dr Bhagyashree S R and Murali Krishna, “Diagnosis of Alzheimer’s using Multi-Layer Perceptron Network ” , IEEE India Council (INDISCON 2022), organised by IEEE Bhubaneshwar Sub-section, Odisha, Convener during 15th – 17th July 2022
+- Dr. Bhagyashree S R, Dhanush, Chetan, Mahadeva Deepak “Impact of music on Depression – A Survey”, ICRTST 2022, ATME College of Engineering, Mysuru, 14th and 15th July 2022.
+- Dr. Bhagyashree S R, Dhanush, Chetan, Mahadeva Deepak “Impact of Pranayama on Health care”, ICRTST 2022, ATME College of Engineering, Mysuru, 14th and 15th July 2022.
+- Dr. Bhagyashree S R, Dhanush, Chetan, Mahadeva Deepak “Impact of Yoga on Health care”, ICRTST 2022, ATME College of Engineering, Mysuru, 14th and 15th July 2022.
+
+**2021-2022**
+
+- Dr. Bhagyashree S R and Murali Krishna “Clinical Diagnosis of Alzheimer’s Disease Employing Support Vector Machine” 2022 IEEE International Conference on Distributed Computing and Electrical Circuits and Electronics (ICDCECE), organized by Ballari Institute of Technology & Management, Ballari, India on 23rd & 24th April 2022
+- Dr. Bhagyashree S R, Pradeep Kumar Y “A survey on Neuropsychiatric Tools and Machine Learning Approaches used in the Diagnosis of Depression” in ICRTST-2021 organized by ATME College of Engineering, Mysuru, 8th and 9th July 2021
+- Dr Bhagyashree S R, Chaitra B, Dhanush M C, Chandan R V, D Rajkumar “Automatic watering to the plants and detection of wild animals around the field”, ICRTST 2021, ATME College of Engineering, Mysuru, 8th and 9th July 2021.
+- Dr S R Bhagyashree, Ragashree P, Ananya C and Thanya M. “A REVIEW ON COVID-19, ICRTST 2021, ATME College of Engineering, Mysuru, 8th and 9th July 2021.
+- Mrs Sheetal Garg & Dr. Bhagyashree S R,” Comparative analysis of the various filters for denoising of spinal cord MRIs”, ICRTST 2021, ATME College of Engineering, Mysuru, 8th and 9th July 2021.
+- Dr. Bhagyashree S R, Sangeetha V, Shruthi A, Saima Sadaf “Sampark-IoT Based Display Board”, ICRTST 2021, ATME College of Engineering, Mysuru, 8th and 9th July 2021.
+- Dr. Bhagyashree S R, Abhishek S, Priya Prasad, Ranjitha N “Self-Activated Medicaments Dispensing System”, ICRTST 2021, ATME College of Engineering, Mysuru, 8th and 9th July 2021.
+
+**2020-2021**
+
+- Dr Bhagyashree S R, Pradeep Kumar Y “Machine Learning and EEG in Diagnosing Depression: A Survey” ICRTST 2020, ATME College of Engineering, Mysuru, 17th & 18th June 2020.
+- Dr Bhagyashree S R “Diagnosis of Alzheimer’s Disease using multi-layer perceptron network for urban population” ICRTST 2020, ATME College of Engineering, Mysuru, 17th & 18th June 2020.
+
+**2018-2019**
+
+- Mrs. Sheetal Garg & Dr. Bhagyashree S R, “Detection and Classification of tumours using Medical Imaging Techniques: A Survey”, ICICV 2019, Francis Xavier Engineering College, Tirunelveli, 14thand 15th February 2019.
+- Dr. Bhagyashree S R, Sonal Singh T, Likhitha S Padmini and Kiran J, “Vehicle speed warning system and wildlife detection system to avoid wildlife-vehicle collisions”, ICERECT – 2018, PESCE, Mandya, August 2018.
+
+**2017-2018**
+
+- Dr. Bhagyashree S R and Prajwala Simha S N, “Image Encryption using Discrete Radon Transformation and Non-chaotic Substitution” Proc. of IEEE International Conference on Signal Processing and Communication, Coimbatore, Tamil Nadu, India, Feb 2017 (IEEE ISBN: 978-1-5090-3239-6, 2017 Vol. 2, pp. 1-4).
+
+**2015-2016**
+
+- 1.Bhagya Shree S R, Dr Caroline HD Fall and Dr Martin Prince, Dr. Murali Krishna, Dr.
+- Sheshadri H S, Dr. Kumaran Kalyanaraman, Dr. Vijay Dhanivas “Diagnosis of Dementia
+- using Rule Based Approach in the Community in South India”, World Psychiatric Congress,
+- Cochin, Sept.2015.
+- Dr. H S Sheshadri, S R Bhagya Shree and Murali Krishna, “Diagnosis of Alzheimer’s disease employing neuropsychological and classification techniques”, Kuala Lumpur, Malaysia, 24th - 27th August 2015(IEEE Digital explore IEEE ISBN: 978-1-4673-6537-6/15, doi.org/10.1109/ICITCS.2015.7292973)
+
+**2014-2015**
+
+- S R Bhagya Shree, Kiran, Chandan, Pradeep, Hamsini, Revathi and Apoorva, “Automated moisture level control of irrigation field for improving the yield of a crop”, at 2nd International Conference on Networks Information and communication, ICNIC – 2015, 18th - 20th May 2015 at SVCE, Bangalore.
+- Bhagyashree S R and Dr. H S Sheshadri, “An approach to preprocess data in the diagnosis of Alzheimer\`s disease”, Changchun, China, 13-14 Dec. 2014. (IEEE Digital explore IEEE ISBN No 978-1-4799-4765-2, pp135-139, EI Compendex Accession No. 2015160075195 Article no. 7062522″, doi.org/10.1109/CCIOT.2014.7062522)
+- S R Bhagyashree, P Chandra Shekar, A Arjun, GR Manoj, A Nithin and Ravitheja S Raj, “Automated Medication Dispensing System”, K L University, Vijayawada, AP, 11th -13th September 2014 (IEEE Digital explore IEEE ISSN: 2151-7703 doi.org/10.1109/WOCN.2014.6923079)
+
+**2013-2014**
+
+- S. R. Bhagya Shree G. N. Chandan, R. Anitha, P. Supraja and L. Shwethashree, “A Vital Parameter Monitoring System using GSM”, Elsevier proceedings, Sri Venkateshwara College of Engineering, ICNIC-2014, 18th- 20th May 2014, SVCE, Bangalore.
+
+## Proposal/Funding/Project Financial Assistance
+
+**FUNDING PROJECTS**
+
+**2021-2022**
+
+- Funded by AICTE under the scheme MODROB- ASP for establishing “Cybersecurity in Power Systems”. March 2022, F.No.9-ssllDC/MOD- ASP/Policy -l 12021 -22
+- Funded from AICTE to conduct ATAL FDP on “Implementation of National Education Policy 2020” from 24th January 2022 to 28th January 2022. F.No.2-23/AICTE/ATAL- HQ/2021-22/2101
+
+**2018-2021**
+
+- Funded from the Cognitive Science Research Initiative (CSRI) DST for a multicentric work with the title “Improving diagnosis and access to health care services for persons with dementia using Android-based applications by community health workers” for the years 2018- 2021.
+
+## Patent
+
+**PATENTS GRANTED**
+
+**2026**
+
+- Dr Bhagyashree S R, Tejaswini D., “PORTABLE SERICULTURE CHEMICAL APPLICATOR”, Date of Grant, Design Number 513421-001, 13/08/2026
+- Dr. Bhagyashree S R, Keerthi A Kumbar, Mohammed Umar, Mohammed Adnan, Nayana N Poornima S “AN AUTOMATED DISINFECTING ROBOT SYSTEM AND METHOD THEREOF” with patent application Number 202141056445 with publication Date 11/02/2022, Date of Grant 25/05/2026
+
+**2024**
+
+- Dr. Bhagyashree S R (EC), Pooja R, Sheethal N, SUKRUTHA A JAIN, SWATHI B S “A HANDHELD VISITOR GUIDANCE DEVICE, A SYSTEM AND A METHOD” with patent application Number 202241007931 with publication Date 25/02/2022, Date of Grant 25/04/2024
+
+**PATENT PUBLISHED**
+
+**2026**
+
+- Dr Bhagyashree S R, Tejaswini D., “PORTABLE SERICULTURE CHEMICAL APPLICATOR”, Date of Grant, Design Number 513421-001, 13/08/2026 (Design patent)
+- Dr Bhagyashree S R “PORTABLE EQUIPMENT FOR SPRAYING CHEMICALS ON SILKWORM” Application Number 202641002873, Published on 30-1-2026 (Utility Patent)
+
+**2024**
+
+- Sheetal Garg, Dr Bhagyashree S R “A METHOD FOR DETECTING AND CLASSIFYING SPINAL CORD TUMORS USING NEURAL NETWORKS”, with patent application Number 202411057919 published on 16th August 2024.
+- Dr Bhagyashree S R, Shashidhar R, Suresh S, Chethana U, Keerthana N “SYSTEM AND METHOD FOR IMPROVED PASSENGER EXPERIENCE AT VEHICLE STANDS” with patent application Number 202341089144 published on 12th January 2024
+
+**2023**
+
+- Dr Bhagyashree S R, Fawaz Ahmed Khan, Mohammed Adnana Hadi, Mohammed Nawaz, “SMART BED SYSTEM AND METHOD FOR MONITORING NEED OF IN-BED PATIENTS” with patent application Number 202341068559 published on 27th October 2023
+
+**2022**
+
+- Dr. Bhagyashree S R, Pavithra A C, Dhanush H V, Chethan P, Mahadev Deepak P, Nikhith Urs “MACHINE LEARNED CROP PREDICTION SYSTEM” with patent application Number 202241042713 published on 19th August 2022
+- Dr. Bhagyashree S R (EC), Pooja R, Sheethal N, SUKRUTHA A JAIN, SWATHI B S “A HANDHELD VISITOR GUIDANCE DEVICE, A SYSTEM AND A METHOD” with patent application Number 202241007931 with publication Date 25th February 2022
+- Dr. Bhagyashree S R, Keerthi A Kumbar, Mohammed Umar, Mohammed Adnan, Nayana N Poornima S “AN AUTOMATED DISINFECTING ROBOT SYSTEM AND METHOD THEREOF” with patent application Number 202141056445 with publication Date 11th February 2022
+
+**2018**
+
+- Dr. Bhagyashree S R, Chandrashekhar P, Priya Prasad, Abhishek S, N Ranjitha, Manoj G R, Arjun A, Nithin, Ravitheja S Raj, “AUTOMATED SMART MEDICINE DISPENSING DEVICE” with patent application Number 201841011210.
+
+## FDPs/Conferences/Workshops/STTP/MOOC Certification
+
+**MOOC/ ARPIT/ SWAYAM CERTIFICATIONS**
+
+**2024-2025**
+
+- Completed “Introduction to Basic Spoken Sanskrit and Intermediate Level of Spoken Sanskrit”, Jul-Oct 2024, (12-week course) with ELITE certification
+
+**2020-2021**
+
+- Completed “Agile Leadership Principles and Practices” on January 17, 2022, a course of study offered by USMx, an online learning initiative of the University System of Maryland.
+- Completed SWAYAM's “ANNUAL REFRESHER PROGRAMME IN TEACHING (ARPIT) - 2021” during 2020-21.
+
+**2019-2020**
+
+- Completed SWAYAM's “Basic course in Bio-Medical Research” May- June 2020
+- Completed GSE3x: Introduction to Data Wise: A Collaborative Process to Improve Learning & Teaching, a course of study offered by HarvardX, an online learning initiative of Harvard University. 17th May 2020
+
+**2009-2010**
+
+- Mission 10x Certificate in Teaching and Learning, Wipro, April 2009
+
+**2008-2009**
+
+- High Impact Teaching Skills, Dale Carnegie Training, October 2008.
+
+**FDP/ WORKSHOP PARTICIPATED**
+
+**2026-27**
+
+- Participated in exclusive higher education leadership gathering tilted “Shaping the future – An interaction with leaders of Indian higher education” organised by The Art of Living, held on 29th November 2026
+- Participated in a Workshop on Industry – Academia Workshop 2.0 Quantum Technologies to be held on 22nd August 2026 at IIT Alumni Centre Bengaluru.
+- Participated in Annual Regional Meet for UHV Volunteers from 20th to 22nd February 2026, held at SMT Institute of Science and Technology, Chennai
+
+**2025-26**
+
+- Participated in an FDP on “Strategic Planning and Institutional Development”. Organised at National Institute of Technology (NIT) Calicut from 15th June to 19th June 2026.
+
+**2024-2025**
+
+- Participated in an FDP on “Indian Knowledge System (IKS)” Organised at ATMECE, Mysuru, from 5-7 March 2025
+
+**2023-2024**
+
+- Participated in a workshop on “Nuclear energy -Development for societal benefits” at ATMECE on 26th October 2023.
+
+**2021-2022**
+
+- Participated in “Research publication indexing” jointly organized by IEEE-EBSCO and ATME College of Engineering, Mysore on 13th June 2022
+- Participated in the Capacity Building Workshop on “Cyber-Physical System-Modelling, Simulation and Analysis” organized by IEEE India Council in association with IEEE SRM Student Branch, SRMIST, Kattankulathur, IEEE Pune Section, IEEE Education Society, Hyderabad Section and IEEE WIE, Madras Section during 3rd to 4th, June 2022.
+- Participated in a workshop on “User awareness program jointly organised” at ATMECE on 24th November 2021.
+- Participated in the University Distinguished Lecture titled “Science, Technology and Innovation Policy 2020: A Transformative S&T Agenda” delivered by Prof. Sandeep Verma, Secretary of the Science and Engineering Research Board (SERB), DST, Government of India, organized by SRM University-AP, held on 30th October 2021.
+
+**2020-2021**
+
+- Participated in AICTE-ISTE-approved Orientation/Refresher Programme on “Accreditation: An Accelerator for Quality Improvement in Engineering Education” held from 22nd April 2021 to 28th April 2021, organized by S.D.M. College of Engineering and Technology, Dharwad, Karnataka.
+- Participated in FDP on “New Avenues and Role of Faculty in Effective Implementation of NEP-2020 in HEIs” organized on 29th January 2021 by ATME College of Engineering, Mysuru
+- Participated in the National Education conclave on “Reimagining University Education with a Heart-centre approach” on 12th & 13th January 2021, organized by Heart Fullness Education Trust
+- Participated in the Three Days Faculty Development Program on "Importance of NAAC Accreditation in Higher Education Institutions" from 09th November 2020 to 11th November 2020, Organized by ATME College of Engineering, Mysuru.
+- Participated and completed the online workshop on Universal Human Values on the theme “Inculcating Universal Human Values in Technical Education” from 26th to 30th May 2020, as organized by the All-India Council for Technical Education (AICTE).
+- Participated and completed the online workshop on Universal Human Values on the theme “Inculcating Universal Human Values in Technical Education” from 2nd to 6th May 2020, as organized by the All-India Council for Technical Education (AICTE).
+- Participated in a workshop on Virtual labs at ATMECE on 26th October 2019.
+
+**2017-2018**
+
+- Participated and completed a 3-day “Faculty Development Program for Student Induction (FDP-SI)” from 18th to 20th June 2018 at Sahyadri College of Engineering and Management, Mangalore, organized by All India Council for Technical Education (AICTE).
+- Participated in three days of FDP on “ARM Cortex and M3 controllers” from 14th December to 16th December 2017, organized by the Department of ECE, ATMECE, Mysuru in association with VTU Belagavi, ALS Bengaluru & IETE Mysuru centre.
+
+**2014-2015**
+
+- Participated in a one-day National level workshop on “Interfacing innovation and IPR for Diffusion of Technology” organized by ATME College of Engineering, Mysuru on 19th January 2015.
+- Participated in FDP on “LabVIEW” organized by the Department of ECE, ATME College of Engineering, Mysuru on 8th January 2015.
+
+**WEBINAR/SEMINAR PARTICIPATED**
+
+**2020-2021**
+
+- Participated in a national webinar on “NEP 2020: Vision to Action” on 13th May 2021, IIIT Kalyani
+- Participated in the Webinar on “How to write Proposals for Funding” organized on 31st December 2020 by ATME College of Engineering in association with IEEE Student Branch Bangalore Section
+- Participated in the Webinar on “Importance of Citations and Indexing” on 21st October 2020, organized by ATME College of Engineering in association with IEEE Student Branch Bangalore Section.
+- Participated in the Webinar on “Scientific Writing for Journals” on 30th September 2020, organized by Springer Nature in collaboration with VTU
+- Participated in the Webinar on “Teaching Pedagogy” on 17th July 2020, organized by the Department of Electronics and Communication Engineering, ATME College of Engineering, Mysuru.
+- Participated in the Webinar on "Long-term Impact of COVID-19 Pandemic on Healthcare Scenario in India", held on 13 JULY 2020, organized by Field Outreach Bureau, Mysuru, Ministry of Information and Broadcasting, in association with Sarada Vilas College of Pharmacy, Mysuru, Alzheimer’s & Related Disorders Society of India, Mysuru (ARDSI), Apna Desh, Mysuru, Association of Pharmaceutical Scientists & Educators (APSE)
+- Participated in a three-day webinar on “Latest Technologies” (Cloud Computing, Machine Learning, Artificial Intelligence), from 9th July 2020 to 11th July 2020, organized by the Department of Computer Science and Engineering, ATME College of Engineering, Mysuru,
+- Participated in an online Webinar on the topics “Women's Rights under the Constitution” and “Vishaka Guidelines on Sexual Harassment” on 04th July 2020, organized under the Women's Cell, Visvesvaraya Technological University, “Jnana Sangama”, Belagavi
+
+**2019-2020**
+
+- Participated in a webinar series on “Humanitarian Technologies” from 13th to 23rd April 2020, organised by the IEEE Bangalore section.
+
+## Roles and Responsibilities: Institute Level
+
+**CONVENER**
+
+**2026-2027**
+
+- Convener of 5 Days AICTE – NCCP Faculty Development program on (UHV – II) organized by ATMECE, held on 10th August to 14th August 2026.
+
+**2025-26**
+
+- Convener of a one-day workshop awareness program on “Accelerating Literature Review Using EBSCO AI”, 14th May 2026
+- Convener of Research Enhancement program “Hands-on Training Programme on Statistical and Data Analysis Tools 23rd May 2026
+- Convener of CICC Awareness program 30th April 2026
+- Convener of Research Enhancement program “ Empowering Research with Perplexity AI” 2nd April 2026
+- Convener of Research Enhancement program “Research Article Writing, Manuscript Structuring and Publication Ethics” 1st April 2026
+- Convener of International Women's Day, 16th March 2026
+- Convener of National Conference Pranayama held on 12th & 13th March 2026 at ATMECE, Mysore convened by SPFT Mysuru in association with VVCE, ATMECE, RVCE, IYAI
+- Convener of One Day Staff Development Programme (SDP) 22nd December 2025
+- Convener of a talk on “Women in Bio entrepreneurship: Driving Innovation, Impact and Inclusion” on 19th November 2025 from the Women's Cell
+- Convener State Level Technical Fest "DATUM-2025" Department of Civil Engineering, ATME College of Engineering, Mysuru 29th October 2025
+- Convened a one-day Faculty development programme on the theme “Growing Globally Competitive Currency in Higher Education” on 8th October 2025.
+- Convener of the state-level IEEE Mini project competition on 25th October 2025, convened in association with the IEEE Mysore subsection, IEEE Bangalore chapter, CEDA, Bangalore.
+- Convener of CICC Awareness program 18th September 2025
+- Convener for One Day Workshop Awareness Program on E- Resources-Springer Nature" 01st September 2025
+- Convener of a 3-day staff development program for technical staff, organised by the RPC Committee from 22nd to 24th July 2025
+
+**2024-25**
+
+- Convener of Student Outreach Program Mindfulness for Well-Being held on 23rd June 2025 at ATMECE, Mysuru
+- Convener of the Tech Avishkar 2.0, a state-level 24-hour Hackathon convened in association with IEEE, IET on 15th and 16th May 2025
+- Convener of 3-day National Level Faculty Development Programme (FDP) “Indian Knowledge System” from 5th to 7th March 2025, in association with IUCTE, BHU, Varanasi, VBUSS, Karnataka.
+- Convener of Tech- Avishkar 2.0 state-level hackathon conducted in association with IEEE Mysuru sub-section, CEDA Bangalore Chapter, IET, on 15th and 16th May 2025.
+- Convener of Self-Defense Through Material Arts held on 17th March at ATMECE, Mysuru
+- Convener of International Women\`s Day 2025
+- Convener of Awareness program on E-resources EBSCO and IEEE Explore 19th November 2024
+- Convener of International Women\`s Day 2024
+
+**2023-2024**
+
+- Convener of the Awareness program on Prevention of Sexual Harassment at workplaces, 12th December 2023
+- Convener of a 3-day self-funded FDP on Universal Human Values conducted in association with AICTE, New Delhi, from 2nd to 4th November 2023.
+- Convener of Research Paper Writing Workshop 25th November 2023
+- Convener of a one-day zonal-level workshop on “Nuclear Energy - Developments for Societal Benefits” in association with Indian Nuclear Society (INS), Mysuru Chapter on 26th October 2023.
+- Convener: An art of writing a research article, 13th September 2023
+- Organizing Committee member for IEEE INDISCON-2023 organize by the IEEE Mysuru subsection at the GSSS Institute of Engineering & Technology for Women on 5th-7th August 2023.
+- Convener of A motivational Talk on “Power of Mind” organized by Women's Cell in association with CICC 02nd August 2023
+
+**2022-2023**
+
+- Convener of International Women's Day at ATMECE in association with IEEE Mysuru on 7th and 8th March 2023
+- Convener of the Awareness program on Saksham CICC and women's cell (IOC) 08th May 2023
+- Convener of Tech- Avishkar state-level hackathon conducted in association with IEEE Mysuru sub-section on 21st and 22nd December 2022
+- Convener of Sexual harassment against women Pakhwada from 23 November 2022 to 10th December 2022.
+- Convener of A Process Approach to Writing Articles - for beginners 24th November 2022
+- Convener of an awareness program on Women's Empowerment at Varuna village on 11th May 2022.
+- Convener of Workshop on “ Pranayama for Mindfulness” 20th September 2022
+- Convened Webinar on IPR 29th September 2022.
+- Convener of International Women's Day celebrations 2022
+- Co-ordinated in conducting the intellectual property awareness program under the National Intellectual Property Awareness mission on july 01,2022.
+
+**2021-2022**
+
+- Convener of a webinar on “Gender equality today for a sustainable tomorrow” by Dr N Vanishree on 16th March 2022.
+- Convened for International Women’s Day 2021, ATMCE on 8th March 2022.
+- Convener of Webinar on "INFOCUS Session 6: Journalism in Digital Age " by Rica Roy and Prachi Jatania on 14th December 2021.
+- Convener of World Human Rights Day held on 10th December 2021
+- Convener of Webinar on "INFOCUS Session 5: Critic & Analysis of Film Credits " by Rashi Lamba and Deepti Gupta on 08th December 2021.
+- Convener of Webinar on "Storytelling & Film Production" by Chitra Subramaniam on 02nd December 2021.
+- Convener of Webinar on "INFOCUS Session 3: Destress With Drama” by Raell Padamsee, Managing Director & CEO, Ace Productions Pvt Ltd" Raell Padamsee. On 23rd November 2021.
+- Convener of Webinar on "INFOCUS Session 2: How to turn Passion into Profession " by Meghna Ghai Puri and Arati Kadav on 16th November 2021
+- Convener of Webinar on “INFOCUS: Film, Broadcasting, Journalism” by Megha Tata, M D, Discovery Communications South Asia, Madhura Das Guptha Sinha, Founder & CEO of Aspire For Her on 11th November 2021.
+- Convener of Webinar on “Maximise your Potential” by Navya Nanda and Apurva Purohit on 09th November 2021.
+- Convener of Springer/IEEE 10th November 2021
+- Convener of Awareness Program on Research Paper Writing 10th November 2021
+- Convenor of Proposal to conduct an awareness program on "E-resources".10th November 2021
+- Convener of Webinar on “A TETE –ATETE” with two EntrepreNaaris by Ms Navya Nanda, Founder, Project Naveli, Co-Founder, Aara Health and Ms. Masoom Mainawala, Fashion Influencer Founder, Empower on 22nd October 2021.
+- Convenor of Webinar on “Mindfulness” in association with AFH, IBM on 20th September 2021
+- Convenor of Webinar on “Big DATA 101” in association with AFH, IBM on 18th September 2021
+- Convener of Webinar on “Patent Registration Procedure and Enforcement Scenario” on 3rd September 2021
+- Convener: How to write a research article 07th August 2021
+- Convenor Organizing Webinar on "usage of MS Word and End Note for writing technical papers" 17th August 2021
+- Convened Organizing Webinar on "How to Write Research Articles", 17th August 2021
+- Convenor of Webinar on “Principles of Visual Design” in association with AFH, IBM, on 28th August 2021
+- Convenor of Webinar on “A Process Approach to Writing Research Articles –for Beginners” in association with CSI on 26th August 2021
+- Convenor of Webinar on “Introduction to Data Science” in association with AFH, IBM, on 23rd August 2021
+- Convenor of Webinar on “Introducing AFH (Aspire For Her) and Career Opportunities” in association with AFH on 19th August 2021
+- Convener of Webinar on “Awareness on Women Safety at Workplace” on 18th August 2021
+- Convenor of Webinar on “Usage of MS Word and EndNote for Writing Technical Papers” in association with CSI on 17th August 2021
+- Convened IETE Chairpersons' conclave held at GSSSIETW on 3rd & 4th August 2021.
+- Convener for the webinar series of IETE 2020-2021
+- Panel member for a webinar organised by ARDSI, Mysuru
+- Convener of International Women's Day celebrations 2020-21
+- Convener of the webinar on “User Awareness Program on the usage of IEEE and Springer Nature E-Resources” on 24 November 2021.
+- Convener of the webinar on “Patent Registration Procedures and Enforcement Scenario” on 03rd September 2021
+- Convener of the webinar on “A process Approach to writing Research Articles –for Beginners” on 26th August 2021.11111
+- Convener of the webinar on “Usage of M S Word & EndNote for Writing Technical Papers” on 17th August 2021.
+
+**2020-2021**
+
+- Convenor of Webinar on “Mind and Health” by Shakunthala Venugopal on 23rd June 2021
+- Convened a webinar on “Intelligent receiver design and future communication for 6G technology” organized by IETE Mysuru Centre, held on 13th March 2021.
+- Convened Webinar on “Image processing and machine learning applications” organised by IETE Mysuru Centre held on 19th February 2021.
+- Convened a webinar on “Gender Justice: Law on Hindu women's property rights” 04th February 2021
+- Convened Webinar on IETE Students' Day organized by IETE Mysuru Centre held on 01st February 2021
+- Convened IETE Students' Day organized by IETE Mysuru Centre held on 01st February 2021
+- Convened Webinar on “Deep learning for Disaster Management” organized by IETE Mysuru Centre held on 30th January 2021
+- Convened Webinar on “Career Insights & Way forward- Post Covid” organized by IETE Mysuru Centre held on 15th January 2021.
+- Convened webinar on " Faculty Entrepreneurship opportunities" 11th January 2021
+- Convened Webinar on "National Innovation and Startup Policy"04th January 2021
+- Convened Webinar on Standardization in industry" 06th January 2021
+- Convened Webinar on “Orientation towards MS program” organized by IETE Mysuru Centre held on 30th December 2020.
+- Convener of NEPs Focus on governance, leadership, Innovation, Entrepreneurship in Higher education 29th December 2020
+- Convened Webinar on "National Education Policy-2020: Overview & Opportunities" 24th December 2020
+- Convened Webinar on "Structural Engineers in Innovation and Entrepreneurship 23rd December 2020
+- Convened Webinar on “Joy of Computing” organized by IETE Mysuru Centre held on 15th December 2020.
+- Convened Webinar on "How to Write Proposals for Funding" 30th December 2020
+- Convener of IPR AND ITS ROLE IN RESEARCH AND INNOVATION 20th November 2020
+- Convened Webinar on “An AI Decision system for Secure cyber network Architecture” organized by IETE Mysuru Centre held on 17th November 2020.
+- Convened Webinar on “67th IETE Foundation Day” organized by IETE Mysuru Centre held on 2nd November 2020.
+- Convened International Webinar on "Importance of citation and Indexing"21st October 2020
+- Convened Webinar on “Understanding online Falsehood: the virus on Social media” organized by IETE Mysuru Centre held on 31st October 2020.
+- Convened Webinar on “Skills & attitude for New-Normal” organized by IETE Mysuru Centre held on 30th October 2020.
+- Convened International Webinar on “6G: Vision, Requirements, Technical Challenges, Standardization & Implementations” organized by IETE Mysuru Centre held on 15th October 2020.
+- Convened Webinar on “Applying Artificial Intelligence to Improve Business Value” organized by IETE Mysuru Centre held on 30th September 2020.
+- Convener of Awareness program about(CICC) 1st September 2020.
+- Convened Webinar on “Stress Management” organized by IETE Mysuru Centre held on 31st August 2020.
+- Convened Webinar on “ Self-Sustenance through aatmanirbhar Bharath” 5th ,12th ,19th , 26th August 2020
+- Convened Webinar series on “ATMANIRBHARA BARATH” in association with Field Outreach Bureau, Ministry of Information and Broadcasting, Mysuru, 2020-21
+
+**2019-2020**
+
+- Convener of the webinar on “Importance of citation & Indexing” on 21st October 2020.
+- Convener of 2nd national conference held in IETE on 21st June 2020
+- Convener for Zonal Level QUIZ competition / Technical Pick and Speak/ short movies contest/poster presentation held during WOMEN'S DAY by IETE Mysuru centre on 10 th March 2020
+- Convener of the webinar on “How to Write Proposals for Funding” on 30th December 2020.
+- Convener of the webinar on “ IPR and its role in research and innovation” on 20th November 2020
+- Convener of three-week Student Induction program for first-year students – 2019-20
+- Convener of International Women\`s Day celebrations 2019-20
+- Convener of activities of IETE 2019- to date
+
+**2018-2019**
+
+- Convener of three-week Student Induction program for first-year students – 2018-19
+- Convener of ATMEeya Vidhaaya 2015, 2016, 2017, 2018
+- Convener of Graameena Kreede organized for staff of ATMECE during ATMEeya 2K18
+- Convener of International Women’s Day celebrations 8th March 2019
+- Convener of Legal Rights of women Organized at ATMECE 20th December 2018
+
+**2017-2018**
+
+- Convener of International Women\`s Day celebrations 2018
+- Convener of talk on women Empowerment on 10th March 2017
+- Convener of FDP on FDP on ARM CORTEX M3 and Microcontrollers held from 14/th December 2017 To 16th December 2017
+- Convener of an awareness program at the Institutional level on “Legal rights of women”, initiated by National Commission for Women, India, funded by NCW, New Delhi, 2017-18.
+
+**2011-2016**
+
+- Convener of FDP\`s, Workshops, Internship Programmes and Industrial visits conducted in the Department 2011-2016
+
+**OUTREACH PROGRAM**
+
+**2026-27**
+
+- External Reviewer in connection with the National Conference on “IKS With Special Reference to School Education: Pedagogical Integration, Curriculum Innovation, and Holistic Development” at the Department of Education, Regional Institute of Education, Mysuru on 8th and 9th October 2026.
+
+**2025-26**
+
+- Convener of Students Outreach Program, Importance of Grammar, Basic Mathematics concepts, and Knowledge of fundamental rights of citizens” on 10th January 2026 at Govt High School, Harohalli village, Varuna Hobli, Mysuru Taluk.
+
+**2024-25**
+
+- Convener of student outreach program on plastic cleanup drive held on 14th June 2025 at Ring Road and Maharaj’s College Grounds, Mysuru
+- Convener of student outreach program smartphones on health and the earth held on 28th February 2025 at Govt. Higher Primary School in Varakodu village, Mysuru.
+- Convener of Student Outreach Program, E-Waste Management held on 14th December 2024 at GHPS Kuvempunagar, Mysuru
+- Convener of Student Outreach Program, E - Waste management held on 13th December 2024 at Government Higher Primary School, Kumbara Koppalu, Mysuru.
+- Convener of Student Outreach Program, E-Waste Management held on 12th December 2024 at Azad National Higher Primary School, Teacher’s Layout, Mysuru.
+- Convener of Student Outreach Program, E-Waste Management held on 10th December 2024 at Sumana Higher Primary School, Mellahalli, Mysuru.
+- Convener of Student Outreach Program, E-Waste Management held on 9th December 2024 at Gopika Higher Primary School, Yaraganahalli, Mysuru
+- Convener of Student Outreach Program Memory Walk held on 21st September 2024 at Kote Anjaneya Swamy Temple, Near Mysuru Palace.
+- Convener of Student Outreach Program trekking to Chamundi Hill held on 12th September 2024 at the foot of Chamundi Hill, Mysuru
+- Convener of Student Outreach Program free cancer Detection camp held on 28th & 29th August 2024 at Mahaganapati Temple Premises, Brindavan Extension, Mysuru
+
+**2023-2024**
+
+- Convener of the student outreach program Comprising a talk on Adverse Effect of smartphones on health and the earth held on 29th December 2023 at Govt. Higher Primary School at Kiragsooru village of Narasipura taluk
+
+**CHAIRPERSON**
+
+- Chairperson of CICC -2026-27
+- Convener of UHV Cell – 2026- 27
+- Chairperson of RPC 2026-27
+- Chairperson of Women’s Cell- 2026- 27
+- Chairperson of CICC – 2025-26
+- Chairperson of RPC 2025-26
+- Chairperson of Women’s Cell- 2025- 26
+- Chairperson of CICC – 2024-25
+- Chairperson of Women’s Cell- 2024- 25
+- Chairperson of RPC 2024-25
+- Chairperson of CICC – 2023-24
+- Chairperson of Women’s cell -2023-24
+- Chairperson of RPC 2023-24
+- Chairperson of Women’s cell -2022-23
+- Chairperson of CICC – 2022-23
+- Chairperson of Research Publication & co-curricular activity committee- 2022-23
+- Chairperson of CICC – 2021-22
+- Chairperson of RPC 2022-23
+- Chairperson of Women’s cell 2020-21
+- Chairperson of Research Publication & co-curricular activity committee 2021-22
+- Chairperson of CICC – 2020-21
+- Chairperson of women cell 2019-20
+- Chairperson of CICC – 2019-20
+- Chairperson of TLP & Classroom Teaching Evaluation committee- 2018-19
+- Chairperson of Research Committee -2018-19
+- Chairperson for Internal squad team for Internals 2018-19
+- Chairperson of CICC – 2018-19
+- Chairperson for Internal squad team for Internals 2018-19
+- Chairperson of CICC initiated during the academic year 2018-19
+- Chairperson of Women's Cell 2018-19
+- Chairperson of the stage program committee for the formal function of ATMEeya 2K18.
+- Chairperson for Internal squad team for Internals 2017-18
+- Chairperson of CICC during the academic year 2017-18.
+- Chairperson of Women cell 2017-18
+
+**COORDINATOR**
+
+- Member of Institutional committees
+- Coordinator of EC-IRC cell 2017-18
+- Coordinator of Echelon
+
+**MEMBER**
+
+- Member of Institutional committees
+- Member of the Advisory Committee of ICRTST 2023
+- Member of the Advisory Committee of ICRTST 2022
+- Member of the organizing committee of the International Conference in Recent Trends in Science and Technology – ICRTST 2021
+- Member of the organizing committee of the International conference in Recent Trends in Science and Technology – ICRTST 2020
+- Member of Laboratory Requirement and Evaluation Committee -2018-19
+- Member of Program Assessment Committee 2018-19
+- Member of Department Advisory Committee 2018-19
+
+**OTHER ROLES & RESPONSIBILITIES**
+
+- Student mentor for the academic year from 2026-27
+- Student mentor for the academic year from 2025-26
+- Student mentor for the academic year from 2024-25
+- Student mentor for the academic year from 2020-21
+- Student mentor for the academic year from 2019-20
+- Student mentor for the academic year from 2018-19
+- Student mentor for the academic year from 2017-18
+- Student mentor for the academic year from 2016- 17
+- Student mentor for the academic year from 2015-16
+- Student mentor for the academic year from 2014-15
+- Student mentor for the academic year from 2013-14
+- Student mentor for the academic year from 2012-13
+- Student mentor for the academic year from 2011-12
+- Setting up of laboratories
+- Guiding UG and PG students
+- Preparation of teaching material and imparting knowledge through Innovative methods
+- Preparation of scientific papers and publishing, participating in National and International conferences
+
+## Areas of Interest
+
+- Embedded systems, Power electronics, Microcontrollers, Machine learning.`,
   },
   "dr-mahesh-lohith-k-s": {
     name: "Dr. Mahesh Lohith K S",
