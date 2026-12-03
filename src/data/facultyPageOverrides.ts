@@ -8404,7 +8404,7 @@ _Nil_
 
 ### Professional Experience
 
-- Teaching: 06 Years
+- Teaching: 07 Years
 - Research: Nil
 - Industry: 1
 
@@ -8415,7 +8415,7 @@ _Nil_
 - **Google Scholar ID:** https://scholar.google.co.in/citations?view_op=new_articles&hl=en&imq=Razikha+Amreen+M+I#
 - **Scopus ID:** 60601435400
 - **Orcid ID:** 0009-0002-9671-8609
-- **Web of Science Researcher ID:** -
+- **Web of Science Researcher ID:** Rid160161
 - **LinkedIn ID:** https://www.linkedin.com/in/razikhaamreen
 
 ### Academic Details
@@ -8454,6 +8454,7 @@ _Nil_
 4. AICTE Training And Learning (ATAL) Academy Faculty Development Program on Exploring the Synergy between eAcoustics and Machine Learning for Tomorrow's Technologies – December 2025
 5. NITTTR FDP on Cyber Physical Systems – October 2025
 6. CYSECK 6 days Residential program on cyber security – January 2026
+7. Exploring Large Language Models for Transformative Applications In Higher Education 5-Day Faculty Development Programme – July 2026.
 
 **MOOC Certificates:**
 
@@ -8561,9 +8562,9 @@ _Nil_
   },
 
   "mr-chetan-godinal": {
-    name: "Mr. Chethan Godinal",
+    name: "Mr. Chetan Godinal",
     url: "https://atme.edu.in/mr-chetan-godinal/",
-    md: `**Faculty Name:** Mr. Chethan Godinal
+    md: `**Faculty Name:** Mr. Chetan Godinal
 
 **Designation:** Assistant Professor
 
@@ -8571,14 +8572,14 @@ _Nil_
 
 ### Professional Experience
 
-- Teaching: 7 Months
+- Teaching: 1 year
 - Research: NIL
 - Industry: NIL
 
 ### Contact Details
 
 - **Email ID:** Official: chetangodinal.cc@atme.edu.in | Personal: chetangodinal07@gmail.com
-- **Vidwan ID:** 688283
+- **Vidwan ID:** https://vidwan.inflibnet.ac.in/profile/688283
 - **Google Scholar ID:** https://scholar.google.co.in/citations?view_op=new_articles&hl=en&imq=CHETAN+GODINAL#
 - **Scopus ID:** -
 - **Orcid ID:** 0009-0004-1118-3591
@@ -8603,7 +8604,7 @@ _Nil_
 
 **Conference**
 
-1. Chetan Godinal, Dr. M R Prasad, ICAIES "An Advanced AI-Powered Tomato Leaf Disease Detection System Using Ensemble Deep Learning" in RIT, Hassan.
+1. Chetan Godinal, Dr. M R Prasad, Publish the paper on "An Advanced AI-Powered Tomato Leaf Disease Detection System Using Ensemble Deep Learning" in RIT, Hassan.
 
 ### Membership in Professional Bodies
 
@@ -8637,9 +8638,11 @@ _Nil_
 
 ### Roles and Responsibilities: Department Level
 
-1. Department Sports Coordinator - CY
-2. Department Cultural Coordinator - CY
-3. Stock Coordinator - CY
+1. Sports Co-ordinator - CY
+2. Stock Co-ordinator
+3. MOOC Co-ordinator-CSD & CY
+4. SEEL Co-ordinator-CSD & CY
+5. Cultural Co-ordinator
 `,
   },
 
@@ -8654,13 +8657,13 @@ _Nil_
 
 ### Professional Experience
 
-- Teaching: 2.9 yrs
-- Research: Pursuing
-- Industry: NIL
+- Teaching: 3.2 yrs
+- Research: pursuing
+- Industry: -
 
 ### Contact Details
 
-- **Email ID:** Official: pallavir.cc@atme.edu.in | Personal: pallaviraj830@gmail.com
+- **Email ID:** Official: pallavir.cc@atme.edu.in
 - **Vidwan ID:** 448955
 - **Google Scholar ID:** pallaviraj830@gmail.com
 - **Scopus ID:** pallaviraj830@gmail.com
@@ -8672,7 +8675,9 @@ _Nil_
 
 **Qualification**
 
-- BE, M. TECH, (Ph.D.)
+- PhD - pursuing
+- PG – M. Tech.
+- UG – B.E.
 
 ### Areas of Interest
 
@@ -8684,7 +8689,7 @@ _Nil_
 2. Pallavi R\\*1, Kushmita S\\*2, Minchu M\\*3, Sahana KM\\*4, Vishwas A\\*5 "AUTISMNETX Screening Of Autism Through ML TECHNIQUE." in International Research journal of modernization in Engineering Technology and Science (IRJMETS), Volume 07, Issue 12, December 2025.
 3. Shwetha L, Pallavi R (2025). Identification of Plant Diseases Through Artificial Neural Networks. International Journal of Innovative Research in Technology (IJIRT), 11(11), 1586-1590.
 4. Pallavi R, Shwetha L (2025). AI Based Human Health Remote Supervision with Wireless Sensors. International Journal of Innovative Research in Technology (IJIRT), 11(11), 1537-1540.
-5. Pallavi R1, Srinivasa H N2, Mithun Gowda H3, Surya S B4, "Skin Cancer (Melanoma) Detection Using Deep Learning", International Journal of Innovative Research in Electrical, Electronics, Instrumentation and Control Engineering, Vol. 13, Issue 12, December 2025.
+5. Pallavi R1, Srinivasa H N2, Mithun Gowda H3, Surya S B4, "Skin Cancer (Melanoma) Detection Using Deep Learning", International Journal of Innovative Research in Electrical, Electronics, Instrumentation and Control Engineering Impact Factor 8.414 Peer-reviewed & Refereed journal Vol. 13, Issue 12, December 2025
 6. Pallavi R, Steve Fredrick P, Yashwanth Gowda KB, Rakshith Gowda NS, "Brain Age Prediction Using MRI Data an Ensemble ANN Model," International Journal of Innovative Research in Electrical, Electronics, Instrumentation and Control Engineering (IJIREEICE), DOI 10.17148/IJIREEICE.2025.131215
 
 ### Membership in Professional Bodies
@@ -8704,6 +8709,7 @@ _Nil_
 3. FDP on research methodology
 4. FDP on artificial intelligence in global trends.
 5. FDP on artificial intelligence: concepts and techniques.
+6. Exploring Large Language Models for Transformative Applications In Higher Education 5-Day Faculty Development Programme – July 2026.
 
 **MOOC Certificate:**
 
@@ -8802,7 +8808,7 @@ _Nil_
 
 ### Roles and Responsibilities: Institute Level
 
-_Nil_
+- UHV Cell – Faculty Representative
 
 ### Roles and Responsibilities: Department Level
 
