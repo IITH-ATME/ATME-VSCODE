@@ -47,6 +47,9 @@ export const ABOUT: NavSection = {
       P("about-principal", "About Principal"),
       P("principal-message", "Principal Message"),
     ], groups: [
+      { heading: "Executive Director", links: [
+        P("executive-director-message", "Executive Director Message"),
+      ]},
       { heading: "Deans", links: [
         P("atme-research/dean-research-message", "Dean Research"),
         P("atme-research/dean-student-affairs", "Dean Student Affairs"),

@@ -1139,6 +1139,12 @@ function RehostedPage() {
                   // stays on the left (linking to the dean's full profile)
                   // and the welcome message flows on the right.
                   const DEAN_CARDS: Record<string, { image: string; name: string; designation: string; profileHref: string }> = {
+                    "executive-director-message": {
+                      image: "https://pub-1025be799f8d4e0fbf3e476b293c054f.r2.dev/images/uploads/2026/11/dr-m-s-govinde-gowda.png",
+                      name: "Dr. M S Govinde Gowda",
+                      designation: "Professor & Executive Director",
+                      profileHref: "/departments/me/faculty/dr-m-s-govinde-gowda",
+                    },
                     "atme-research/dean-student-affairs": {
                       image: "/images/uploads/2023/12/Srinivasa-1.jpg",
                       name: "Dr. Srinivasa K",
