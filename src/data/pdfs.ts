@@ -24,6 +24,7 @@ export type Circular = {
 
 // Structured circulars list (mirrors order on atme.edu.in/circulars/)
 export const circulars: Circular[] = [
+  { title: "Careful Verification of Subject Codes in VTU Examination Applications", date: "02/12/2026", file: "verification-of-subject-codes-vtu-exam-applications-2026-27.pdf", year: "2026-27", category: "Examination Circulars" },
   { title: "Summer Semester / Makeup Exam Application 2026-27", date: "24/08/2026", file: "summer-makeup-exam-application-2026-27.pdf", year: "2026-27", category: "Examination Circulars" },
   { title: "3rd sem MBA n MCA registration 2026-27", date: "22/08/2026", file: "3rd-sem-mba-mca-registration-2026-27.pdf", year: "2026-27", category: "Examination Circulars" },
   { title: "Transportation Fee Circular - students - 2026-27", date: "22/08/2026", file: "transportation-fee-circular-students-2026-27.pdf", year: "2026-27", category: "Fee Circulars" },
