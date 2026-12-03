@@ -127,6 +127,15 @@ function resolvePageTitle(page: Page, key: string): string {
   );
 }
 
+// Faculty no longer at ATME: old /p/<profile> key -> department slug.
+const REMOVED_FACULTY_PROFILES: Record<string, string> = {
+  "dr-parthasarathy-l": "eee",
+  "mr-ravikumar-s": "me",
+  "dr-pavithra-m-s": "cy",
+  "darshini-y": "csd",
+  "pushpa-p": "csd",
+};
+
 export const Route = createFileRoute("/p/$")({
   loader: async ({ params }) => {
     const { default: scraped } = await import("@/data/scrapedAll.json");
@@ -142,15 +151,11 @@ export const Route = createFileRoute("/p/$")({
     if (/^library-3\/library-finds$/.test(key)) {
       throw redirect({ to: "/p/$", params: { _splat: "library-3/library" } });
     }
-    // Removed: Dr. Parthasarathy L's old WordPress profile — no longer on the
-    // EEE faculty; send old links to the department's faculty list.
-    if (key === "dr-parthasarathy-l") {
-      throw redirect({ to: "/departments/$slug/faculty", params: { slug: "eee" } });
-    }
-    // Removed: Mr. Ravikumar S's old WordPress profile — no longer on the
-    // Mechanical faculty; send old links to the department's faculty list.
-    if (key === "mr-ravikumar-s") {
-      throw redirect({ to: "/departments/$slug/faculty", params: { slug: "me" } });
+    // Removed faculty: their old WordPress profiles send visitors to the
+    // department's faculty list instead.
+    const removedFacultyDept = REMOVED_FACULTY_PROFILES[key];
+    if (removedFacultyDept) {
+      throw redirect({ to: "/departments/$slug/faculty", params: { slug: removedFacultyDept } });
     }
     const aliased = SLUG_ALIASES[key];
     let page =
