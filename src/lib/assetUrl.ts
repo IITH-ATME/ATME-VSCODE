@@ -28,7 +28,7 @@ import localAssets from "@/data/localAssets.json";
 
 const LOCAL_ASSETS: Record<string, string> = localAssets as Record<string, string>;
 const LOVABLE_CDN_ORIGIN = "https://ecc2b641-817e-4f14-aeea-8907ad2d13ff.lovableproject.com";
-const REHOSTED_ASSETS_ORIGIN = "https://pub-1025be799f8d4e0fbf3e476b293c054f.r2.dev";
+export const REHOSTED_ASSETS_ORIGIN = "https://pub-1025be799f8d4e0fbf3e476b293c054f.r2.dev";
 
 function toRehostedUrl(localPath: string): string {
   return `${REHOSTED_ASSETS_ORIGIN}${localPath}`;

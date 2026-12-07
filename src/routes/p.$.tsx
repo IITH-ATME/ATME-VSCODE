@@ -35,7 +35,7 @@ import { MagazineGrid } from "@/components/site/MagazineGrid";
 import { SolarRooftopGallery } from "@/components/site/SolarRooftopGallery";
 import { AboutCollegeExtras } from "@/components/site/AboutCollegeExtras";
 import { LibraryStaffPhotos } from "@/components/site/LibraryStaffPhotos";
-import { resolveAssetUrl } from "@/lib/assetUrl";
+import { REHOSTED_ASSETS_ORIGIN, resolveAssetUrl } from "@/lib/assetUrl";
 import { SITE_EVENTS } from "@/data/siteEvents";
 import { seo, softTitle } from "@/lib/seo";
 
@@ -201,6 +201,9 @@ export const Route = createFileRoute("/p/$")({
       // Lead with the page's own title: many posts open with the same stock
       // sentence ("ATME College of Engineering is celebrating…").
       descriptionPrefix: loaderData ? softTitle(resolvePageTitle(loaderData.page, key)) : undefined,
+      // Share previews (WhatsApp, Facebook…) show the page's own banner;
+      // pages without one keep the site-wide campus photo.
+      image: loaderData ? shareImageFor(key, loaderData.overrideBody ?? loaderData.page.markdown) : null,
       // Out of the index: "coming soon" stubs, near-empty leftovers, and
       // WordPress category "… Archives" listings (thin lists of other posts;
       // "follow" still lets crawlers reach every post they link to).
@@ -280,50 +283,76 @@ function extractHeadings(md: string): { id: string; text: string; level: number 
   return out;
 }
 
+// Rewrite atme.edu.in / new.atme / old.atme image and PDF URLs to their
+// rehosted CDN copies (falls back to old.atme.edu.in for images we haven't
+// mirrored yet so we never serve a broken atme.edu.in URL).
+const rewriteMdImages = (md: string) =>
+  md
+    .replace(
+      /(!\[[^\]]*\]\()(https?:\/\/[^\s)]+\.(?:jpe?g|png|gif|webp|svg))(\s+"[^"]*")?\)/gi,
+      (_m, pre, url, title) => `${pre}${rewriteImageSrc(url) || url}${title || ""})`,
+    )
+    .replace(
+      /(<img[^>]+src=")(https?:\/\/[^"]+\.(?:jpe?g|png|gif|webp|svg))(")/gi,
+      (_m, pre, url, post) => `${pre}${rewriteImageSrc(url) || url}${post}`,
+    );
+
+const cleanPageMarkdown = (md: string) =>
+  rewriteMdImages(rewritePdfUrls(relabelTablePdfLinks(sanitizeMarkdown(md))));
+
+// Lift the first markdown image to a top banner ONLY when it looks like
+// an actual page banner from new.atme.edu.in (wide slide, "banner" in
+// alt/src, or a numbered slide like /1.jpg, /banner-2.jpg). Otherwise
+// leave it inline so portraits float next to body text.
+const BANNER_CANDIDATE_RE =
+  /!\[([^\]]*)\]\(((?:https?:\/\/[^)\s]+\/__l5e\/assets-v1|\/__l5e\/assets-v1)\/[^)\s]+\.(?:jpe?g|png|webp))(?:\s+"[^"]*")?\)/i;
+const looksLikeBanner = (alt: string, src: string) => {
+  const a = alt.toLowerCase();
+  const s = src.toLowerCase();
+  return (
+    /banner|cover|hero|slide|home[-_]?|naac|nabl|vtu|admissions|ranked|medal/.test(a) ||
+    /banner|home[-_]?|slide|naac|nabl|vtu|admissions|ranked|medal|\/\d+\.(?:jpe?g|png|webp)$/.test(s)
+  );
+};
+
+/** The page's own banner image, as shown in its hero. For Campus Life and
+ *  Placements pages the first inline image is always promoted, so each page
+ *  shows its own contextual photo instead of the shared section fallback. */
+function findBannerImg(cleaned: string, key: string): { alt: string; src: string; raw: string } | null {
+  const sectionKey = findSectionForSlug(key)?.section.key;
+  const promoteFirstImg = sectionKey === "campus" || sectionKey === "placements";
+  const m = cleaned.match(BANNER_CANDIDATE_RE);
+  return m && (promoteFirstImg || looksLikeBanner(m[1] || "", m[2])) ? { alt: m[1] || "", src: m[2], raw: m[0] } : null;
+}
+
+/** An image standing alone on its own line before the first heading (event pages open with their banner). */
+const LEAD_IMAGE_RE =
+  /^[ \t]*(?:\*\*)?\[?!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)(?:\]\([^)]*\))?(?:\*\*)?[ \t]*$/m;
+function leadImageMatch(md: string): RegExpMatchArray | null {
+  const firstHeading = md.search(/^#{1,6}\s/m);
+  return (firstHeading >= 0 ? md.slice(0, firstHeading) : md).match(LEAD_IMAGE_RE);
+}
+
+/** Link-preview image for a page: its own banner if it has one, else null (site default).
+ *  Only images we host (site paths or R2) are used — old.atme.edu.in / Lovable CDN
+ *  fallbacks may 404, and a broken preview is worse than the campus photo. */
+function shareImageFor(key: string, markdown: string): string | null {
+  const listed = key.startsWith("event/") ? SITE_EVENTS.find((e) => `event/${e.slug}` === key)?.banner : undefined;
+  const cleaned = listed ? "" : cleanPageMarkdown(markdown);
+  const banner =
+    listed ?? findBannerImg(cleaned, key)?.src ?? (key.startsWith("event/") ? leadImageMatch(cleaned)?.[2] : undefined);
+  const url = banner ? resolveAssetUrl(banner) : "";
+  return url.startsWith("/") || url.startsWith(REHOSTED_ASSETS_ORIGIN) ? url : null;
+}
+
 function RehostedPage() {
   const { page, key, overrideBody, ugFeesUrl } = Route.useLoaderData();
   const sourceMd = overrideBody ?? page.markdown;
-  // Rewrite atme.edu.in / new.atme / old.atme image and PDF URLs to their
-  // rehosted CDN copies (falls back to old.atme.edu.in for images we haven't
-  // mirrored yet so we never serve a broken atme.edu.in URL).
-  const rewriteMdImages = (md: string) =>
-    md
-      .replace(
-        /(!\[[^\]]*\]\()(https?:\/\/[^\s)]+\.(?:jpe?g|png|gif|webp|svg))(\s+"[^"]*")?\)/gi,
-        (_m, pre, url, title) => `${pre}${rewriteImageSrc(url) || url}${title || ""})`,
-      )
-      .replace(
-        /(<img[^>]+src=")(https?:\/\/[^"]+\.(?:jpe?g|png|gif|webp|svg))(")/gi,
-        (_m, pre, url, post) => `${pre}${rewriteImageSrc(url) || url}${post}`,
-      );
-  const cleaned = rewriteMdImages(rewritePdfUrls(relabelTablePdfLinks(sanitizeMarkdown(sourceMd))));
-  // Lift the first markdown image to a top banner ONLY when it looks like
-  // an actual page banner from new.atme.edu.in (wide slide, "banner" in
-  // alt/src, or a numbered slide like /1.jpg, /banner-2.jpg). Otherwise
-  // leave it inline so portraits float next to body text.
-  const bannerCandidateRe =
-    /!\[([^\]]*)\]\(((?:https?:\/\/[^)\s]+\/__l5e\/assets-v1|\/__l5e\/assets-v1)\/[^)\s]+\.(?:jpe?g|png|webp))(?:\s+"[^"]*")?\)/i;
-  const firstImgMatch = cleaned.match(bannerCandidateRe);
-  const looksLikeBanner = (alt: string, src: string) => {
-    const a = alt.toLowerCase();
-    const s = src.toLowerCase();
-    return (
-      /banner|cover|hero|slide|home[-_]?|naac|nabl|vtu|admissions|ranked|medal/.test(a) ||
-      /banner|home[-_]?|slide|naac|nabl|vtu|admissions|ranked|medal|\/\d+\.(?:jpe?g|png|webp)$/.test(s)
-    );
-  };
-  // For Campus Life and Placements pages, always promote the first inline
-  // image to the hero banner (instead of using the shared section fallback),
-  // so each page shows its own contextual photo.
+  const cleaned = cleanPageMarkdown(sourceMd);
   const bannerCtx = findSectionForSlug(key);
   const isCampusLife = bannerCtx?.section.key === "campus";
   const isPlacements = bannerCtx?.section.key === "placements";
-  const promoteFirstImg = isCampusLife || isPlacements;
-  const bannerImg =
-    firstImgMatch &&
-    (promoteFirstImg || looksLikeBanner(firstImgMatch[1] || "", firstImgMatch[2]))
-      ? { alt: firstImgMatch[1] || "", src: firstImgMatch[2], raw: firstImgMatch[0] }
-      : null;
+  const bannerImg = findBannerImg(cleaned, key);
   // Strip markdown tables whose body rows consist ENTIRELY of PDF links
   // (or text that came from such links). After the PDF-anchor strip below,
   // these collapse into rows of duplicated year/title labels that mirror the
@@ -396,9 +425,7 @@ function RehostedPage() {
     if (bannerImg) {
       eventBanner = { src: listed || bannerImg.src, alt: bannerImg.alt || page.title || "Event banner" };
     } else {
-      const firstHeading = bodyMd.search(/^#{1,6}\s/m);
-      const lead = firstHeading >= 0 ? bodyMd.slice(0, firstHeading) : bodyMd;
-      const m = lead.match(/^[ \t]*(?:\*\*)?\[?!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)(?:\]\([^)]*\))?(?:\*\*)?[ \t]*$/m);
+      const m = leadImageMatch(bodyMd);
       if (m) bodyMd = bodyMd.replace(m[0], "");
       const src = listed || m?.[2];
       if (src) eventBanner = { src, alt: m?.[1] || page.title || "Event banner" };
