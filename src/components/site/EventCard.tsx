@@ -18,7 +18,7 @@ export function EventCard({ event, isPast = false }: { event: SiteEvent; isPast?
   const samePdf = brochure && poster && brochure === poster;
 
   return (
-    <div className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-card hover:shadow-soft hover:-translate-y-1 transition-all">
+    <div className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-card hover:shadow-soft hover:-translate-y-1 transition-all">
       <Link to="/p/$" params={{ _splat: `event/${event.slug}` }} className="block">
         <div className="aspect-[16/10] w-full overflow-hidden bg-[#0d3438] relative">
           {banner ? (
@@ -42,27 +42,23 @@ export function EventCard({ event, isPast = false }: { event: SiteEvent; isPast?
       </Link>
       <div className="flex flex-1 flex-col p-4 sm:p-5">
         <Link to="/p/$" params={{ _splat: `event/${event.slug}` }}>
-          <h3 className="font-display text-base sm:text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors line-clamp-2">
+          <h3 className="font-display text-base sm:text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors line-clamp-2 min-h-[2lh]">
             {event.title}
           </h3>
         </Link>
         <div className="mt-3 space-y-1.5 text-sm text-muted-foreground">
           <div className="flex items-center gap-2">
             <Calendar className="h-4 w-4 shrink-0 text-primary" />
-            <span>{formatDate(event)}</span>
+            <span className="line-clamp-1">{formatDate(event)}</span>
           </div>
-          {event.location && (
-            <div className="flex items-center gap-2">
-              <MapPin className="h-4 w-4 shrink-0 text-primary" />
-              <span>{event.location}</span>
-            </div>
-          )}
+          <div className="flex items-center gap-2">
+            <MapPin className={`h-4 w-4 shrink-0 text-primary ${event.location ? "" : "invisible"}`} />
+            <span className="line-clamp-1">{event.location ?? "\u00a0"}</span>
+          </div>
         </div>
-        {event.desc && (
-          <p className="mt-3 text-sm text-foreground/80 leading-relaxed line-clamp-2">{event.desc}</p>
-        )}
+        <p className="mt-3 text-sm text-foreground/80 leading-relaxed line-clamp-2 min-h-[2lh]">{event.desc ?? ""}</p>
         {(brochure || poster) && (
-          <div className="mt-4 flex flex-wrap gap-2 pt-1">
+          <div className="mt-auto flex flex-wrap gap-2 pt-5">
             {brochure && (
               <a
                 href={brochure}

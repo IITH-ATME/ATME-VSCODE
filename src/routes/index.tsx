@@ -486,7 +486,7 @@ function Home() {
                 <p className="text-sm text-muted-foreground col-span-full text-center py-8">No events to show right now.</p>
               )}
               {latestEvents.map((e, i) => (
-                <Reveal key={e.slug} delay={i * 80}>
+                <Reveal key={e.slug} delay={i * 80} className="h-full">
                   <EventCard event={e} isPast={e.startDateISO < today} />
                 </Reveal>
               ))}
