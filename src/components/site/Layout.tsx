@@ -3,7 +3,12 @@ import { Header } from "./Header";
 import { Footer } from "./Footer";
 import { FloatingActions } from "./FloatingActions";
 import { AdmissionsPopup } from "./AdmissionsPopup";
+import { EventsPopup } from "./EventsPopup";
 import { BreadcrumbJsonLd } from "./JsonLd";
+
+// The admissions enquiry popup is paused while the upcoming-events popup runs;
+// set back to true to bring it back.
+const SHOW_ADMISSIONS_POPUP = false;
 
 export function Layout({ children }: { children: ReactNode }) {
   return (
@@ -12,7 +17,7 @@ export function Layout({ children }: { children: ReactNode }) {
       <main className="flex-1">{children}</main>
       <Footer />
       <FloatingActions />
-      <AdmissionsPopup />
+      {SHOW_ADMISSIONS_POPUP ? <AdmissionsPopup /> : <EventsPopup />}
       <BreadcrumbJsonLd />
     </div>
   );
