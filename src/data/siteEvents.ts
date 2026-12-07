@@ -19,6 +19,28 @@ export type SiteEvent = {
 
 export const SITE_EVENTS: SiteEvent[] = [
   {
+    slug: "tech-prayoga-2026",
+    title: "Tech Prayoga 2026",
+    banner: "/images/events/tech-prayoga-2026.jpg",
+    startDate: "December 16, 2026",
+    startDateISO: "2026-12-16",
+    startTime: "9 AM onwards",
+    location: "ATME College of Engineering, Mysore",
+    poster: "/pdfs/events/Tech-Prayoga-2026-Poster.pdf",
+    desc: "A hands-on engineering experience designed for DIPLOMA & II PUC STUDENTS to explore different engineering fields, interact with technology & discover the opportunities available through engineering education. Event registration is free | Lunch will be provided.",
+  },
+  {
+    slug: "sustainable-technologies-for-buildings-workshop-2026",
+    title: "One-Day Workshop: Innovative and Cost-Effective Sustainable Technologies for Buildings",
+    banner: "/images/events/sustainable-technologies-for-buildings-workshop-2026.jpg",
+    startDate: "December 8, 2026",
+    startDateISO: "2026-12-08",
+    startTime: "09:30am to 04:30pm",
+    location: "C108 [Civil Seminar Hall], ATME College of Engineering, Mysuru",
+    poster: "/pdfs/events/Sustainable-Technologies-for-Buildings-Workshop-2026-Poster.pdf",
+    desc: "Department of Civil Engineering in Association with ACCE(I), Mysore Centre. Target Participants: III & V Semester Civil Engineering Students.",
+  },
+  {
     slug: "datanex-2026",
     title: "CSE(DS) DATANEX-2026",
     banner: "/images/uploads/events/datanex-2026.jpg",
