@@ -486,37 +486,11 @@ export const departments: Department[] = [
       name: "Dr. Raghavendra L",
       designation: "Associate Professor & Head, EEE",
       image: "/images/uploads/eee-faculty/mr-raghavendra-l.jpg",
-      quote: "Emitting Elite Energy",
-      message: "",
-      messageBullets: [
-        {
-          label: "Educational Approach",
-          children: [
-            "Outcome-Based Education (OBE)",
-            "Experiential Learning for strong theoretical & practical skills.",
-            "Collaboration with reputed training institutes for industry-relevant skills.",
-            "Encouragement for NPTEL/MOOC Certifications for Honors/Minor Degrees.",
-          ],
-        },
-        {
-          label: "Notable Achievements",
-          children: [
-            "Ms. Safeena Shazia (Batch 2011–15) — 8th Rank in VTU.",
-            "AICTE-MODROB funding for Cyber Security in Power Systems.",
-            "Grants from KTECH-NAIN & KSCST for innovative projects.",
-            "Faculty have served as Academic Council Member, BOE Members, Conference Reviewers.",
-          ],
-        },
-        {
-          label: "Student Excellence",
-          children: [
-            "Winners in Technical Project Competitions, Hackathons, and Sports (University, State & District level).",
-            "Active participation in social awareness programs integrated into the curriculum.",
-            "Annual cultural fests themed around impactful societal causes.",
-          ],
-        },
-      ],
-      closing: "We are committed to shaping future-ready engineers through innovation, values, and industry-aligned learning.",
+      message:
+        "The Department of Electrical and Electronics Engineering is committed to delivering quality education with a strong emphasis on academic excellence, practical learning, research and innovation. With experienced faculty members, well-equipped laboratories and a student-centric learning environment, we strive to nurture the technical knowledge and capabilities of our students.\n\n" +
+        "We encourage students to actively participate in technical events, workshops, industrial visits, internships and project-based activities to enhance their practical skills and industry readiness. Special emphasis is placed on placement-oriented training, including aptitude development, technical skill enhancement, programming, communication skills, interview preparation and industry-specific training to improve employability and career prospects.\n\n" +
+        "The department also promotes exposure to emerging technologies and interdisciplinary skill development, enabling students to adapt to evolving industry requirements and explore diverse career opportunities. Along with technical competence, we emphasize professional ethics, teamwork, leadership and holistic personality development.\n\n" +
+        "Our commitment is to develop competent, confident and industry-ready engineers who can excel in their careers and contribute meaningfully to technological advancement and societal progress.",
     },
     vision: "To create Electrical and Electronics Engineers who excel to be technically competent and fulfil the cultural and social aspirations of the society.",
     mission: [
