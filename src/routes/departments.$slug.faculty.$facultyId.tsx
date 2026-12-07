@@ -41,7 +41,18 @@ const DEPT_PROFILE_LABEL: Record<string, string> = {
 // Profiles taken word for word from a full faculty document: keep every
 // item, repeat and heading exactly as given (no dedup or re-sorting between
 // cards) and highlight the Awards section.
-const FULL_DOCUMENT_PROFILES = new Set<string>(["dr-s-r-bhagyashree"]);
+const FULL_DOCUMENT_PROFILES = new Set<string>([
+  "dr-s-r-bhagyashree",
+  "mr-shreeshayana-r",
+  "mrs-kavyashree-s",
+  "shilpashri-v-n",
+]);
+// Profiles whose Awards section is shown as highlighted award cards.
+const HIGHLIGHT_AWARDS_PROFILES = new Set<string>(["dr-s-r-bhagyashree"]);
+// A Professional Experience card carrying Teaching/Research/Industry figures
+// keeps the standard experience table even on full-document profiles.
+const hasExperienceFigures = (items: { text: string }[]) =>
+  items.some((it) => /^(\*\*)?(teaching|research|industry)\b[^:]*:\s*\S/i.test(it.text.trim()));
 
 const facultyIdAliases: Record<string, string> = {
   "dr-puttegowda-d": "dr-putte-gowda-d",
@@ -436,6 +447,7 @@ const normalize = (s: string) => s.toLowerCase().replace(/\s+/g, " ").trim();
 
 function ScrapedProfileContent({ facultyId, md: raw, isStaff }: { facultyId: string; md: string; isStaff: boolean }) {
   const fullDocument = FULL_DOCUMENT_PROFILES.has(facultyId);
+  const highlightAwards = HIGHLIGHT_AWARDS_PROFILES.has(facultyId);
 
   const itemProse =
     "prose prose-sm md:prose-base prose-slate max-w-none prose-a:text-[#129199] prose-strong:text-foreground prose-p:my-0 prose-p:leading-relaxed text-left";
@@ -669,8 +681,8 @@ function ScrapedProfileContent({ facultyId, md: raw, isStaff }: { facultyId: str
                 {c.title}
               </div>
               <div className="p-4 md:p-6 min-h-[1.5rem]">
-                {fullDocument ? (
-                  items.length > 0 ? <SectionItems items={items} proseClass={itemProse} sectionTitle={c.title} fullDocument /> : null
+                {fullDocument && !(c.title === "Professional Experience" && hasExperienceFigures(items)) ? (
+                  items.length > 0 ? <SectionItems items={items} proseClass={itemProse} sectionTitle={c.title} fullDocument highlightAwards={highlightAwards} /> : null
                 ) : c.title === "Professional Experience" ? (
                   <>
                     <ExperienceTable items={items} />
@@ -929,7 +941,7 @@ function ExperienceTable({ items }: { items: ProfileItem[] }) {
   );
 }
 
-function SectionItems({ items, proseClass, sectionTitle, fullDocument = false }: { items: ProfileItem[]; proseClass: string; sectionTitle?: string; fullDocument?: boolean }) {
+function SectionItems({ items, proseClass, sectionTitle, fullDocument = false, highlightAwards = false }: { items: ProfileItem[]; proseClass: string; sectionTitle?: string; fullDocument?: boolean; highlightAwards?: boolean }) {
   // Honours/Awards/Achievements is also exempt: an award that happens to
   // name NPTEL/SWAYAM/MOOC (e.g. "Recognized as NPTEL Discipline Star") is a
   // genuine achievement, not a course certification, and must never be
@@ -988,7 +1000,7 @@ function SectionItems({ items, proseClass, sectionTitle, fullDocument = false }:
       groups.push({ heading: sub, bullets: [] });
       continue;
     }
-    const inlineMatch = isAcademicSection || it.columns ? null : it.text.match(/^\*\*\s*([^*]{2,80}?)\s*:\s*\*\*\s*(.+)$/);
+    const inlineMatch = isAcademicSection || fullDocument || it.columns ? null : it.text.match(/^\*\*\s*([^*]{2,80}?)\s*:\s*\*\*\s*(.+)$/);
     if (inlineMatch && inlineMatch[2].length > 0 && inlineMatch[1].length < 70 && it.num == null) {
       groups.push({ heading: inlineMatch[1].trim(), bullets: [{ num: null, text: cleanItemText(inlineMatch[2].trim()) }] });
     } else {
@@ -1057,7 +1069,13 @@ function SectionItems({ items, proseClass, sectionTitle, fullDocument = false }:
   // First row is treated as the header if every cell is bold (**Foo**) or short
   // and starts with a capital letter.
   const renderTable = (rows: ProfileItem[], key: string) => {
-    const stripBold = (s: string) => s.replace(/^\*\*\s*|\s*\*\*$/g, "").trim();
+    // Only unwrap a cell that is bold as a whole; a cell that merely starts or
+    // ends with a bold run ("**Title:** …") must keep its markers intact.
+    const stripBold = (s: string) => {
+      const t = s.trim();
+      const whole = t.match(/^\*\*([^*]+)\*\*$/);
+      return whole ? whole[1].trim() : t;
+    };
     const isBold = (s: string) => /^\*\*[^*]+\*\*$/.test(s.trim());
     const firstCols = rows[0].columns!;
     const firstIsHeader = firstCols.every((c) => isBold(c)) || (rows.length > 1 && firstCols.every((c) => c.length < 40 && /^[A-Z]/.test(stripBold(c))));
@@ -1191,7 +1209,7 @@ function SectionItems({ items, proseClass, sectionTitle, fullDocument = false }:
 
   };
 
-  if (fullDocument) return <FullDocumentGroups groups={groups} renderBullets={renderBullets} proseClass={proseClass} />;
+  if (fullDocument) return <FullDocumentGroups groups={groups} renderBullets={renderBullets} proseClass={proseClass} highlightAwards={highlightAwards} />;
 
   return (
     <div className="space-y-5">
@@ -1225,10 +1243,12 @@ function FullDocumentGroups({
   groups,
   renderBullets,
   proseClass,
+  highlightAwards,
 }: {
   groups: { heading?: string; bullets: ProfileItem[] }[];
   renderBullets: (bullets: ProfileItem[]) => React.ReactNode;
   proseClass: string;
+  highlightAwards: boolean;
 }) {
   let section = "";
   return (
@@ -1237,7 +1257,7 @@ function FullDocumentGroups({
         const heading = g.heading?.trim() ?? "";
         const isYear = YEAR_HEADING_RE.test(heading);
         if (heading && !isYear) section = heading;
-        const inAwards = /^awards?$/i.test(section);
+        const inAwards = highlightAwards && /^awards?$/i.test(section);
         return (
           <div key={gi}>
             {heading && !isYear && (

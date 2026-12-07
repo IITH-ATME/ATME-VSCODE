@@ -1165,10 +1165,250 @@ export const facultyPageOverrides: Record<string, FacultyPageOverride> = {
 5. Lab In charge`,
   },
   "mr-shreeshayana-r": {
-  "name": "Prof. Shreeshayana R",
-  "url": "https://old.atme.edu.in/mr-shreeshayana-r/",
-  "md": "[](https://old.atme.edu.in/)\n\n|     |     |     |\n| --- | --- | --- |\n| **Faculty Profile** |\n| |     |     |\n| --- | --- |\n|  | **Faculty Name: Prof. Shreeshayana R**\n\n**Designation: Assistant Professor**\n\n**Program: Electrical and Electronics Engineering**\n\n**Professional Experience:**\n\n|     |     |     |\n| --- | --- | --- |\n| **Teaching: 13** | **Research: 4** | **Industry: 0.5** | | |\n| **Contact Details** |\n| |     |     |     |\n| --- | --- | --- |\n| **Email ID** | **Official:** [shreeshayanar_ee@atme.edu.in](mailto:shreeshayanar_ee@atme.edu.in) | **Personal:** [shreeshayana@gmail.com](mailto:shreeshayana@gmail.com) |\n| **Vidwan ID** | [https://vidwan.inflibnet.ac.in/profile/201262](https://vidwan.inflibnet.ac.in/profile/201262) |\n| **Google Scholar ID** | [https://scholar.google.com/citations?user=ZB8KKEkAAAAJ&hl=en](https://scholar.google.com/citations?user=ZB8KKEkAAAAJ&hl=en) |\n| **Scopus ID** | [https://www.scopus.com/authid/detail.uri?authorId=57440025100](https://www.scopus.com/authid/detail.uri?authorId=57440025100) |\n| **Orcid ID** | [https://orcid.org/0000-0002-3149-7393](https://orcid.org/0000-0002-3149-7393) |\n| **Web of Science Researcher ID** | [https://www.webofscience.com/wos/author/rid/HHD-1191-2022](https://www.webofscience.com/wos/author/rid/HHD-1191-2022) |\n| **LinkedIn ID** | [https://in.linkedin.com/in/shree-shayana-r-b1338922](https://in.linkedin.com/in/shree-shayana-r-b1338922) |\n\n|     |     |     |\n| --- | --- | --- |\n| **Academic Details** |\n| **Qualification**<br>- Persuing **Ph.D** in Electrical Engineering<br>- **M.Tech** in Biomedical Signal Processing & Instrumentation<br>- **B.E** in Electrical & Electronics Engineering |\n| **Areas of Interest** |\n| Biomedical Prosthetics, Bio-Signal Processing and Devices, AI-ML, IoT, Robotics, Microcontrollers, Energy Harvesting, Electric Vehicles |\n| **Publication Details** |\n**Journals**\n\n- National: -\n- International: 14\n\n**Conference (Published/Presented)**\n\n- National: 1\n- International: 11\n\n| **Citations** |\n\n|     |     |     |     |     |     |\n| --- | --- | --- | --- | --- | --- |\n| **Scopus/WoS** | **CROSSREF** | **H-Index (Scopus/WoS)** | **Google Scholar** | **H-Index (Google Scholar)** | **i-10 Index** |\n| 82 | 73 | 4 | 114 | 6 | 4 |\n\n**Conference**\n\n1. A. A. S. Anshad, H. S. Saghra, M. Kumari, D. Deepa, R. Shreeshayana, and A. Kubba, \"Towards Accurate Glioma Segmentation: A Modified HTTU-Net with Multi-Scale Feature Encoding,\" Proceedings of the 5th Asian Conference on Innovation in Technology (ASIANCON 2025), 2025. doi: 10.1109/ASIANCON66527.2025.11281349. **(Scopus)**\n2. N. Kale, R. Shreeshayana, L. Mangala, Tanu, A. Mohammad, and M. S. Parveen, \"Enhancing Cloud Data Security against Quantum Threats Using E91 QRD and Lattice-Based Encryption,\" in Proc. 2025 Int. Conf. Emerging Engineering Technologies and Applications (IC-EETA), Indore, India, Nov. 6–8, 2025. IEEE, doi: 10.1109/IC-EETA66496.2025.11548388\n3. D Anil, R Shreeshayana, B Kiran, “Advanced Malware Detection Methods for Polymorphic Virus Identification”, 2024 5th International Conference on Communication, Computing & Industry 6.0 (C2I6), IEEE Xplore, 2024. **(Scopus)** 10.1109/C2I663243.2024.10895844\n4. R Shreeshayana, Manjunath V Gudur, G Ezhilarasan, “2024 15th International Conference on Computing Communication and Networking Technologies (ICCCNT)”, IEEE Xplore, 2024. **(Scopus)** 10.1109/ICCCNT61001.2024.10726044\n5. R Ranjitha, Pooja Ahuja, R Shreeshayana, D Anil, “Edge Intelligence for Traffic Flow Detection: A Deep Learning Approach”, 2023 International Conference on Quantum Technologies, Communications, Computing, Hardware and Embedded Systems Security (iQ-CCHESS), IEEE Xplore, 2023. **(Scopus)** 10.1109/iQ-CCHESS56596.2023.10391493\n6. Manjunath V Gudur, Parthasarathy, P., Shreeshayana, R., Mallaiah, P.K., “Enhanced Classification of Epileptogenic and Non epileptogenic EEG Signals using ANN-FDM”, 12th IEEE International Conference on Advanced Computing, ICoAC 2023, IEEE Xplore, 2023. **(Scopus)** [https://ieeexplore.ieee.org/document/10249012](https://ieeexplore.ieee.org/document/10249012)\n7. Shreeshayana, R., Raghavendra, L., Manjunatha, K.B., Hemanth, B.S., “Portable Baby Incubator for Monitoring Sleep Apnea”, 14th International Conference on Advances in Computing, Control, and Telecommunication Technologies, ACT 2023, 2023, 2023-June, pp. 1196–1204. **(Scopus)**\n8. Kumar, V.P., Kamala, N., Shreeshayana, R., “Controlling a Two-Wheeled Self-balancing Robot (TWSBR) with Gyroscope”, 14th International Conference on Advances in Computing, Control, and Telecommunication Technologies, ACT 2023, 2023, 2023-June, pp. 1212–1216. **(Scopus)**\n9. Shreeshayana R, Manjunath V Gudur, Niranjan L, Sreekantha B, “Ergonomic Automated Dry and Wet Waste Segregation and Compost Production for Innovative Waste Management”, IEEE 3rd Global Conference for Advancement in Technology (GCAT)-2022. **(Scopus)** [https://ieeexplore.ieee.org/document/9972230/](https://ieeexplore.ieee.org/document/9972230/)\n10. Niranjan L, Manjunath V Gudur, Shreeshayana R, Sreekantha, “IoT Based Innovative Smart Monitoring of Aquaponics System Using Atmega 328P and ESP 8266”, IEEE 3rd Global Conference for Advancement in Technology (GCAT)-2022. **(Scopus)** [https://ieeexplore.ieee.org/document/9972203/](https://ieeexplore.ieee.org/document/9972203/)\n11. M Pradeep Kumar, Manjunath V Gudur, Shreeshayana R, D S Sriramu “VLSI implementation of Digital Watermarking Technique for security and authentication of Digital Data”, International Conference on Smart Generation Computing, Communication and Networking (SMART GENCON), IEEE Xplore: 21st December 2021. **(Scopus)** [https://ieeexplore.ieee.org/document/9645910](https://ieeexplore.ieee.org/document/9645910)\n12. Santhosh Kumar R, Shreeshayana R, “Power Factor Correction Using Boost Converter with IC UC3854”, National Conference on Recent trends in Electrical, Electronics, Computing and Information Technology, Sep 24th, 2016\n\n**Journal**\n\n1. A. Mohammad, N. Praveen, S. Pandiarajan, R. Shreeshayana, S. Jagadeesh, A. Raj, B. Patil, Y. H. Bhosale, S. M. Nagaraj, and D. Anil, \"NetPhish-Mix: A Multi-Modal Phishing Detection Method Utilizing URL Graphs and Page Screenshot Vision Transformer,\" Engineering, Technology & Applied Science Research (ETASR), vol. 16, no. 1, pp. 31209–31214, Feb. 2026, doi: 10.48084/etasr.15759. **(Scopus)**\n2. Senthil Kumaran VN, M Venkatesh, R Shreeshayana, Manjunath V Gudur, P Parthasarathy, “Analysis on density of states and ION/IOFF ratio of GaN/GaN-graphene nanoribbon tunnel FET for enhanced bio-sensing applications”, IOP Publishing, Physica Scripta, 2024. **(Scopus)**\n3. R. Shreeshayana, M. U. Rani, R. Shanmuga Priya, D. Anil, and K. P. Chandar, \"Optimizing Brain Tumour Classification in MRI Images using EfficientNetB0 and Transfer Learning,\" in Proc. 16th Int. Conf. Advances in Computing, Control and Telecommunication Technologies (ACT 2025), 2025. Extended version published in Grenze International Journal of Engineering & Technology (GIJET), vol. 11, part 2, p. 3531, 2025. **(Scopus)**\n4. R Roja, R Shreeshayana, J Anitha Murrey Neeladri, “Utilizing Deep Learning for the Early Detection of Pneumonia in Chest X-Ray Images”, Frontiers in Health Informatics, 2024 (UGC Care)\n5. Shreeshayana R, L. Lakshmaiah, Kavya P O, Anil D, “Smart Traffic Control and Management System using Machine Learning Techniques”, Tuijin Jishu/Journal of Propulsion Technology, Volume 44, Issue-5, Pages 1889-1896, 2023.\n6. Shreeshayana R, Simrah Fathima, “Sanitary Napkin Vending Machine with Incinerator for Menstrual Hygiene”, International Research Journal of Engineering and Technology (IRJET), Volume: 08, Special Issue, Oct 2021. (Google Scholar) [https://www.irjet.net/archives/V8/i10/ICRTST-2021/IRJET-V8I1007.pdf](https://www.irjet.net/archives/V8/i10/ICRTST-2021/IRJET-V8I1007.pdf)\n7. Sangeetha B, Shreeshayana R, “Design of Motorised Wheelchair for Paraplegic”, International Research Journal of Engineering and Technology (IRJET), Volume: 08, Special Issue, Oct 2021. (Google Scholar) [https://www.irjet.net/archives/V8/i10/ICRTST-2021/IRJET-V8I1002.pdf](https://www.irjet.net/archives/V8/i10/ICRTST-2021/IRJET-V8I1002.pdf)\n8. Manjunath V Gudur, Shreeshayana R, Dr.Naveen K B, Naveen H, “Auto Segmentation of Retinal Blood Vessel Image using 2-D Gaussian Filter and its First and Second Order Derivative”, Test Engineering and Management, Vol. 83, 12495 – 12505, March-April-2020. **(Scopus)** [http://www.testmagzine.biz/index.php/testmagzine/article/view/5878/4669](http://www.testmagzine.biz/index.php/testmagzine/article/view/5878/4669)\n9. Raghavendra L, Shreeshayana R, Parthasarathy L “Modelling of Compact Fluorescent Lamp and Mitigation of Harmonic Distortion with Passive Filter”, IJCRT, Vol.6, Issue 1, Jan 2018. (Google Scholar) [https://ijcrt.org/papers/IJCRT1801032.pdf](https://ijcrt.org/papers/IJCRT1801032.pdf)\n10. Shreeshayana R, Raghavendra L, “Piezoelectric Energy Harvesting using PZT in Floor Tile Design”, International Journal of Advanced Research in Electrical, Electronics and Instrumentation Engineering, Vol. 6, Issue 12, December 2017. (Google Scholar) [https://www.ijareeie.com/upload/2017/december/18_Paper%20id%20E61212619-IJAREEIE.pdf](https://www.ijareeie.com/upload/2017/december/18_Paper%20id%20E61212619-IJAREEIE.pdf)\n11. Santhosh Kumar R, Shreeshayana R, “Design and Simulation Analysis of Power Factor Correction Using Boost Converter with IC UC3854”, IJIRSET, Vol. 6, Issue 5, May 2017. Impact Factor:6.2 (Google Scholar) [http://www.ijirset.com/upload/2017/may/214_Design.pdf](http://www.ijirset.com/upload/2017/may/214_Design.pdf)\n12. Santhosh Kumar R, Shreeshayana R, Vinod Kumar P, “Design and Simulation of Control Circuit for Single Phase Cycloconverter”, International Journal of Innovative Research in Computer and Communication Engineering, Vol. 3, Issue 7, July 2015. Impact Factor:5.6. (Google Scholar) [http://ijircce.com/admin/main/storage/app/pdf/8pxUAROGd1FHudi73pnhhAZCN5Inxcj4i6DVssmu.pdf](http://ijircce.com/admin/main/storage/app/pdf/8pxUAROGd1FHudi73pnhhAZCN5Inxcj4i6DVssmu.pdf)\n13. Shreeshayana R, Udayashankara V, “Glioma Multiforme Brain Tumor Segmentation using Soft Computing Techniques with Integrated Radiology Study Maker”, International Conference on Electronics and Communication Engineering. Bengaluru; 2013, ISBN: 978-93-83060-04-7. (Google Scholar) [https://www.yumpu.com/en/document/read/24691758/glioma-multiforme-brain-tumor-segmentation-using-irnet-explore](https://www.yumpu.com/en/document/read/24691758/glioma-multiforme-brain-tumor-segmentation-using-irnet-explore) |\n| **Membership in Professional Bodies** |\n| - ISTE-Indian Society for Technical Education<br>- IAENG-International Association of Engineers<br>- IEI-Institute of Engineers (AMIE)<br>- IEEE |\n| **Honours/Awards/ Achievements** |\n| **Awards**<br>- Best Teacher Award by ATME College of Engineering, Mysuru for the year 2020-2021<br>- Best Teacher Award by ATME College of Engineering, Mysuru for the year 2016-17.<br>- KSNA has given Award of Excellence in M. Tech for good academic performance.<br><br>**Achievements**<br>- Course Expert: Basic Electrical Engineering, Central University, Telangana<br>- NAAC C-II External Expert Committee Members, SIRMVT, Bengaluru: 2023-24<br>- Project Guide for Best Project of the Year Award during 2022-23, 2020-21, 2019-20 under Karnataka State Council for Science & Technology<br>- Guided Students towards the Best Project at DBIT, Bengaluru, GSSSIETW, Mysuru, ATME College of Engineering Mysuru during 2020-2021.<br>- Guided Students towards Best Project Presentation at GSSIETW, Mysuru during 2019-2020. |\n| **FDPs/Conferences/Workshops/STTP/MOOC Certification** |\n| **SWAYAM/NPTEL Certification**<br>- Swayam -Foundation of Cognitive Robotics: 4 Weeks<br>- Swayam-Design, Technology and Innovation: 8 Weeks<br>- Swayam -Introduction to Intellectual Property Rights: 12 Weeks<br>- Swayam- Biomechanics-12 Weeks<br>- Swayam- Data science for Engineers: 8 Weeks<br><br>**National Institute of Technical Teachers' Training and Research (NITTTR) Certification: All Modules Completed**<br>- Module 1: Orientation Towards Technical Education & Curriculum Aspects<br>- Module 2: Professional Ethics & Sustainable Development<br>- Module 3: Communication Skills, Modes and Knowledge Dissemination<br>- Module 4: Instructional Planning and Delivery<br>- Module 5: Technology Enabled Learning and Life-Long Self Learning<br>- Module 6: Student Assessment and Evaluation<br>- Module 7: Creative Problem Solving, Innovation and Meaningful R & D<br>- Module 8: Institutional Management and Administrative Procedures |\n\n**Faculty Development Programs (FDPs)**\n\n|     |     |     |     |\n| --- | --- | --- | --- |\n| **Academic Year** | **Title / Topic** | **Organizer / Venue** | **Duration / Date** |\n| 2024–25 | AICTE Training and Learning (ATAL) Academy FDP on Power Electronics Applications in Microgrid using AI (PEAMGAI2024) | JAIN (Deemed-to-be University), Faculty of Engineering and Technology | 09/12/2024 – 14/12/2024 |\n| 2023–24 | Universal Human Values | ATME College of Engineering, Mysuru (in collaboration with AICTE) | 02/11/2023 – 04/11/2023 |\n| 2023–24 | New Opportunities for Emerging 2D Materials in Bioelectronics and Biosensors | Department of ECE, CMRIT, Bengaluru | 11/09/2023 – 15/09/2023 |\n| 2022–23 | Research Publication Indexing | IEEE-EBSCO and ATME College of Engineering, Mysuru | 13/06/2022 |\n| 2021–22 | Deep Learning & Applications (Parallel Architectures) | Electronics and ICT Academies at IIT Guwahati, IIT Kanpur, IIT Roorkee, MNIT Jaipur, NIT Patna, NIT Warangal & PDPM IIITDM Jabalpur | 23/08/2021 – 03/09/2021 (Online) |\n| 2020–21 | Advances in Power Electronic Applications | BMSIT, Bengaluru | 04/08/2020 – 08/08/2020 (Online) |\n| 2020–21 | Academic & Research Writing | ATME College of Engineering, Mysuru | 25/03/2021, 26/03/2021 & 29/03/2021 – 31/03/2021 |\n| 2020–21 | New Avenues and Role of Faculty in Effective Implementation of NEP 2020 in HEIs | ATME College of Engineering, Mysuru | 29/01/2021 |\n| 2020–21 | Importance of NAAC Accreditation in Higher Education Institutions | ATME College of Engineering, Mysuru | 09/11/2020 – 11/11/2020 (Online) |\n| 2019–20 | Contemporary Scenario in Power Systems | Department of EEE, ATME College of Engineering, Mysuru | 25/07/2020 – 30/07/2020 (Online) |\n| 2019–20 | PCB Design | Department of EEE, VVIET, Mysuru | 29/06/2020 – 03/07/2020 (Online) |\n| 2019–20 | Research Avenues in Healthcare Technology | Department of IT, SJCE, Mysuru | 21/07/2020 – 25/07/2020 (Online) |\n| 2019–20 | Modern Trends in Optimization Techniques – A Power Quality and Reliability Approach | Electric Power Grid Modernisation: Trends, Challenges and Opportunities, NIE, Mysuru | 17/07/2020 – 24/07/2020 (Online) |\n| 2019–20 | Sensors & Their Applications | Department of ECE, IEEE Sensors Council, Bangalore Section | 13/07/2020 – 17/07/2020 (Online) |\n| 2018–19 | Zonal Level FDP on GNU Linux Operating System in Electrical and Electronics Engineering | Department of EEE, ATME College of Engineering, Mysuru | 10/01/2019 – 12/01/2019 |\n| 2017–18 | Industrial Automation | Department of EEE, ATME College of Engineering, Mysuru | 16/01/2018 – 20/01/2018 |\n| 2017–18 | Energy Conservation Building Code | Department of EEE, GSSSIETW, Mysuru | 25/07/2018 – 28/07/2018 |\n| 2016–17 | Embedded Programming & its Applications using AVR ATMEGA328 | Department of EEE, ATME College of Engineering, Mysuru | 18/01/2016 – 23/01/2016 |\n\n**Workshops Attended**\n\n|     |     |     |     |\n| --- | --- | --- | --- |\n| **Academic Year** | **Title / Topic** | **Organizer / Venue** | **Duration / Date** |\n| 2025–26 | Training Program on PCB Design and Fabrication | BIT Altium Training Centre, Bannari Amman Institute of Technology | 13/10/2025 – 16/10/2025 |\n| 2024–25 | Patent Drafting, Filing & Interpretation | IPR Cell in association with IIC, ATME College of Engineering, Mysuru | 12/06/2025 – 14/06/2025 |\n| 2023–24 | Cyber Security and Digital Forensics | Department of EEE, ATME College of Engineering, Mysuru | 21/08/2023 – 25/08/2023 |\n| 2023–24 | ChatGPT and AI Hacks with MS Office | Skill Nation | 25/11/2023 (Online) |\n| 2023–24 | Power BI | Skill Nation | 19/11/2023 (Online) |\n| 2022–23 | Recent Advances in Industrial Artificial Intelligence, Data Fusion and Computing | IISc, Bengaluru | 27/02/2023 – 28/02/2023 |\n| 2022–23 | NIRF Workshop | IAE Telangana | 21/12/2022 – 22/12/2022 (Online) |\n| 2020–21 | eSim – A First Course in the IoT Series for Teachers | IIT Bombay NMEICT in association with ATMECE Remote Centre, Mysuru | 21/09/2019 (Online) |\n| 2018–19 | Art of Counselling Workshop | ATME College of Engineering | 02/07/2019 – 09/07/2019 |\n| 2017–18 | Workshop on MATLAB Applications and Its Features | NIE, Mysuru | 23/10/2017 – 24/10/2017 |\n| 2015–16 | Recent Trends in Renewable Energy Sources | SIR MVIT, Bengaluru | 23/07/2015 – 24/07/2015 |\n| 2015–16 | Interfacing Innovation and IPR for Diffusion of Technology | National Workshop, ATME College of Engineering, Mysuru | 19/01/2015 |\n| 2015–16 | LabVIEW – Zonal Level Workshop | ATME College of Engineering, Mysuru | 08/01/2015 |\n\n**Industry Training & Industry–Academia Meets**\n\n|     |     |     |     |     |\n| --- | --- | --- | --- | --- |\n| **Academic Year** | **Category** | **Title / Topic** | **Organizer / Venue** | **Duration / Date** |\n| 2022–23 | Industry Training | Industrial Training Program on Microcontroller Technology | Not Specified | 01/04/2023 – 03/06/2023 |\n| 2016–17 | Industry–Academia Meet | 20th ARDSI Meet | AIISH, Mysuru | 10/12/2016 – 11/12/2016 |\n| 2015–16 | Industry–Academia Meet | IEEE India CDSIG Meet – Meet of IEEE India Special Interest Group on Communication Disability | AIISH, Mysuru | 12/09/2015 |\n\n**Seminars Attended**\n\n|     |     |     |     |\n| --- | --- | --- | --- |\n| **Academic Year** | **Title / Topic** | **Organizer / Venue** | **Duration / Date** |\n| 2021–22 | Usage of MS Word and EndNote for Writing Technical Papers | ATME College of Engineering, Mysuru | 17/08/2021 |\n| 2019–20 | Power Intelligence and Asset Management in Smart Grid | Anurag University, Hyderabad | 30/05/2020 |\n| 2019–20 | SAP | KLE Society | 27/07/2020 (Online) |\n| 2019–20 | Teaching Pedagogy | Department of ECE, ATME College of Engineering, Mysuru | 17/07/2020 |\n| 2019–20 | Physical Unclonable Functions – IoT Security for Smart Grids | Cambridge Institute, Bengaluru | 22/05/2020 (Online) |\n| 2019–20 | How to Get Patent | Department of CSE, Dr. Ambedkar Institute of Technology, Bengaluru | 25/07/2020 (Online) |\n| 2019–20 | An Introduction and Overview of AWS Cloud Computing Services | Department of ECE, Vemana Institute, Bengaluru | 24/06/2020 (Online) |\n| 2019–20 | Telecom Mediation | KLE Society | 23/07/2020 (Online) |\n| **Proposal/Funding/Project Financial Assistance** |\n| - Portable Baby Incubator with Sleep Apnea Monitoring for Premature Infants, Product Development, 1 Lakh, Sanctioned from KTECH New Age Incubation Network.<br>- Student Capstone Projects with Financial assistance under SPP Karnataka State Council for Science and Technology for the Year: AY:2017-18, 2019-2020, 2020-21, 2022-23, 2023-24, 2024-25.<br>- Student Capstone Project with Financial assistance under VTU during 2021-2022.<br>- Proposal approved by MHRD-Innovation Cell. Title: Artificial Intelligence Based Smart Irrigation System (AISIS)-2020.<br>- Student Project Proposal with Financial assistance under India Innovation Challenge Design Contest 2019 powered by AICTE mission, DST & Texas Instruments anchored by NSRCEL. |\n| **Patent** |\n| **Patents Published** |\n| **Integrated Portable Ventilation and Multi-Parameter Vital Sign Monitoring System with Adaptive Closed-Loop Control**<br>- Patent Application No.: 202541122458 A<br>- Applied Date: 05/12/2025<br>- Published Date: 02/01/2026<br>- Applicants: Shreeshayana R, ATME College of Engineering, Mysuru, Dr. Shakunthala C<br>- Inventors: Shreeshayana R, Dr. Shakunthala C, Dr. Parthasarathy L, Dr. Praveen Kumar M, Dr. Sathish K R |\n| **System and Method for 3D Printing Using Recycled Polymer Filament**<br>- Patent Application No.: 202541122459 A<br>- Applied Date: 05/12/2025<br>- Published Date: 02/01/2026<br>- Applicants: Shreeshayana R, ATME College of Engineering, Mysuru, Dr. Sathish K R<br>- Inventors: Shreeshayana R, Dr. Sathish K R, Dr. Parthasarathy L, Dr. Raghavendra L, Kavyashree S, Swathi C A, Maria Sushma S, Swapna H, Dr. Praveen Kumar M, Dr. Shakunthala C |\n| **A Myoelectric Prosthetic Arm Utilizing Enhanced EMG Acquisition and Multi-Axis Servo Motion Control**<br>- Patent Application No.: 202541122460 A<br>- Applied Date: 05/12/2025<br>- Published Date: 02/01/2026<br>- Applicants: Shreeshayana R, ATME College of Engineering, Mysuru<br>- Inventors: Shreeshayana R, Dr. Parthasarathy L, Karthik R, Dr. Shakunthala C, Dr. Vinod Kumar P, Dr. Praveen Kumar M, Dr. Sathish K R, Swapna H, Maria Sushma S |\n| **Smart Microcontroller-Integrated Pulses Weigh-Fill Automation System**<br>- Patent Application No.: 202541122486 A<br>- Applied Date: 05/12/2025<br>- Published Date: 02/01/2026<br>- Applicants: Dr. Vinod Kumar P, ATME College of Engineering, Mysuru<br>- Inventors: Dr. Vinod Kumar P, Ambika V, Dr. Hussana Johar R B, Dr. Praveen Kumar M, Dr. Neethi M V, Shreeshayana R, Dr. Anitha D B, Dr. Parthasarathy L |\n| **Automated Waste Segregation Solution for Efficient Urban Domestic Waste Management**<br>- Patent Application No.: 202541122522 A<br>- Applied Date: 05/12/2025<br>- Published Date: 02/01/2026<br>- Applicants: Dr. Praveen Kumar M, ATME College of Engineering, Mysuru<br>- Inventors: Dr. Praveen Kumar M, Shreeshayana R, Dr. Vinod Kumar P, Dr. Parthasarathy L, Dr. Sathish K R, Kavyashree S, Swapna H, Maria Sushma S, Dr. Shakunthala C, Dr. Raghavendra L |\n| **Automated Book Digitization Apparatus with Page-Turning Mechanism**<br>- Patent Application No.: 202541122523 A<br>- Applied Date: 05/12/2025<br>- Published Date: 02/01/2026<br>- Applicants: Maria Sushma S, ATME College of Engineering<br>- Inventors: Maria Sushma S, Dr. Parthasarathy L, Syed Danish, Kavyashree S, Swathi C A, Swapna H, Shreeshayana R, Dr. Sathish K R, Dr. Praveen Kumar M, Misbah Afsheen |\n| **Adaptive Saffron Aeroponic Chamber with Multi-Parameter Climate Optimization**<br>- Patent Application No.: 202541122549 A<br>- Applied Date: 05/12/2025<br>- Published Date: 02/01/2026<br>- Applicants: Anupama Shetter, Swapna H, ATME College of Engineering, Mysuru<br>- Inventors: Swapna H, Dr. Parthasarathy L, Anupama Shetter, Maria Sushma S, Swathi C A, Kavyashree S, Dr. Raghavendra L, Dr. Sathish K R, Shreeshayana R, Dr. Praveen Kumar M |\n| **Design of a Myoelectric Prosthetic Arm with Functionality and Adaptability for Below Elbow Amputees**<br>- Application No: 423206-001<br>- Cbr Date: 15.7.2024<br>- FER Generated on: 21.08.2024 |\n| **A Novel Deep Learning based Automated Cyber Security System and Method Thereof**<br>- Filed: 2024-03-26<br>- Published: 2024-04-05 |\n| **Risk Combating Personal Protection Equipment**<br>- Published/Granted: Published<br>- Patent No.: 20224100793<br>- Date of filing of Application: 15/02/2022<br>- Publication Date: 25/02/2022<br>- [https://www.quickcompany.in/patents/risk-combating-personal-protection-equipment](https://www.quickcompany.in/patents/risk-combating-personal-protection-equipment) |\n| **A Single Window Documentation Procedure for Multiple Assessment and Appraisal Requirements**<br>- Published/Granted: Published<br>- Patent No.: 202041029920 A<br>- Date of filing of Application: 14/07/2020<br>- Publication Date: 13/11/2020<br>- [http://ipindia.gov.in/writereaddata/Portal/IPOJournal/1_4925_1/Part-1.pdf](http://ipindia.gov.in/writereaddata/Portal/IPOJournal/1_4925_1/Part-1.pdf) |\n| **Roles and Responsibilities: Institute Level** |\n| - NIRF Nodal Officer<br>- Times Ranking Coordinator<br>- NAAC C-II Coordinator<br>- IPR Cluster Head |\n| **Roles and Responsibilities: Department Level** |\n| - Program NBA Coordinator<br>- Internship Coordinator (Final Year)<br>- Class In-Charge<br>- Major Project Coordinator |"
-},
+    name: "Mr. Shreeshayana R",
+    url: "https://old.atme.edu.in/mr-shreeshayana-r/",
+    md: `## Professional Experience
+
+- Teaching: 13.5
+- Research: 5
+- Industry: 0.6
+
+## Contact Details
+
+- **Email ID:** Official:shreeshayanar_ee@atme.edu.in · Personal:shreeshayana@gmail.com
+- **Vidwan ID:** <https://vidwan.inflibnet.ac.in/profile/201262>
+- **Google Scholar ID:** <https://scholar.google.com/citations?user=ZB8KKEkAAAAJ&hl=en>
+- **Scopus ID:** <https://www.scopus.com/authid/detail.uri?authorId=57440025100>
+- **Orcid ID:** <https://orcid.org/0000-0002-3149-7393>
+- **Web of Science Researcher ID:** <https://www.webofscience.com/wos/author/rid/HHD-1191-2022>
+- **LinkedIn ID:** <https://in.linkedin.com/in/shree-shayana-r-b1338922>
+
+## Academic Details
+
+**Qualification**
+
+- Persuing **Ph.D** in Electrical Engineering
+- **M.Tech** in Biomedical Signal Processing & Instrumentation
+- **B.E** in Electrical & Electronics Engineering
+
+## Areas of Interest
+
+- Biomedical Prosthetics, Bio-Signal Processing and Devices, AI-ML, IoT, Robotics, Microcontrollers, Energy Harvesting, Electric Vehicles
+
+## Publication Details
+
+| **Journals** |  | **Conference (Published/Presented**) |  |
+| --- | --- | --- | --- |
+| **National** | **International** | **National** | **International** |
+| - | **16** | **1** | **14** |
+
+| **Citations** |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| **Scopus/WoS** | **CROSSREF** | **H-Index** | **Google Scholar** | **H-Index** | **i-10 Index** |
+| **93** | **77** | **4** | **124** | **6** | **4** |
+
+**Conference**
+
+- Shreeshayana R1, Dr. Ezhilarasan G2, “A Hybrid ResCNN–BiLSTM–Multi-Head Attention Framework for Real-Time EMG-Based Intelligent Transradial Prosthetic Arm Control”, **Fourth International Conference on Computer Science, Cyber Security and Information Technology (CCIT**),August 29–30, 2026
+- Shreeshayana R1, Dr. Ezhilarasan G2, “*Design Optimization and Multiphysics Material Evaluation of a Lightweight 3D-Printed Transradial Prosthetic Arm*”, *Fourth International Conference on Advances in Electronic Devices and Circuits*, ***August 29–30, 2026***.
+- A. A. S. Anshad, H. S. Saghra, M. Kumari, D. Deepa, R. Shreeshayana, and A. Kubba, "Towards Accurate Glioma Segmentation: A Modified HTTU-Net with Multi-Scale Feature Encoding," *Proceedings of the 5th Asian Conference on Innovation in Technology (ASIANCON 2025*), 2025. doi: 10.1109/ASIANCON66527.2025.11281349 .(**Scopus**)
+- N. Kale, R. Shreeshayana, L. Mangala, Tanu, A. Mohammad, and M. S. Parveen, "Enhancing Cloud Data Security against Quantum Threats UsingE91 QRD and Lattice-Based Encryption," in *Proc. 2025 Int. Conf. Emerging Engineering Technologies and Applications (IC-EETA*), Indore, India, Nov. 6–8, 2025. IEEE, doi: [10.1109/IC-EETA66496.2025.11548388](https://doi.org/10.1109/IC-EETA66496.2025.11548388)
+- D Anil, R Shreeshayana, B Kiran, “Advanced Malware Detection Methods for Polymorphic Virus Identification”, 2024 5th International Conference on Communication, Computing & Industry 6.0 (C2I6), IEEE Xplore , 2024. (**Scopus**) [10.1109/C2I663243.2024.10895844](https://doi.org/10.1109/C2I663243.2024.10895844)
+- R Shreeshayana, Manjunath V Gudur, G Ezhilarasan, “2024 15th International Conference on Computing Communication and Networking Technologies (ICCCNT)”, IEEE Xplore, 2024 (**Scopus**) [10.1109/ICCCNT61001.2024.10726044](https://doi.org/10.1109/ICCCNT61001.2024.10726044)
+- R Ranjitha, Pooja Ahuja, **R Shreeshayana**, D Anil, “Edge Intelligence for Traffic Flow Detection: A Deep Learning Approach”, 2023 International Conference on Quantum Technologies, Communications, Computing, Hardware and Embedded Systems Security (iQ-CCHESS), IEEE Xplore, 2023 (**Scopus**) [10.1109/iQ-CCHESS56596.2023.10391493](https://doi.org/10.1109/iQ-CCHESS56596.2023.10391493)
+- [Manjunath](https://www.scopus.com/authid/detail.uri?authorId=57439681200) V Gudur, [Parthasarathy, P.](https://www.scopus.com/authid/detail.uri?authorId=57201256821), [Shreeshayana, R.](https://www.scopus.com/authid/detail.uri?authorId=57440025100), [Mallaiah, P.K.](https://www.scopus.com/authid/detail.uri?authorId=58251975700), “Enhanced Classification of Epileptogenic and Non epileptogenic EEG Signals using ANN-FDM”, 12th IEEE International Conference on Advanced Computing, ICoAC 2023, IEEE Xplore , 2023. (**Scopus**) <https://ieeexplore.ieee.org/document/10249012>
+- [Shreeshayana, R.](https://www.scopus.com/authid/detail.uri?authorId=57440025100), [Raghavendra, L.](https://www.scopus.com/authid/detail.uri?authorId=58653931300), [Manjunatha, K.B.](https://www.scopus.com/authid/detail.uri?authorId=58653577900), [Hemanth, B.S.](https://www.scopus.com/authid/detail.uri?authorId=58653494300), “Portable Baby Incubator for Monitoring Sleep Apnea”, 14th International Conference on Advances in Computing, Control, and Telecommunication Technologies, ACT 2023, *2023*, 2023-June, pp. 1196–1204. (**Scopus**)
+- [Kumar, V.P.](https://www.scopus.com/authid/detail.uri?authorId=58653667600), [Kamala, N.](https://www.scopus.com/authid/detail.uri?authorId=7801568813), [Shreeshayana, R.](https://www.scopus.com/authid/detail.uri?authorId=57440025100), “Controlling a Two-Wheeled Self-balancing Robot (TWSBR) with Gyroscope”, 14th International Conference on Advances in Computing, Control, and Telecommunication Technologies, ACT 2023, *2023*, 2023-June, pp. 1212–1216. (**Scopus**)
+- Shreeshayana R1, Manjunath V Gudur2, Niranjan L3, Sreekantha B4, “Ergonomic Automated Dry and Wet Waste Segregation and Compost Production for Innovative Waste Management”, IEEE 3rd Global Conference for Advancement in Technology(GCAT)-2022. (**Scopus**) <https://ieeexplore.ieee.org/document/9972230/>
+- Niranjan L1, Manjunath V Gudur2, Shreeshayana R3, Sreekantha4, “IoT Based Innovative Smart Monitoring of Aquaponics System Using Atmega 328P and ESP 8266”, IEEE 3rd Global Conference for Advancement in Technology(GCAT)-2022. (**Scopus**) <https://ieeexplore.ieee.org/document/9972203/>
+- M Pradeep Kumar1, Manjunath V Gudur2, Shreeshayana R3, D S Sriramu “VLSI implementation of Digital Watermarking Technique for security and authentication of Digital Data”, International Conference on Smart Generation Computing, Communication and Networking (SMART GENCON), IEEE Xplore: 21st December 2021. (**Scopus**) <https://ieeexplore.ieee.org/document/9645910>
+- Santhosh Kumar R1, Shreeshayana R 2, “Power Factor Correction Using Boost Converter with IC UC3854”, National Conference on Recent trends in Electrical, Electronics, Computing and Information Technology, Sep 24th ,2016
+
+**Journal**
+
+- Shreeshayana R and E. Ganesan, “Design and Development of a GUI-Based Remote Limb Measurement Platform and COMSOL- Assisted Material Analysis for Affordable Lightweight Transradial Prosthetic Arms”, *IJAIML*, vol. 6, no. 5s, pp. 675–689, Jun. 2026. (**Scopus**)
+- ***Shreeshayana R and Ezhilarasan Ganesan, “EMG-Based Mathematical Modelling, Forward–Inverse Kinematics and Trajectory Planning for Intelligent Transradial Prosthetic Arm Systems”, Letters in Biomathematics***, ***Issue : Vol. 13 No. 3.7 (2026)Section : Articles***
+- A. Mohammad, N. Praveen, S. Pandiarajan, R. Shreeshayana, S. Jagadeesh, A. Raj, B. Patil, Y. H. Bhosale, S. M. Nagaraj, and D. Anil, "NetPhish-Mix: A Multi-Modal Phishing Detection Method Utilizing URL Graphs and Page Screenshot Vision Transformer," *Engineering, Technology & Applied Science Research (ETASR*), vol. 16, no. 1, pp. 31209–31214, Feb. 2026, doi: 10.48084/etasr.15759. (**Scopus**)
+- Senthil Kumaran VN, M Venkatesh, R Shreeshayana, Manjunath V Gudur, P Parthasarathy, “Analysis on density of states and ION/IOFF ratio of GaN/GaN-graphene nanoribbon tunnel FET for enhanced bio-sensing applications”, IOP Publishing, Physica Scripta, 2024. (**Scopus**)
+- R. Shreeshayana, M. U. Rani, R. Shanmuga Priya, D. Anil, and K. P. Chandar, "Optimizing Brain Tumour Classification in MRI Images using EfficientNetB0 and Transfer Learning," in Proc. 16th Int. Conf. Advances in Computing, Control and Telecommunication Technologies (ACT 2025), 2025. Extended version published in Grenze International Journal of Engineering & Technology (GIJET), vol. 11, part 2, p. 3531, 2025. (Scopus)
+- Senthil Kumaran VN, M Venkatesh, R Shreeshayana, Manjunath V Gudur, P Parthasarathy, “Analysis on density of states and ION/IOFF ratio of GaN/GaN-graphene nanoribbon tunnel FET for enhanced bio-sensing applications”, IOP Publishing, Physica Scripta, 2024. (**Scopus**)
+- R Roja, R Shreeshayana, J Anitha Murrey Neeladri, “Utilizing Deep Learning for the Early Detection of Pneumonia in Chest X-Ray Images”, Frontiers in Health Informatics, 2024 (UGC Care)
+- Shreeshayana R, L. Lakshmaiah, Kavya P O, Anil D, “Smart Traffic Control and Management System using Machine Learning Techniques”, Tuijin Jishu/Journal of Propulsion Technology, Volume 44, Issue-5, Pages 1889-1896, 2023.
+- Shreeshayana R1, Simrah Fathima2, “Sanitary Napkin Vending Machine with Incinerator for Menstrual Hygiene”, International Research Journal of Engineering and Technology (IRJET), Volume: 08, Special Issue, Oct 2021. (**Google Scholar**) <https://www.irjet.net/archives/V8/i10/ICRTST-2021/IRJET-V8I1007.pdf>
+- Sangeetha B1, Shreeshayana R2, “Design of Motorised Wheelchair for Paraplegic”, International Research Journal of Engineering and Technology (IRJET), Volume: 08, Special Issue, Oct 2021. (**Google Scholar**) <https://www.irjet.net/archives/V8/i10/ICRTST-2021/IRJET-V8I1002.pdf>
+- Manjunath V Gudur 1, Shreeshayana R2, Dr.Naveen K B3, Naveen H 4, “Auto Segmentation of Retinal Blood Vessel Image using 2-D Gaussian Filter and its First and Second Order Derivative”, Test Engineering and Management, Vol. 83, 12495 – 12505, March-April-2020. (**Scopus**) <http://www.testmagzine.biz/index.php/testmagzine/article/view/5878/4669>
+- Raghavendra L1 ,Shreeshayana R 2,Parthasarathy L3 “Modelling of Compact Fluorescent Lamp and Mitigation of Harmonic Distortion with Passive Filter”, IJCRT, Vol.6, Issue 1, Jan 2018. (**Google Scholar**) <https://ijcrt.org/papers/IJCRT1801032.pdf>
+- Shreeshayana R 1, Raghavendra L 2 ,“Piezoelectric Energy Harvesting using PZT in Floor Tile Design” , International Journal of Advanced Research in Electrical, Electronics and Instrumentation Engineering, Vol. 6, Issue 12, December 2017. (**Google Scholar**) <https://www.ijareeie.com/upload/2017/december/18_Paper%20id%20E61212619-IJAREEIE.pdf>
+- Santhosh Kumar R 1, Shreeshayana R 2,“Design and Simulation Analysis of Power Factor Correction Using Boost Converter with IC UC3854”,IJIRSET, Vol. 6, Issue 5, May 2017.Impact Factor:6.2 (**Google Scholar**) <http://www.ijirset.com/upload/2017/may/214_Design.pdf>
+- Santhosh Kumar R 1, Shreeshayana R 2,Vinod Kumar P 3,“Design and Simulation of Control Circuit for Single Phase Cycloconverter”, International Journal of Innovative Research in Computer and Communication Engineering, Vol. 3, Issue 7, July 2015. Impact Factor:5.6. (**Google Scholar**) <http://ijircce.com/admin/main/storage/app/pdf/8pxUAROGd1FHudi73pnhhAZCN5Inxcj4i6DVssmu.pdf>
+- Shreeshayana R 1, Udayashankara V 2 ,“Glioma Multiforme Brain Tumor Segmentation using Soft Computing Techniques with Integrated Radiology Study Maker”, International Conference on Electronics and Communication Engineering. Bengaluru; 2013, ISBN: 978-93-83060-04-7. (**Google Scholar**) <https://www.yumpu.com/en/document/read/24691758/glioma-multiforme-brain-tumor-segmentation-using-irnet-explore>
+
+## Membership in Professional Bodies
+
+- ISTE-Indian Society for Technical Education
+- IAENG-International Association of Engineers
+- IEI-Institute of Engineers (AMIE)
+- IEEE
+
+## Honours/Awards/Achievements
+
+**Awards**
+
+- Best Teacher Award by ATME College of Engineering, Mysuru for the year 2024-25.
+- Best Teacher Award by ATME College of Engineering, Mysuru for the year 2020-2021
+- Best Teacher Award by ATME College of Engineering, Mysuru for the year 2016-17.
+- KSNA has given Award of Excellence in M. Tech for good academic performance.
+
+**Achievements**
+
+- Course Expert: Basic Electrical and Electronics Engineering, Central University, Telangana
+- NAAC C-II External Expert Committee Members, SIRMVT, Bengaluru: 2023-24
+- Project Guide for Best Project of the Year Award during 2022-23,2020-21,2019-20 under Karnataka State Council for Science & Technology
+- Guided Students towards the Best Project at DBIT, Bengaluru, GSSSIETW, Mysuru, ATME College of Engineering Mysuru during 2020-2021.
+- Guided Students towards Best Project Presentation at GSSIETW, Mysuru during 2019-2020.
+
+## FDPs/Conferences/Workshops/STTP/MOOC Certification
+
+| **FDPs** |  | **Workshop** |  | **MOOC** |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Zonal/State** | **National** | **Zonal/State** | **National** | **SWAYAM** | **ARPIT** | **NITTTR/Coursera** |  |
+| **12** | **8** | **8** | **6** | **5** | **1** | **8** | **3** |
+
+**SWAYAM/NPTEL Certification**
+
+- Swayam -Foundation of Cognitive Robotics: 4 Weeks
+- Swayam-Design, Technology and Innovation: 8 Weeks
+- Swayam -Introduction to Intellectual Property Rights:12 Weeks
+- Swayam- Biomechanics-12 Weeks
+- Swayam- Data science for Engineers: 8 Weeks
+- Swayam- Digital Forensics: 12 Weeks
+- Swayam- Biomedical Instrumentation and Sensors-12 Weeks
+
+**National Institute of Technical Teachers' Training and Research (NITTTR) Certification: All Modules Completed**
+
+- Module 1: Orientation Towards Technical Education & Curriculum Aspects
+- Module 2: Professional Ethics & Sustainable Development
+- Module 3: Communication Skills, Modes and Knowledge Dissemination
+- Module 4: Instructional Planning and Delivery
+- Module 5: Technology Enabled Learning and Life-Long Self Learning
+- Module 6: Student Assessment and Evaluation
+- Module 7: Creative Problem Solving, Innovation and Meaningful R & D
+- Module 8: Institutional Management and Administrative Procedures
+
+**Faculty Development Programs (FDPs**)
+
+| **Academic Year** | **Title / Topic** | **Organizer / Venue** | **Duration / Date** |
+| --- | --- | --- | --- |
+| 2026-27 | Universal Human Values-II | ATME College of Engineering, Mysuru | 10.08.2026 to 15.08.2026 |
+
+**Workshops Attended**
+
+| **Academic Year** | **Title / Topic** | **Organizer / Venue** | **Duration / Date** |
+| --- | --- | --- | --- |
+| 2025-26 | Generative AI, Agentic AI and Quantum Computing | Department of EEE & Department of Data Science, ATME College of Engineering, Mysuru | 23.02.2026 to 25.02.2026 |
+| 2025–26 | Training Program on PCB Design and Fabrication | BIT Altium Training Centre, Bannari Amman Institute of Technology | 13/10/2025 – 16/10/2025 |
+
+## Proposal/Funding/Project Financial Assistance
+
+- Portable Baby Incubator with Sleep Apnea Monitoring for Premature Infants, Product Development , 1 Lakh, Sanctioned from KTECH New Age Incubation Network.
+- Student Capstone Projects with Financial assistance under SPP Karnataka State Council for Science and Technology for the Year: AY:2017-18,2019-2020,2020-21,2022-23, 2023-24,2024-25.
+- Student Capstone Project with Financial assistance under VTU during 2021-2022.
+- Proposal approved by MHRD-Innovation Cell. Title: Artificial Intelligence Based Smart Irrigation System (AISIS)-2020.
+- Student Project Proposal with Financial assistance under India Innovation Challenge Design Contest 2019 powered by AICTE mission, DST & Texas Instruments anchored by NSRCEL.
+
+## Patent
+
+**Published (NATIONAL) :10 Grant(National): 01**
+
+**Design Patent Grant: 01**
+
+- **Title of Design: Myoelectric Prosthetic Arm**
+- **Design Registration Number: 423206-001**
+- **Application Filing Date: 15/07/2024**
+- **Date of Registration / Issue: 08/10/2026**
+- **Design Class: 24-03**
+
+**Patent\\-1: Integrated Portable Ventilation and Multi-Parameter Vital Sign Monitoring System with Adaptive Closed-Loop Control**
+
+- **Patent Application No**.: 202541122458 A
+- **Applied Date**: 05/12/2025
+- **Published Date**: 02/01/2026
+
+**Patent\\-2: System and Method for 3D Printing Using Recycled Polymer Filament**
+
+- **Patent Application No**.: 202541122459 A
+- **Applied Date**: 05/12/2025
+- **Published Date**: 02/01/2026
+
+**Patemt\\-3: A Myoelectric Prosthetic Arm Utilizing Enhanced EMG Acquisition and Multi-Axis Servo Motion Control**
+
+- **Patent Application No**.: 202541122460 A
+- **Applied Date**: 05/12/2025
+- **Published Date**: 02/01/2026
+- **Applicants**: Shreeshayana R, ATME College of Engineering, Mysuru
+
+**Patent\\-4: Smart Microcontroller-Integrated Pulses Weigh-Fill Automation System**
+
+- **Patent Application No**.: 202541122486 A
+- **Applied Date**: 05/12/2025
+- **Published Date**: 02/01/2026
+
+**Patent\\-5: Automated Waste Segregation Solution for Efficient Urban Domestic Waste Management**
+
+- **Patent Application No**.: 202541122522 A
+- **Applied Date**: 05/12/2025
+- **Published Date**: 02/01/2026
+
+**Patent\\-6: Automated Book Digitization Apparatus with Page-Turning Mechanism**
+
+- **Patent Application No**.: 202541122523 A
+- **Applied Date**: 05/12/2025
+- **Published Date**: 02/01/2026
+
+**Patent\\-7: Adaptive Saffron Aeroponic Chamber with Multi-Parameter Climate Optimization**
+
+- **Patent Application No**.: 202541122549 A
+- **Applied Date**: 05/12/2025
+- **Published Date**: 02/01/2026
+
+**Patent\\-8:**
+
+- **Title**: A Novel Deep Learning based Automated Cyber Security System and Method Therof
+- **Filed**: 2024-03-26
+- **Published**:2024-04-05
+
+**Patent\\-09**
+
+- **Title**: Risk Combating Personal Protection Equipment
+- **Published/Granted**: Published
+- **Patent No**.: 20224100793
+- **Date of filing of Application** :15/02/2022
+- **Publication Date**: 25/02/2022
+- <https://www.quickcompany.in/patents/risk-combating-personal-protection-equipment>
+
+**Patent\\-10**
+
+- **Title**: A Single Window Documentation Procedure for Multiple Assessment and Appraisal Requirements
+- **Published/Granted**: Published
+- **Patent No**.: 202041029920 A
+- **Date of filing of Application** :14/07/2020
+- **Publication Date** : 13/11/2020
+- <http://ipindia.gov.in/writereaddata/Portal/IPOJournal/1_4925_1/Part-1.pdf>
+
+## Roles and Responsibilities: Institute Level
+
+- NIRF Nodal Officer
+- Times Ranking Coordinator
+- Committee Member-Research Activity
+- IPR Cluster Head
+
+## Roles and Responsibilities: Department Level
+
+- Program NBA Coordinator
+- Internship Coordinator
+- Class In-Charge: Final Year
+- Major Project Phase-II Coordinator`,
+  },
   "chandrashekar-k": {
     name: "Chandrashekar K",
     url: "https://atme.edu.in/chandrashekar-k/",
@@ -15029,5 +15269,285 @@ Completed Mooc courses on:
 
 - NSS Coordinator (Dept. Cyber Security)
 - PE Coordinator (Dept. Cyber Security)`,
+  },
+  "mrs-kavyashree-s": {
+    name: "Mrs. Kavyashree S",
+    url: "",
+    md: `## Professional Experience
+
+- Teaching: 10 Years 5 Months
+- Research: 0
+- Industry: 0
+
+## Contact Details
+
+- **Email ID:** Official: kavyashreesnag_ee@atme.edu.in · Personal: kavyashree.s.nag@gmail.com
+- **Vidwan ID:** <https://vidwan.inflibnet.ac.in/profile/385099>
+- **Google Scholar ID:** <https://scholar.google.com/citations?user=qcxO1ooAAAAJ&hl=en>
+- **Scopus ID:** <https://www.scopus.com/authid/detail.uri?authorId=60169103200&origin=recordpage>
+- **Orcid ID:** <https://orcid.org/my-orcid?orcid=0009-0002-0206-7527>
+- **Web of Science Researcher ID:** <https://www.webofscience.com/wos/author/record/RCX-8063-2026?state=%7B%7D>
+- **LinkedIn ID:** <https://www.linkedin.com/in/kavyashree-nag-3a761092/>
+
+## Academic Details
+
+**Qualification**
+
+- Pursuing a **Ph.D** in Electrical and Electronics Engineering
+- AICTE QIP PG Certification Programme in Cyber security, IIIT Dharwad
+- **M.Tech** in Computer Application in Industrial Drives (CAID)
+- **B.E** in Electrical & Electronics Engineering
+
+## Areas of Interest
+
+- Advanced Stable Control System Designs
+- Microcontrollers and its applications
+
+## Publication Details
+
+- Kavyashree S and Rekha A A “**Performance of Induction motor Drive by indirect vector controlled by fuzzy**”. Publishers: International journal for scientific Research & Development (IJSRD). Vol- 4, Issue9, (October 2016): ISSN (online): 2321-0613. <https://ijsrd.com/Article.php?manuscript=IJSRDV4I90270>
+- Kavyashree S and Suma S “**Regulated Material Handling System Using PLC and HMI**”. Publishers: Imperial Journal of Interdisciplinary Research (IJIR). Vol-3, Issue-2(August 2017) ISSN: 2454-1362.http://www.onlinejournal.in.
+- Kavyashree S, Guruprasad K P “**Implementing Adaptive Host of Pliable Technology for 3d Imprinter Using Raspberry Pi and Arduino**”. Publishers: International Research Journal of Engineering and Technology (IRJET) Vol-6, Issue-3, March -2019 www.ijresm.com |e- ISSN (Online): 2395-0056 p-ISSN: 2395-0072. <https://www.irjet.net/archives/V6/i3/IRJET-V6I384.pdf>.
+- S. Kavyashree, N. M. Samarth Raj, Varsha Srinivas “**Design and Fabrication of Economically Feasible Aquatic Robot for Floating Debris Detection and Collection**”. Publishers: International Journal of Research in Engineering, science and Management (IJRESM) Vol-3, Issue-5, May -2020 www.ijresm.com | ISSN (Online): 2581-5792.https://www.ijresm.com/volume-3-issue-5-may-2020/
+- Kavyashree S, H T Ullas “**Adaptive Device on Mobile Detector with Sustainable Dual Generation of Power**”. Publishers: International Journal of Research in Engineering, science and Management (IJRESM) Vol-3, Issue-5, May -2020 www.ijresm.com | ISSN (Online): 2581- 5792..https://www.ijresm.com/volume-3-issue-5-may-2020.
+- Kavyashree S , T. S. Mohith, M. Ananya “**Implementation of Adaptive Technology for Heart Disease Prediction Using IoT and Machine Learning**” Publishers: International Journal of Research in Engineering, science and Management (IJRESM) Vol-4, Issue-7, July-2021 pp: 94-96 www.ijresm.com | ISSN (Online): 2581-5792.https://journal.ijresm.com/index.php/ijresm/article/view/976.
+- Kavyashree S, Vani M, Ranjitha B M “**IoT Enabled Pesticide Spray Robot with Solar Powered Gesture Control Device and Disease Detection System**” Publishers: International Journal of Advances in Engineering and Management (IJAEM) Vol-3, Issue-7, July -2021,pp: 1587-1589 [www.ijaem.net|ISSN(Online):2395-5252](http://www.ijaem.net|ISSN(Online):2395-5252).
+- Swathi K, Apoorva Shree H L , Ganavi C N, Kavyashree S paper on “**Embedded Control for Pollution Free Zone**” Publishers: IJSDR International Journal Of Scientific Development And Research(IJSDR) Volume 7 Issue 10,Oct 2022,PP: 32:35 IJSDR2210005, ISSN: 2455-2631, www.ijsdr.org <https://www.ijsdr.org/papers/IJSDR2210005>.
+- Kavyashree S, Sana, Nisarga, Harshitha M ,Suchithra "**Brain tumor segmentation using deep learning**" publishers: INTERNATIONAL JOURNAL OF ADVANCED RESEARCH IN COMPUTER AND COMMUNICATION ENGINEERING, volume 12,Issue 5 May 2023 Impact Factor 8.102,ISO 3297:2007 Certified Thomson Reuters ID I-8645-2017 DOI: 10.17148/IJARCCE.2023.125249 Certificate# IJARCCE/2023/1 ISSN (Online) 2278–1021 ISSN (Print) 2319–5940 .
+- Sushmitha K S, Gagankrishna R R, Dr. T Mahadevaiah and Kavyashree S “ **Equivalent Static and Response Spectrum Analysis for Plain irregular RCC and Composite Structures using ETABS**” Publishers: ZHUZAO/ Foundry Journal ISSN:1001- 4977 UGC Care Approval Journal Active Q4 Scopus journal in Volume 27 Issue 8 2004 PP- 202-213. <https://foundryjournal.net/volume-27-issue-8/>
+- Maria Sushma S, Kavyashree S, Swathi CA, and Sathish K R, “**Design and Development of an IOT-enhanced Smart Device for the Safety of Women and Children in a Hi-tech Perilous Realm**”, presented a paper in the International Conference on “Next-Gen Semiconductor Device and Smart Computing Applications” organized by Cambridge Institute of Technology K R Puram, Bengaluru on 20th & 21st of December 2024.
+- Kavyashree S, Lakshmi K, Manoj V, Sanjay S and Trisha G, “**A unified internet of Things Framework for intelligent water distribution analysis in agriculture sector and Energy control in utility Networks**” Publishers: International Journal of innovative Science and Research Technology Volume 10, Issue 7,July 2025 ISSNNo.2456-2165 <https://doi.org/10.38124/ijisrt/25jul1757> Page No 3118 to 3121: SJIF Impact Factor :8.223 <https://www.ijisrt.com/a-unified-internet-of-things-framework-for-intelligent-water-distribution-analysis-in-agriculture-sector-and-energy-control-in-utility-networks>
+- Kavyashree S, Swathi C A, Manya R, Suchithra H G and Abhishek R G, “ **Real Time Monitoring Using IOT Technology**” Publishers: International Research Journal of Engineering and Technology (IRJET), Volume 12 Issue 09, Sep 2025 e-ISSN: 2395-0056, p-ISSN:2395-0072, Impact Factor: 8.315 ISO9001:2008Certified Journal Page No.250 to 257 <https://www.irjet.net/volume12-issue9>
+- Chethan C raj, Manju Nagarajappa, Prajna Shiva Rajappa, Kavyashree Shivanna, Abdulbasit ADarem, “**An intelligent SIoT Trust Classification and Prediction Model Using Skip-GRU- Attention and Feed -Forward Networks” , Engineering Report open Access, ISSN:2577-8196Volume 7, Issue 11/e70432, published on 04 November 2025**, **<https://onlinelibrary.wiley.com/doi/10.1002/eng2.70432><https://doi.org/10.1002/eng2.70432>and<https://doi.org/10.1002/eng2.70514>**
+- Mr. Arjun M.S. Dr.Mohan N. Dr.Nagaraj C. b, Dr.Sathish K.R. c, Dr.Somashekar D.P. MS.Kavyashree S "**Optimal Capacity Configuration and Scheduling of Wind–PV–Battery-Based EV Charging Stations Using advanced Optimized Deep Learning Considering Time-of-Use Pricing and Demand Response With Performance Benchmarking" Journal of Energy Storage(Elsevier**)". **<https://www.sciencedirect.com/science/article/abs/pii/S2352152X25046456><https://doi.org/10.1016/j.est.2025.119931>Journal of Energy Storage 147 (2026) 119931**
+- Rekha Sampath, Lokesh Mallaiah Ashwini A V Sathish K R Mahesh M and Kavyashree S “**Design of a Synchronous Reference frame controlled Fuzzy Logic Based Distribution Static Compensator to enhance Distribution System Power Quality” in Journal of Computer Science<https://doi.org/10.3844/jcssp.2026.631.648>**, **Journal of Computer Science Volume 22No. 2,2026,631-648**, **<https://thescipub.com/abstract/10.3844/jcssp.2026.631.648>**
+- Kavyashree S Muntaj Begum Shaik Durairaji Ayushi, Ashish Tiwari, Anil D 2025 **IEEE 17th International Conference on Computational Intelligence and Communication Networks (CICN) with title “A Lightweight Hybrid CNN–BiLSTM Model with Attention for Smartphone-Based Human Activity Recognition” in IEEE Conference<https://ieeexplore.ieee.org/abstract/document/11368089>DOI: 10.1109/CICN67655.2025.11368089 979-8-3315-8733-8/25/$31.00 ©2025 IEEE**.
+- Babu Rajendra Prasad, D P Somashekar, Mohan N, Madhushree R, Kavyashree S and Dr. Sathish K R “**Power Quality Enhancement Using Dual Strategy Spider WASP Optimisation Algorithms in Photovoltaic System**” International Journal of Applied Mathematics Vol. 38, No. 10S, ISSN: 1311-1728, 1314-8060, **<https://ijamjournal.org/ijam/publication/index.php/ijam/article/view/957>**
+- Shruthi N, Manju N and Kavyashree S “**Unified Benchmarking and Fusion of CNN Architectures for Multi-Class Lung Disease Classification in Chest X-Ray Imaging**” under GRENZE International Journal of Engineering and Technology, Vol. 12 (2026), Issue 2, 4925 – 4936, EID: 2-s2.0-105047275710 **EID** :**<https://www.scopus.com/pages/publications/105047275710>**
+
+## Membership in Professional Bodies
+
+- IAENG-International Association of Engineers
+- IFERP- Institute for Educational Research and Publication
+
+## Honours/Awards/Achievements
+
+- Was honored with Prathibha Puraskar award by Mysuru District Employer KSHEMABHIVRUDHI SANGHA.
+- Was honored with the Talent Award by the Employee's Co-operative Society of the Directorate of Economics and Statistics, Bangalore.
+- Participated and won second place in final rounds of ROBOTRYST-2013, “A Hunt for India’s Super Robo Genius” organized by Robosapiens Technologies Pvt. Ltd. in association with Tryst-2013 at DELHI on 1st – 4 th March 2013 during Tryst-2013 Annual Science, Technology & Management festival at IIT-DELHI.
+- Received Certificate for securing Highest marks in VLSI Design course under VTU BE semester exams at the College level (GSSSIETW, Mysore).
+- Emerged as Mentor Certificate for the Project “Aquatic Robot for Floating Debris Collection” in Innovation Challenge track of IEEE YESIST12 2020(Age of innovation).
+
+## FDPs/Conferences/Workshops/STTP/MOOC Certification
+
+- Participated in two-day workshop on MATLAB Application and its Latest Features held on NIE Mysuru.
+- Participated and Presented a Technical Paper at National Conference organized by GHOUSIA College of Engg., on 8th April 2015.
+- Participated and Presented a Technical Paper at National Conference organized by N.M.A.M. Institute of Technology, NITTE on 2th April 2015.
+- Participated in two-day workshop on Electronic Systems Design and Manufacturing held on March 2016 NIE Mysuru.
+- Participated in one-week Faculty development Programme on Wide Area Measurement &amp; its applications –Paradigm shift from X-rays to MRI held on January 2016 in NIE Mysuru.
+- Attended 3 days Training on Field Instruments for Process Control conducted by YOKOGAWA Technical School held on VVIET Mysuru.
+- Participated and presented a paper on "implementing sophisicated warm water allocation structure automatically" national conference on innovations and discoveries in engineering and technology PionEEEr-2017 conducted by VVIET mysuru.
+- Attended VTU TEQUIP 1.3 sponsored 5-day FDP on “Recent Trends and Applications of High Voltage-A step towards green environment” from 27th July to 31st July 2019 at GSSSIETW, Mysuru.
+- Participated in Knimbus Online Training on Effective Utilization for Research Publication through knimbus digital library held on 18th June 2020 organized by NIE, mysuru.
+- Attended on short Term Program on “Solar Pv Storage system” at JSSSATE, Noida from 7th to 12th Dec 2020.
+- Webinar in “Micro-grid Operation and Control “conducted on 28th May 2020 SSASIT, Surat.
+- Webinar on “Role of Electrical Engineers in Design and Development of Electric Vehicles” held by Jain University Bengaluru on 22nd June 2020.
+- Attended online Workshop on “Application of Power Electronics in Electric Vehicle Technology” at NIE Mysuru on 18- 22nd May 2020.
+- Participated webinar on “Drone Technology” from 15th to 17th June 2020 at GSSSIETW, Mysuru.
+- Attended FDP on “Research Paper and Project Proposal Writing” conducted by SVEC, Bengaluru on 15-16th May 2020.
+- Attended webinar on “Patent Your Invention to Generate Value for Research “at ACSCE, Bengaluru on 8th June 2020.
+- Participated and successfully completed the 3 days Face to Face FDP on the theme “Inculcating Universal Human Values in Technical Education” organized by All India Council for Technical Education (AICTE) at ATME College of Engineering, Mysuru from 2nd November to 4th November 2023.
+- Participated one week State Level FDP, a workshop on “Cyber security and Digital Forensics” in Association with Institute of Engineers from 21st to 25th Aug 2023 organised by Department of Electrical and Electronics Engineering ATMECE Mysuru.
+- Six days Faculty Development Program on “Research pathway in EV Technology & Power system” organized by Department of EEE, SJBIJ Engineering college, Bengaluru held from August 26th – 31st, 2024.
+- Participated the short-term training Programme conducted by National Institute of Technical Teachers Training and Research Bhopal on “Alternative Fuels” through online mode dated on 04.03.24 to 08.03.25.
+- Attended FDP on NPTEL – 12 Week 3 credit course on “Introduction to Internet of Things” from Indian Institute of Technology Madras, Jan-Apr 2024
+- Attended International Webinar Series on “Cutting Edge engineering Research” held on Oct-Nov 2024 organised by EEE, CIT gubbi.
+- Attended FDP on NPTEL – 12 Week 3 credit course on “**Introduction to Industry 4.0 and Industrial Internet of Things**” from Indian Institute of Technology Madras, Jul-Oct 2024
+- Participated in the workshop by “AI Expert: Build your own Generative AI model” on May 03, 2025, by Nxt Wave.
+- Attended National level FDP on “**Indian Knowledge System**” organised by ATMECE, Mysuru in academic partnership with inter university Centre for Teaching Education, BHU, Varanasi and in collaboration with Vidya Bharathi Uchcha Shiksha Sansthan , Bengalore Karnataka from 5th to 7th March 2025.
+- Presented a paper titled **GSM based Motor Controlling and Monitoring** at the 3rd National Conference on Intelligent Energy System (NCIES-2025)held on 12th April 2025 organised by Dept of EEE at GSSSIETW in association with IEEE Student Branch and IEEE PES Student Chapter.
+- One day FDP on **Growing Globally Competitive Currencyin Higher Education** at ATMECE on 8th Oct 2025.
+- Attended **AICTE QIP PG Certificate** at IIIT Dharwad Phase-1 From July 07.07.25 to 18.07.25 and Phase-II from Dec 8.12.26 to 20.12.26
+- One day FDP on **Growing Globally Competitive Currency in Higher Education** at ATMECE on11th Feb 2026.
+- Attended FDP on NPTEL-12 Weeks for 3 credit Course on “ **Cyber Security and Privacy**” from Indian Institute of Technology Madras July -Oct 2025
+- Attended FDP on NPTEL -12 Weeks for 3 credit Course on “ **Cloud Computing**” from Indian Institute of Technology Kharagpur July- Oct 2025
+- Attended AICTE Training and Learning ATAL/2025/1760375375 FDP on **Empowering Educators: A Deep Dive into Artificial intelligence for teaching Research and Innovation** at VVIET from 08.12.25 to 13.12.25
+- Attended 3 Days Workshop On Generative AI, Agentic AI and Quantum Computing @ ATMECE From 23rd to 25th Feb 2026.
+- Attended NEP 2020 Orientation and Sensitization Programme under Malaviya Mission Teacher Training Programme (MM-TTP) of University Grants Commission (UGC) organized by UGC-Malaviya Mission Teacher Training Centre, Maharshi Dayanand Saraswati University, Ajmer, Rajasthan from 12th November to 19th November, 2026.
+
+## Proposal/Funding/Project Financial Assistance
+
+- KSCST Funding for Final Year Project for AY 2020-21:<br>Title: IOT Enabled Pesticide Spray Robot with Solar Powered Gesture Control Device and Disease detection system<br>Amount: ₹ 7,000/-
+- K-Tech Innovation Hub NAIN [New Age Innovation Network] Center KITS – Karnataka Innovation & Technology Society Dept. of Electronics, IT, BT and S&T, Government of Karnataka<br>Title: AQUATIC ROBOT FOR FLOATING DEBRIS COLLECTION (AQUA BOT)
+
+## MOOC Certification
+
+- Udemy – Certificate of completion on **Patent Filling in India Course** on June 26th 2025.
+- Udemy- Certificate of Completion on **Java Tutorial for complete Beginners** on Oct 30th 2025.
+- NPTEL – 12 Week 3 or 4 credit course on “**Introduction to Industry 4.0 and Industrial Internet of Things**” from Indian Institute of Technology Madras, Jul-Oct 2024 - Elite Certificate
+- NPTEL – 12 Week 3 or 4 credit course on “**Introduction to Internet of Things**” from Indian Institute of Technology Madras, Jan-Apr 2024 – Elite Silver Certificate.
+- Simpli Learn Skill Up: Certificate of Completion on online course “**Introduction to Cybersecurity**” on 15th May 2025. Certificate Code: 8349498
+- Infosys Springboard: Certificate for completing the course “**Cybersecurity**” on May 3rd, 2025.
+- Infosys Springboard: Certificate for completing the course “**Introduction to Microcontrollers and Coding (Centrado Kit**)”
+- NPTEL-12 Weeks for 3 credit Course on “**Cyber Security and Privacy**” from Indian Institute of Technology Madras July -Oct 2025 - Elite Certificate
+- NPTEL -12 Weeks for 3 credit Course on “**Cloud Computing**” from Indian Institute of Technology Kharagpur July- Oct 2025 - Elite Certificate
+- NPTEL -12 Weeks for 3 credit Course on “**Research Methodology in Natural Sciences**” from Indian Institute of Science Education and Research Kolkata Jan- April 2026- Elite Certificate
+- NPTEL - 4 weeks for 2 Credit Course on “**PYTHON FOR DATA SCIENCE**” from Indian Institute of Technology Madras, July -Aug 2026 -Elite Certificate.
+- NPTEL- 12 weeks for 3 or 4 credit course on “**INTRODUCTION TO MACHINE LEARNING**” from Indian Institute of Technology Kharagpur,July -Aug 2026-Elite Silver certificate.
+- **National Institute of Technical Teachers' Training and Research (NITTTR) Certification: All Modules Completed**<br>Module 1: Orientation Towards Technical Education & Curriculum Aspects<br>Module 2: Professional Ethics & Sustainable Development<br>Module 3: Communication Skills, Modes and Knowledge Dissemination<br>Module 4: Instructional Planning and Delivery<br>Module 5: Technology Enabled Learning and Life-Long Self Learning<br>Module 6: Student Assessment and Evaluation<br>Module 7: Creative Problem Solving, Innovation and Meaningful R & D<br>Module 8: Institutional Management and Administrative Procedures
+
+## Patent
+
+| **Title**:<br>**Published/Granted**:<br>**Patent No**.: | **Title**: Adaptive Intrusion and Mitigation Botnet System for Cyber physical infrastructure using Hybrid Learning Models<br>**Published/Granted**: Design patent Grant<br>**Publication Date**: 29.01.26<br>**Date of Filing**: 06.11.25<br>**Certificate No**. LD-20260181380<br>**Application No**: LD-**45462/2025-CO and 478184-001**<br>**Design Patent** |
+| --- | --- |
+| **Title**:<br>**Published/Granted**:<br>**Patent No**.: | **Title**: Automated Waste Segregation Solution for Efficient Urban Domestic Waste management<br>**Published**<br>**Publication Date**: 02.01.26<br>**Application No:202541122522 A** |
+| **Title**:<br>**Published/Granted**:<br>**Patent No**.: | **Tile**: System and Method for 3D Printing Using Recycled Polymer Filament<br>Published<br>**Publication Date**: 02.01.26<br>**Application No:202541122459 A** |
+| **Title**:<br>**Published/Granted**:<br>**Patent No**.: | **Title**: Automated Book Digitization Apparatus with Page -Turning Mechanism<br>**Published**<br>**Publication Date**: 02.01.26<br>**Application No:202541122523 A** |
+| **Title**:<br>**Published/Granted**:<br>**Patent No**.: | **Title**: Adaptive Saffron Aeroponic Chamber with Multi -Parameter climate optimization<br>**Published/Granted**: Published<br>**Publication Date**: 02.01.26<br>**Application No:202541122549 A** |
+| **Title**:<br>**Published/Granted**:<br>**Patent No**.: | **Title**: Solar Powered wireless charging system with integrated safety and IOT -Based Monitoring for Electric vehicles<br>**Published/Granted: Published**<br>**Publication Date: 05.12.25**<br>**Application No:202541114759 A** |
+| **Title**:<br>**Published/Granted**:<br>**Patent No**.: | **Title**: Smart Kitchen for ingredient measurement through sensors and recipe prediction using machine learning approach<br>**Published/Granted: Published**<br>**Publication Date: 01.09.23**<br>**Patent No.:202341045212 A** |
+
+## Roles and Responsibilities: Institute Level
+
+- Admission team
+- UHV cell member
+
+## Roles and Responsibilities: Department Level
+
+- Minutes of meeting documentation Coordinator.
+- NBA Criteria-1 Coordinator
+- NAAC Criteria-1 Coordinator
+- AVR-1
+- Mini -Project Coordinator
+- Academic Coordinator`,
+  },
+  "shilpashri-v-n": {
+    name: "Mrs. Shilpashri V N",
+    url: "",
+    md: `## Professional Experience
+
+- Teaching: 15
+- Research: 5
+- Industry: 0
+
+## Contact Details
+
+- **Email ID:** Official: shilpashrivn.ee@atme.edu.in · Personal: shilpa.shri21@gmail.com
+- **Vidwan ID:** <https://vidwan.inflibnet.ac.in/profile/706667>
+- **Scopus ID:** <https://www.scopus.com/authid/detail.uri?authorId=58654106700>
+- **Google Scholar ID:** <https://scholar.google.com/citations?hl=en&user=cJ660KoAAAAJ>
+- **Orcid ID:** <https://orcid.org/0009-0000-4782-0442>
+- **LinkedIn ID:** <https://www.linkedin.com/in/shilpashri-v-n-a235b636>
+
+## Academic Details
+
+**Qualification**
+
+- Persuing **Ph.D** in Electrical & Electronics Engineering
+- **M.Tech** in Power System Engineering
+- **B.E** in Electrical & Electronics Engineering
+
+## Areas of Interest
+
+- Renewable Energy Integration with Grid
+- Electric Vehicles
+- Power Systems
+- Signal Processing
+
+## Publication Details
+
+**Journal**
+
+- Shilpashri V N, Dr. Gopala Reddy K, Mahalakshmi V G and Dr. Sathish K R “A Comprehensive Review on Recent Trends in Power Quality Enhancement of Renewable Energy Systems using Custom Power Devices”, Grenze International Journal of Engineering and Technology, Jan Issue, 2023(**Scopus**).
+- Dr. Gopala Reddy K, Dr. Shakunthala C, Mahalakshmi V G, Shilpashri V N, “Innovations In Battery Management Systems And A Thorough Comparision of The Best Batteries For Electric Vehicles” European Chemical Bulletin. 2023, Volume 12 issue 8, 5483-5496.
+- Mahalakshmi V G, Dr. Gopala Reddy K, Dr. Shakunthala C, Shilpashri V N “Design and Implementation of Modified Multiplier Circuit of DC High Voltage Generator for Electric Vehicle”, Grenze International Journal of Engineering and Technology, Jan Issue, 2023(**Scopus**).
+- Rajeshwari Hiremath, Shwetha N, Sushmitha M, Umadevi R, Shilpashri V N “Advanced Driver Assistance System” JETIR October 2020, Volume 7, Issue 10, ISSN-2349-5162.
+- Jagadisha N, Sanjay S, Shilpashri V N, Dhanalxmi H R “Design, Implementation and Performance Evaluation of a Regenerative Braking System in Electrical Vehicles”, JETIR May 2019, Volume 6, Issue 5, ISSN-2349-5162.
+- Anusha T P , Divya K P, Sufiya, Usha G S, Shilpashri V N “IoT Based Traffic Monitoring System with Priority to Emergency Vehicles”, JETIR May 2019, Volume 6, Issue 5, ISSN-2349-5162.
+- Shilpashri VN, Dhanalaxmi H R “AUTOMATED TESTING OF ENERGY METER”, International Journal of Engineering Sciences & Management Research (IJESMR), Volume 4 No 1, 2017, ISSN- 2349-6193.
+- Dhanalaxmi H R, Shilpashri V N “Obtaining Pitch Contour Model for Parts of Speech (Such as Noun, Verb) for Kannada”, International Journal of Science Technology & Engineering(IJSTE), Volume 1, Issue 6, Dec 2015, ISSN - 2349-784X.
+
+**Conference**
+
+- Shilpashri V N, Dr. Gopala Reddy K, Mahalakshmi V G and Dr. Sathish K R,” A Comprehensive Review on Recent Trends in Power Quality Enhancement of Renewable Energy Systems using Custom Power Devices” 14th International Conference on Advances in Computing, Control, and Telecommunication Technologies, ACT 2023, June-2023(**Scopus**).
+- Mahalakshmi V G, Dr. Gopala Reddy K , Dr. Shakunthala C, Shilpashri V N, “Design and Implementation of Modified Multiplier Circuit of DC High Voltage Generator for Electric Vehicle” 14th International Conference on Advances in Computing, Control, and Telecommunication Technologies, ACT 2023, June-2023(**Scopus**).
+- Shilpashri V N, Dhanalaxmi H R, “PLC Based Elevator Control”, International Conference on Emerging Trends in Science and Engineering (ICETSE-2017) at Coorg Institute of Technology, Ponnampet on 11th and 12th May 2017.
+- Shilpashri V N, “Interfacing of SCADA with mobile GSM for power station” at International conference on Applied science, Engineering and Technology (ICASET-16) at Sri Sai Ram College of engineering on 6th -7th June 2016, ISBN/9788192958050.
+- Shilpashri V N, “PLC and SCADA based Power Management in Industries” in 3rd International Conference on Recent Advances in Science and Engineering (ICRASE-2015) at Bengaluru on 20th December 2015.
+
+## Membership in Professional Bodies
+
+- Life Member - Indian Society for Technical Education(ISTE)
+- Associate Member (AMIE) – The Institute of Engineers (IEI)
+- Life Membership - International Association of Engineers (IAENG)
+
+## Honours/Awards/Achievements
+
+- Project Guide for Best Project - Secured 1st place in State Level Project Exhibition VriddhEEE 2023, on 28th April 2023, Organized by Department of EEE, Vidyavardhaka College of Engineering, Mysore.
+- Cleared Internal Auditor Course in Integrated Management System at Indian railways workshop, Ashokapuram, Mysore
+
+## FDPs/Conferences/Workshops/STTP/MOOC Certification
+
+**Faculty Development Programs**:
+
+- 5-Day Faculty Development Programme on “AI for All: Interdisciplinary Applications across Engineering domains” organized by the department of Electrical and Electronics Engineering, Vidyavardhaka College of Engineering, Mysore from 28th July to 1st August 2025.
+- 3 Weeks “Women Entrepreneurship Development program” Sponsored by Department of Science and Technology, Government of India, Under Scheme STI from 3rd May to 30th May, 2023, at GSSSIETW, Mysore.
+- 6 Days LTTP on “Recent Trends and challenges on integration of power converters with electric Vehicle” from 20th to 25th February 2023, organized by department of EEE, CMR Institute of Technology, Bengaluru.
+- 5 Days Online Short-Term Training Programme on “Recent trends in Renewable Energy Technologies for Sustainable Development” during 13th to 17th December, 2021, Organized by the Centre of Excellence - Intelligent Energy Systems, Department of Electrical & Electronics Engineering, CMR Institute of Technology, Bengaluru
+- One-week Faculty Development Programme on “Recent Trends in Electrical Engineering” conducted by the Department of Electrical & Electronics Engineering, The Oxford College of Engineering, from 12/07/2021 to 17/07/2021.
+- VTU TEQIP - 1.3 sponsored 5 Day Program on "Outcome based education and NBA Accreditation" at GSSSIETW, Mysore from 7th to 11th Jan 2020.
+- Five Day FDP on “Recent Trends and applications of high voltage – A step towards green environment” sponsored by VTU Tequip 1.3 at GSSSIETW, Mysore from 27th to 31st July 2019.
+- 5 Days FDEP on “Digital Image Processing” at GSSSIETW, Mysore from 8th to 12th July 2019.
+- One week FEP on “Analog Electronic Circuits” from 6th to 10th august 2018 organized by Dept. off DECS, VTU Centre for Post Graduate Studies, Mysore.
+- Four Day FDP on “Energy Conservation Building Code” in association with KREDL, at GSSSIETW, Mysore from 25th to 28th July 2018.
+- 5 days FDP on “Total Quality Management Practices in Power Sector”, at PESCE, Mandya, 28th June to 2nd July 2016.
+- 2 days FDP on “Current Trends in Transmission & Distribution grid Management”, 26/07/2013 to 27/07/2013, at VVIET, Mysore in association with IEEE-PES BANGALORE CHAPTER.
+
+**Workshops**:
+
+- “Young Researcher’s Meet – 2023”, organized by Dept. of EEE, GSSSIETW, in association with IEEE PES Bangalore chapter on 09/09/2023.
+- Workshop on “Scilab as per 2021 NEP Scheme” from 17th to 21st October 2022 Organized by GSSS Institute of Engineering and Technology for Women, Mysore.
+- Three Days Workshop on “Recent Developments in Smart Grid and Applications” at GSSSIETW, Mysore from 5th to 7th September 2022.
+- 3 Days National Level Workshop on “Innovative Technologies to Improve Quality of Teaching & Learning” Organized by IQAC GHRIET Nagpur & Sponsored by National Assessment & accreditation from 4th to 6th April 2022.
+
+**Seminars**:
+
+- Seminar on “Recruiters Perspective” held on 30 July 2022, organized by CII Mysore, at Plansee High Performance Materials Pvt Ltd. Mysore.
+- Webinar on “We Think Digital - Digital Shakti 3.0”, on 9th May 2022, organized by National Commission for Women, Facebook, Cyber Peace Foundation and Autobot Infosec.
+
+**MOOC Courses**:
+
+- OBE and Accreditation, 12 weeks, IISC Bangalore
+- Electric Vehicle: Its Components, Charging Infrastructure and Grid Integration Solution, 12 weeks, IIT Madras
+
+## Proposal/Funding/Project Financial Assistance
+
+## Patent
+
+- **Design Grant**: IOT BASED BLINDSTICK
+- Design Registration No. 504811-001
+- Status: Granted, 2026.
+- **Patent Published**: A Hardware-assisted system and method for agricultural commodity price prediction using supervised data fusion
+- Indian Patent Application No. 202641089490
+- Indian Patent Office, Status: Published, 2026.
+- **Patent Published**: Surveillance system and method for IOT-based cattle health monitoring
+- Indian Patent Application No. 202641093675
+- Indian Patent Office, Status: Published, 2026.
+- **Patent Published**: Smart Assistive system for real-time object recognition, obstacle distance assessment and auditory navigation using embedded vision and sensor fusion
+- Indian Patent Application No. 202641105553 A
+- Indian Patent Office, Status: Published, 2026.
+
+## Roles and Responsibilities: Institute Level
+
+- Research Publications and co-curricular activities
+- Energy Audit
+- Website, Publicity & Promotion Committee
+- Admission Team
+
+## Roles and Responsibilities: Department Level
+
+- Faculty Placement Co-ordinator
+- Website Co-ordinator
+- NBA Criteria 4 Co-ordinator`,
   },
 };
