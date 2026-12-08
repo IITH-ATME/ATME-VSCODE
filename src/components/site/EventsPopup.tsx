@@ -20,13 +20,6 @@ const POPUP_EVENTS: PopupEvent[] = [
     poster: "/images/events/tech-prayoga-2026-poster.jpg",
     posterPdf: "/pdfs/events/Tech-Prayoga-2026-Poster.pdf",
   },
-  {
-    slug: "sustainable-technologies-for-buildings-workshop-2026",
-    title: "Innovative and Cost-Effective Sustainable Technologies for Buildings",
-    date: "8th December 2026 · 09:30am to 04:30pm",
-    poster: "/images/events/sustainable-technologies-for-buildings-workshop-2026-poster.jpg",
-    posterPdf: "/pdfs/events/Sustainable-Technologies-for-Buildings-Workshop-2026-Poster.pdf",
-  },
 ];
 
 export function EventsPopup() {
