@@ -19,6 +19,17 @@ export type SiteEvent = {
 
 export const SITE_EVENTS: SiteEvent[] = [
   {
+    slug: "technovate-2026",
+    title: "Technovate 2026",
+    banner: "/images/events/technovate-2026.jpg",
+    startDate: "December 16, 2026",
+    startDateISO: "2026-12-16",
+    startTime: "09:30 AM",
+    location: "ATME College of Engineering, Mysuru",
+    poster: "/pdfs/events/Technovate-2026-Poster.pdf",
+    desc: "ONE-DAY Inter-College Mini Project Expo by the Department of Computer Science and Engineering in association with ATEU SOFTWARES. Transform Ideas into Innovation. Engineer the Future.",
+  },
+  {
     slug: "tech-prayoga-2026",
     title: "Tech Prayoga 2026",
     banner: "/images/events/tech-prayoga-2026.jpg",

@@ -20,6 +20,13 @@ const POPUP_EVENTS: PopupEvent[] = [
     poster: "/images/events/tech-prayoga-2026-poster.jpg",
     posterPdf: "/pdfs/events/Tech-Prayoga-2026-Poster.pdf",
   },
+  {
+    slug: "technovate-2026",
+    title: "Technovate 2026",
+    date: "16.12.2026 · 09:30 AM",
+    poster: "/images/events/technovate-2026-poster.jpg",
+    posterPdf: "/pdfs/events/Technovate-2026-Poster.pdf",
+  },
 ];
 
 export function EventsPopup() {
