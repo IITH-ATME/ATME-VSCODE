@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
-import { X, Download, ArrowRight } from "lucide-react";
+import { X, Download, ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 
 interface PopupEvent {
   slug: string;
@@ -10,8 +10,12 @@ interface PopupEvent {
   posterPdf: string;
 }
 
-// Upcoming events shown on the home page popup. Thumbnails along the top
-// switch between them; each poster links to its event page.
+// Upcoming events shown on the home page popup. Thumbnails below the poster
+// switch between them; each poster links to its event page. Posters should be
+// A4 portrait (1131x1600) so every popup is the same size.
+const POSTER_RATIO = 1600 / 1131;
+// Vertical space taken by the header, thumbnails, buttons and screen margin.
+const CHROME_PX = 225;
 const POPUP_EVENTS: PopupEvent[] = [
   {
     slug: "tech-prayoga-2026",
@@ -48,8 +52,8 @@ export function EventsPopup() {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") close();
-      if (e.key === "ArrowRight") setActive((i) => (i + 1) % POPUP_EVENTS.length);
-      if (e.key === "ArrowLeft") setActive((i) => (i - 1 + POPUP_EVENTS.length) % POPUP_EVENTS.length);
+      if (e.key === "ArrowRight") go(1);
+      if (e.key === "ArrowLeft") go(-1);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -57,43 +61,99 @@ export function EventsPopup() {
 
   if (!open) return null;
 
+  function go(step: number) {
+    setActive((i) => (i + step + POPUP_EVENTS.length) % POPUP_EVENTS.length);
+  }
+
   function close() {
     setShow(false);
     setTimeout(() => setOpen(false), 250);
   }
 
   const ev = POPUP_EVENTS[active];
+  const many = POPUP_EVENTS.length > 1;
 
   return (
     <div
       role="dialog"
       aria-modal="true"
       aria-label="Upcoming events at ATMECE"
-      className={`fixed inset-0 z-[100] flex items-center justify-center p-2 sm:p-4 transition-opacity duration-300 ${
+      className={`fixed inset-0 z-[100] flex items-center justify-center p-3 transition-opacity duration-300 ${
         show ? "opacity-100" : "opacity-0"
       }`}
-      style={{ backgroundColor: "rgba(8, 30, 45, 0.78)", backdropFilter: "blur(4px)" }}
+      style={{ backgroundColor: "rgba(8, 30, 45, 0.82)", backdropFilter: "blur(5px)" }}
       onClick={close}
     >
+      {/* Every popup uses the same A4 poster frame; the dialog is exactly as
+          wide as that frame so posters fill it with no side gaps. */}
       <div
         onClick={(e) => e.stopPropagation()}
-        className={`relative flex flex-col w-[94vw] sm:w-[70vw] h-[86dvh] sm:h-[70vh] rounded-2xl bg-card shadow-2xl ring-1 ring-white/20 overflow-hidden transition-all duration-500 ease-out ${
+        className={`@container relative flex flex-col rounded-2xl bg-card shadow-2xl ring-2 ring-[#f5c518]/70 overflow-hidden transition-all duration-500 ease-out ${
           show ? "opacity-100 scale-100 translate-y-0" : "opacity-0 scale-90 translate-y-6"
         }`}
+        style={{ width: `min(calc((100dvh - ${CHROME_PX}px) / ${POSTER_RATIO}), calc(100vw - 24px), 560px)` }}
       >
-        <button
-          onClick={close}
-          aria-label="Close"
-          className="absolute top-2 right-2 z-10 grid h-9 w-9 place-items-center rounded-full bg-white text-[#0b2447] shadow-lg hover:scale-110 hover:rotate-90 transition-transform"
-        >
-          <X className="h-5 w-5" />
-        </button>
-
-        <div className="flex items-center gap-2 sm:gap-3 border-b border-border bg-[#129199]/5 px-2 sm:px-3 py-2 pr-12">
-          <span className="hidden md:block shrink-0 text-[11px] font-bold uppercase tracking-wider text-[#129199]">
-            Upcoming Events
+        <div className="relative flex items-center gap-3 bg-gradient-to-r from-[#0b2447] via-[#0f5f73] to-[#129199] px-4 py-2.5 pr-12 text-white">
+          <span className="relative flex h-2.5 w-2.5 shrink-0">
+            <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#f5c518] opacity-75" />
+            <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#f5c518]" />
           </span>
-          <div className="flex min-w-0 gap-2 overflow-x-auto">
+          <div className="min-w-0 leading-tight">
+            <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#f5c518]">Happening Soon at ATME</p>
+            <p className="font-display text-base sm:text-lg font-extrabold">Don&apos;t Miss Out! 🎉</p>
+          </div>
+          <button
+            onClick={close}
+            aria-label="Close"
+            className="absolute top-1/2 right-2.5 -translate-y-1/2 grid h-8 w-8 place-items-center rounded-full bg-white/15 text-white ring-1 ring-white/40 hover:bg-white hover:text-[#0b2447] hover:rotate-90 transition-all"
+          >
+            <X className="h-4 w-4" />
+          </button>
+        </div>
+
+        <div className="relative w-full bg-[#0d3438]/5" style={{ aspectRatio: `1 / ${POSTER_RATIO}` }}>
+          <Link
+            to="/p/$"
+            params={{ _splat: `event/${ev.slug}` }}
+            onClick={close}
+            aria-label={`View ${ev.title} event details`}
+            className="absolute inset-0"
+          >
+            <img
+              key={ev.slug}
+              src={ev.poster}
+              alt={`${ev.title} poster`}
+              className="h-full w-full object-cover animate-fade-in"
+              loading="eager"
+            />
+          </Link>
+          {many && (
+            <>
+              <button
+                type="button"
+                onClick={() => go(-1)}
+                aria-label="Previous event"
+                className="absolute left-2 top-1/2 -translate-y-1/2 grid h-9 w-9 place-items-center rounded-full bg-black/45 text-white backdrop-blur-sm hover:bg-black/70 transition-colors"
+              >
+                <ChevronLeft className="h-5 w-5" />
+              </button>
+              <button
+                type="button"
+                onClick={() => go(1)}
+                aria-label="Next event"
+                className="absolute right-2 top-1/2 -translate-y-1/2 grid h-9 w-9 place-items-center rounded-full bg-black/45 text-white backdrop-blur-sm hover:bg-black/70 transition-colors"
+              >
+                <ChevronRight className="h-5 w-5" />
+              </button>
+            </>
+          )}
+        </div>
+
+        {many && (
+          <div
+            className="grid gap-2 border-t border-border bg-[#129199]/5 p-2"
+            style={{ gridTemplateColumns: `repeat(${POPUP_EVENTS.length}, minmax(0, 1fr))` }}
+          >
             {POPUP_EVENTS.map((e, i) => (
               <button
                 key={e.slug}
@@ -101,51 +161,26 @@ export function EventsPopup() {
                 onClick={() => setActive(i)}
                 aria-label={`Show ${e.title}`}
                 aria-pressed={i === active}
-                className={`flex min-w-0 items-center gap-2 rounded-lg border-2 bg-white p-1 pr-3 text-left transition-all ${
+                className={`flex min-w-0 items-center gap-2 rounded-lg border-2 bg-white p-1 pr-2 text-left transition-all ${
                   i === active ? "border-[#f5c518] shadow-md" : "border-transparent opacity-70 hover:opacity-100"
                 }`}
               >
-                <img
-                  src={e.poster}
-                  alt=""
-                  className="h-10 w-14 sm:h-12 sm:w-16 shrink-0 rounded object-cover object-top"
-                  loading="eager"
-                />
+                <img src={e.poster} alt="" className="h-11 w-8 shrink-0 rounded object-cover" loading="eager" />
                 <span className="min-w-0">
-                  <span className="block max-w-[9rem] sm:max-w-[14rem] truncate text-xs font-semibold text-foreground">
-                    {e.title}
-                  </span>
-                  <span className="hidden sm:block max-w-[14rem] truncate text-[10px] text-muted-foreground">
-                    {e.date}
-                  </span>
+                  <span className="block line-clamp-1 @sm:text-xs text-[11px] font-semibold leading-tight text-foreground">{e.title}</span>
+                  <span className="hidden @sm:block truncate text-[10px] text-muted-foreground">{e.date}</span>
                 </span>
               </button>
             ))}
           </div>
-        </div>
+        )}
 
-        <Link
-          to="/p/$"
-          params={{ _splat: `event/${ev.slug}` }}
-          onClick={close}
-          aria-label={`View ${ev.title} event details`}
-          className="relative min-h-0 flex-1 bg-[#0d3438]/5"
-        >
-          <img
-            key={ev.slug}
-            src={ev.poster}
-            alt={`${ev.title} poster`}
-            className="absolute inset-0 h-full w-full object-contain animate-fade-in"
-            loading="eager"
-          />
-        </Link>
-
-        <div className="flex flex-wrap items-center justify-center gap-2 border-t border-border px-3 py-2">
+        <div className="flex items-center justify-center gap-2 border-t border-border px-2 py-2">
           <Link
             to="/p/$"
             params={{ _splat: `event/${ev.slug}` }}
             onClick={close}
-            className="inline-flex items-center gap-1.5 rounded-md gradient-hero px-4 py-1.5 text-sm font-semibold text-primary-foreground hover:opacity-90"
+            className="inline-flex min-w-0 flex-1 items-center justify-center gap-1 whitespace-nowrap rounded-md gradient-hero px-2 py-1.5 text-xs @sm:text-sm font-semibold text-primary-foreground hover:opacity-90"
           >
             View Event Details <ArrowRight className="h-4 w-4" />
           </Link>
@@ -153,7 +188,7 @@ export function EventsPopup() {
             href={ev.posterPdf}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 rounded-md border border-[#129199] px-4 py-1.5 text-sm font-semibold text-[#129199] hover:bg-[#129199]/10"
+            className="inline-flex min-w-0 flex-1 items-center justify-center gap-1 whitespace-nowrap rounded-md border border-[#129199] px-2 py-1.5 text-xs @sm:text-sm font-semibold text-[#129199] hover:bg-[#129199]/10"
           >
             <Download className="h-4 w-4" /> Download Poster
           </a>
