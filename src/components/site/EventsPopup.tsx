@@ -31,6 +31,13 @@ const POPUP_EVENTS: PopupEvent[] = [
     poster: "/images/events/technovate-2026-poster.jpg",
     posterPdf: "/pdfs/events/Technovate-2026-Poster.pdf",
   },
+  {
+    slug: "tech-avishkar-3-hackathon-2026",
+    title: "Tech Avishkar 3.0",
+    date: "17 & 18.12.2026 · 24 Hours",
+    poster: "/images/events/tech-avishkar-3-hackathon-2026-poster.jpg",
+    posterPdf: "/images/events/tech-avishkar-3-hackathon-2026-poster.jpg",
+  },
 ];
 
 export function EventsPopup() {
@@ -165,10 +172,12 @@ export function EventsPopup() {
                   i === active ? "border-[#f5c518] shadow-md" : "border-transparent opacity-70 hover:opacity-100"
                 }`}
               >
-                <img src={e.poster} alt="" className="h-11 w-8 shrink-0 rounded object-cover" loading="eager" />
+                <img src={e.poster} alt="" className={`h-11 w-8 shrink-0 rounded object-cover ${POPUP_EVENTS.length > 2 ? "hidden @sm:block" : ""}`} loading="eager" />
                 <span className="min-w-0">
-                  <span className="block line-clamp-1 @sm:text-xs text-[11px] font-semibold leading-tight text-foreground">{e.title}</span>
-                  <span className="hidden @sm:block truncate text-[10px] text-muted-foreground">{e.date}</span>
+                  <span className="line-clamp-2 @sm:text-xs text-[11px] font-semibold leading-tight text-foreground">{e.title}</span>
+                  {POPUP_EVENTS.length <= 2 && (
+                    <span className="hidden @sm:block truncate text-[10px] text-muted-foreground">{e.date}</span>
+                  )}
                 </span>
               </button>
             ))}

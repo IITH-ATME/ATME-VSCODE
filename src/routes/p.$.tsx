@@ -1534,22 +1534,27 @@ function RehostedPage() {
                         const url = rawUrl ? resolveContentHref(rawUrl) : rawUrl;
                         const isPdf = /\.pdf(\?|$)/i.test(rawUrl);
                         const isExternal = /^https?:\/\//i.test(rawUrl);
+                        // A "Download …" link to a local poster image gets the
+                        // same download button as a PDF.
+                        const label = (Array.isArray(children) ? children : [children]).join("");
+                        const isImageDownload = /^\/images\/.+\.(?:jpe?g|png|webp)$/i.test(rawUrl) && /^download\b/i.test(label);
                         // If the markdown source already provided a className
                         // (raw HTML override), respect it and don't apply our
                         // default link styling.
                         if (incomingClass) {
                           return <a href={url} {...rest} className={incomingClass}>{children}</a>;
                         }
-                        if (isPdf || isExternal) {
+                        if (isPdf || isExternal || isImageDownload) {
                           return (
                             <a
                               href={url}
                               {...rest}
                               target="_blank"
                               rel="noopener noreferrer"
+                              download={isImageDownload ? "" : undefined}
                               className="inline-flex items-center gap-1.5 px-3 py-1.5 my-1 rounded-md border-2 border-[#f5c518] bg-white text-[#129199] font-semibold text-sm no-underline shadow-sm hover:bg-[#f5c518] hover:text-[#0b5a60] transition-colors"
                             >
-                              {isPdf ? <FileText className="h-3.5 w-3.5 flex-shrink-0" /> : null}
+                              {isPdf || isImageDownload ? <FileText className="h-3.5 w-3.5 flex-shrink-0" /> : null}
                               <span>{children}</span>
                             </a>
                           );

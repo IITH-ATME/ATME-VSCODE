@@ -19,6 +19,17 @@ export type SiteEvent = {
 
 export const SITE_EVENTS: SiteEvent[] = [
   {
+    slug: "tech-avishkar-3-hackathon-2026",
+    title: "Hackathon – Tech Avishkar 3.0",
+    banner: "/images/events/tech-avishkar-3-hackathon-2026.jpg",
+    startDate: "December 17–18, 2026",
+    startDateISO: "2026-12-17",
+    startTime: "24 Hours",
+    location: "ATME College of Engineering, Mysuru",
+    poster: "/images/events/tech-avishkar-3-hackathon-2026-poster.jpg",
+    desc: "National Level 24 Hours Hackathon by the Department of CSE(AIML), CSE(DS), CSD & CSE(CY) in association with Student Branch of IET, IEEE Student Branch(STB35744) and OQAS. Cash prize up to ₹50K + internship.",
+  },
+  {
     slug: "technovate-2026",
     title: "Technovate 2026",
     banner: "/images/events/technovate-2026.jpg",
