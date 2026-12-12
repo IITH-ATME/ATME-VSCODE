@@ -1874,26 +1874,18 @@ Attender
 
 **ASSOCIATION WITH PROFESSIONAL BODIES**
 
-- Senior Member IEEE
-- Member of the IET (Institution of Engineering and Technology)
-- FELLOW IETE
-- FELLOW IEI
-- Chartered Engineer IEI
-- Life Member ARDSI (Alzheimer's and Related Disorders Society of India.)
-- Life Member ISTE
 - Joint Secretary, IEEE ITS (Information Theory Society) Bangalore Chapter 2025
-- ExCom Member IEEE CEDA (Council on Electronic Design Automation) Bangalore Chapter 2025
+- ExCom Member, IEEE CEDA (Council on Electronic Design Automation) Bangalore Chapter, 2025
 - EXECOM Member IEEE Mysore Section 2024
 - EXECOM Member IEEE Mysore Section 2023
 - Vice-Chairperson IETE Mysore Chapter 2022- 24.
-- Vice-Chairperson IETE Mysore Chapter 2020- 22.
-- Joint Secretary ARDSI Mysore Chapter 2020-22.
+- Vice-Chairperson, IETE Mysore Chapter 2020- 22.
+- Joint Secretary, ARDSI Mysore Chapter 2020-22.
 - Honorary Secretary, IETE Mysore Chapter 2018- 20.
-- Joint Secretary ARDSI Mysore Chapter 2018-20.
-- Joint Secretary ARDSI Mysore chapter 2016-18
+- Joint Secretary, ARDSI Mysore Chapter 2018-20.
+- Joint Secretary, ARDSI Mysore Chapter 2016-18
 - Treasurer- IETE 2010-12
 - EC Member – ARDSI Mysore chapter since 2012
-- EC Member – IETE since 2009.
 
 ## Honours/Awards/Achievements
 
@@ -2250,7 +2242,7 @@ Attender
 
 **TEXTBOOK**
 
-**2021-2022**
+**2021**
 
 - Dr. S R Bhagyashree, Guru Prasad K N, Pradeep Kumar Y, Shalini V S, Harini R on” Basic Electronics”, ISBN No 978-1-64429-040-8, May 2021
 
@@ -2258,15 +2250,15 @@ Attender
 
 **2026**
 
-- Ashvini Alashetty, Saliha Bathool, H. R. Archana, Shaista Tarannum, A. P. Jyothi, Shreyanka Subbarayappa & S R Bhagyashree “A Longitudinal Analysis of Crop Production Trends and Economic Value Across Canadian Provinces” Published 01 May 2026 Publisher Name Springer, Cham https://link.springer.com/chapter/10.1007/978-3-032-21013-5_33
-- Tarannum, S., Jyothi, A. P., Balaji, S. H., Patel, V., Jayaprasad, K. N., Kumbar, S. S., Veerbhan Patel, K. N. Jayaprasad, Shashank S. Kumbar, S. R. Bhagyashree, Shreyanka Subbarayappa, and N. Bhavatarini (2025, August). Intelligent Monitoring and Threat Classification: A Machine Learning-Driven Framework for Enhancing Cybersecurity in SDN- Based Healthcare Networks. In International Conference on Computing and Communication Networks (pp. 206-219). Cham: Springer Nature Switzerland. Published 25 January 2026 https://link.springer.com/chapter/10.1007/978-3-032-14189-7_19
+- Ashvini Alashetty, Saliha Bathool, H. R. Archana, Shaista Tarannum, A. P. Jyothi, Shreyanka Subbarayappa & S R Bhagyashree “A Longitudinal Analysis of Crop Production Trends and Economic Value Across Canadian Provinces” Published 01 May 2026 Publisher Name Springer, Cham https://link.springer.com/chapter/10.1007/978-3-032-21013-5_33
+- Tarannum, S., Jyothi, A. P., Balaji, S. H., Patel, V., Jayaprasad, K. N., Kumbar, S. S., Veerbhan Patel, K. N. Jayaprasad, Shashank S. Kumbar, S. R. Bhagyashree, Shreyanka Subbarayappa, and N. Bhavatarini (2025, August). Intelligent Monitoring and Threat Classification: A Machine Learning-Driven Framework for Enhancing Cybersecurity in SDN-Based Healthcare Networks. In International Conference on Computing and Communication Networks (pp. 206-219). Cham: Springer Nature Switzerland. Published 25 January 2026 https://link.springer.com/chapter/10.1007/978-3-032-14189-7_19
 - R Thilagavathy, K A Sumithradevi, S R Bhagyashree, A Anisha, M P Saagar “Design, development and performance analysis of microstrip array antenna for fifth-generation application”, Information and Communication Systems, CRC Press, pp No 959-965, Volume 1, 2026,
-- Jyothi, A. P., Tarannum, S., Subbarayappa, S., Bhavatarini, N., & Bhagyashree, S. R. (2025, August). ANF-DRL: Adaptive Neuro Fuzzy and Deep Reinforcement Learning for Optimized Energy Efficiency in Wireless Sensor Networks. In International Conference on Computing and Communication Networks (pp. 74-86). Cham: Springer Nature Switzerland.
+- Jyothi, A. P., Tarannum, S., Subbarayappa, S., Bhavatarini, N., & Bhagyashree, S. R. (2025, August). ANF-DRL: Adaptive Neuro Fuzzy and Deep Reinforcement Learning for Optimized Energy Efficiency in Wireless Sensor Networks. In International Conference on Computing and Communication Networks (pp. 74-86). Cham: Springer Nature Switzerland.
 
 **2025**
 
-- Sindi, A., Asha, M., Bhagyashree, S. R., & Pavithra, A. C., “Energy Efficiency Analysis in Network-on-Chip Transceivers with Adaptive Methods” In World Conference on Information Systems for Business Management (pp. 611-620). Singapore: Springer Nature Singapore, Lecture Notes in Networks and Systems, LNNS, volume 1255, pp 611–620, https://link.springer.com/chapter/10.1007/978-981-96-1747-0_50
-- Bhagyashree, S. R., Joyce, L., Chandrakanath, J., Hannan, A. K., & Chetana, S. (2024, September). Bridging the Gap in Micro Grid Solutions for Reliable and Continuous Renewable Energy. In World Conference on Information Systems for Business Management (pp. 395- 403). Singapore: Springer Nature Singapore, Smart Innovation, Systems and Technologies, SIST, Volume 430, pp 395–403, https://link.springer.com/chapter/10.1007/978-981-96-1206- 2_30
+- Sindi, A., Asha, M., Bhagyashree, S. R., & Pavithra, A. C., “Energy Efficiency Analysis in Network-on-Chip Transceivers with Adaptive Methods” In World Conference on Information Systems for Business Management (pp. 611-620). Singapore: Springer Nature Singapore, Lecture Notes in Networks and Systems, LNNS, volume 1255, pp 611–620, https://link.springer.com/chapter/10.1007/978-981-96-1747-0_50
+- Bhagyashree, S. R., Joyce, L., Chandrakanath, J., Hannan, A. K., & Chetana, S. (2024, September). Bridging the Gap in Micro Grid Solutions for Reliable and Continuous Renewable Energy. In World Conference on Information Systems for Business Management (pp. 395-403). Singapore: Springer Nature Singapore, Smart Innovation, Systems and Technologies, SIST, Volume 430, pp 395–403, https://link.springer.com/chapter/10.1007/978-981-96-1206-2_30
 
 **2024**
 
@@ -2274,49 +2266,49 @@ Attender
 
 **2023**
 
-- Bhagyashree, S.R., Sukrutha, A.J., Pooja, R., Sheetal, N., Swathi, B.S. (2023). A Handheld Visitor Guidance Device. In: Shakya, S., Papakostas, G., Kamel, K.A. (eds) Mobile Computing and Sustainable Informatics. Lecture Notes on Data Engineering and Communications Technologies, vol 166. Springer, Singapore. https://doi.org/10.1007/978-981- 99-0835-6_46, May 2023, https://link.springer.com/chapter/10.1007/978-981-99-0835-6_46
+- Bhagyashree, S.R., Sukrutha, A.J., Pooja, R., Sheetal, N., Swathi, B.S. (2023). A Handheld Visitor Guidance Device. In: Shakya, S., Papakostas, G., Kamel, K.A. (eds) Mobile Computing and Sustainable Informatics. Lecture Notes on Data Engineering and Communications Technologies, vol 166. Springer, Singapore. https://doi.org/10.1007/978-981-99-0835-6_46, May 2023, https://link.springer.com/chapter/10.1007/978-981-99-0835-6_46
 
 **2021**
 
-- Sheetal Garg, and S. R. Bhagyashree “Spinal Cord MRI Segmentation Techniques and Algorithms: A Survey”, SN Computer Science 2.3 (2021): 1-9. 10.1007/s42979-021-00618-4, May 2021, https://link.springer.com/article/10.1007/s42979-021-00618-4
+- Sheetal Garg, and S. R. Bhagyashree “Spinal Cord MRI Segmentation Techniques and Algorithms: A Survey”, SN Computer Science 2.3 (2021): 1-9. 10.1007/s42979-021-00618-4, May 2021, https://link.springer.com/article/10.1007/s42979-021-00618-4
 
 **2019**
 
 - Garg S., Dr. Bhagyashree S.R. (2020) “Detection and Classification of Tumors Using Medical Imaging Techniques: A Survey. In: Balaji S., Rocha Á., Chung YN. (eds) Intelligent Communication Technologies and Virtual Mobile Networks. ICICV 2019. Lecture Notes on Data Engineering and Communications Technologies, Vol. 33. Springer, Cham,, Online ISBN 978-3-030-28364-3 https://link.springer.com/chapter/10.1007/978-3-030-28364-3_35
-- Dr. Bhagyashree S R, Sonal Singh T and Likhitha S Padmini Kiran J “Vehicle Speed Warning System and Wildlife Detection Systems to Avoid Wildlife-Vehicle Collisions”, Springer Lecture Notes in Electrical Engineering, Vol .545, pp961-968, April 2019, DOI: 10.1007/978- 981-13-5802-9_84, Part of ISBN 978-981-13-5802-9, 2019
-- Dr. Bhagyashree S R, Dr. Murali Krishna, “Investigating the Impact of Various Feature Selection Techniques on the Attributes used in the Diagnosis of Alzheimer’s Disease”, Springer Lecture Notes in Electrical Engineering, Vol .30, pp 1815-1823, Jan 2019, DOI: 10.1007/978-3-030-00665-5_166, Part of ISBN: ISBN 978-3-030-00664-8
+- Dr. Bhagyashree S R, Sonal Singh T and Likhitha S Padmini Kiran J “Vehicle Speed Warning System and Wildlife Detection Systems to Avoid Wildlife-Vehicle Collisions”, Springer Lecture Notes in Electrical Engineering, Vol .545, pp961-968, April 2019, DOI: 10.1007/978-981-13-5802-9_84, Part of ISBN 978-981-13-5802-9, 2019
+- Dr. Bhagyashree S R, Dr. Murali Krishna, “Investigating the Impact of Various Feature Selection Techniques on the Attributes used in the Diagnosis of Alzheimer’s Disease”, Springer Lecture Notes in Electrical Engineering, Vol .30, pp 1815-1823, Jan 2019, DOI: 10.1007/978-3-030-00665-5_166, Part of ISBN: ISBN 978-3-030-00664-8
 
 **2018**
 
-- Dr. Bhagyashree S R, Dr. Sheshadri H S, Alzheimer's disease, DEMENTIA: ADVANCES AND TREATMENT, pp1-16, May 2018, ISBN: 978-93-87500-12-9
+- Dr. Bhagyashree S R, Dr. Sheshadri H S, Alzheimer's disease, DEMENTIA: ADVANCES AND TREATMENT, pp1-16, May 2018, ISBN: 978-93-87500-12-9
 
 **2016**
 
-- Dr. H S Sheshadri, Dr. A. Kandaswamy, Dr. Arunkumar M.N, Bhagyashree S R, Manoj Kumar. S. B, Manojkumar S. B., C. Anjanappa, “MEDICAL IMAGE ANALYSIS A RESEARCH OUTCOME”, published by RIP Research India Publications, ISBN: 978-93- 84443-21-4, 2016.
+- Dr. H S Sheshadri, Dr. A. Kandaswamy, Dr. Arunkumar M.N, Bhagyashree S R, Manoj Kumar. S. B, Manojkumar S. B., C. Anjanappa, “MEDICAL IMAGE ANALYSIS A RESEARCH OUTCOME”, published by RIP Research India Publications, ISBN: 978-93-84443-21-4, 2016.
 
 **H-INDEXED JOURNALS**
 
 **2026**
 
 - S. R. Bhagyashree, Guddappa Halligudra, Anupama Sindagi, Madhu Nagaraj, C. Shyamala, Shaista Tarannum, R. Thailagavathy, T. R. Yashavantha Kumar, “Implementation of the soil health monitoring system to achieve better yield”, IJAPE, Vol.15, Issue 1,2026 https://ijape.iaescore.com/index.php/IJAPE/article/view/2175
-- Chetana, S., Kavitha, R. S., Halligudra, G., & Bhagyashree, S. R. (2025). Investigation and Characterisation of Nanoparticles from Temple Bell Composites for Regulating Microorganisms in Temple Environments. Journal of The Institution of Engineers (India): Series D, 1-11. https://link.springer.com/article/10.1007/s40033-025-00932-8
+- Chetana, S., Kavitha, R. S., Halligudra, G., & Bhagyashree, S. R. (2025). Investigation and Characterisation of Nanoparticles from Temple Bell Composites for Regulating Microorganisms in Temple Environments. Journal of The Institution of Engineers (India): Series D, 1-11. https://link.springer.com/article/10.1007/s40033-025-00932-8
 
 **2024**
 
-- Garg, Sheetal, and Bhagyashree Raghavan. "Comparison of machine learning algorithms for the classification of spinal cord tumor." Irish Journal of Medical Science (1971-) Volume 193, pages 571–575, 2024, https://link.springer.com/article/10.1007/s11845-023- 03487-3, 2024 (Scopus Indexed, Q3 Rank, H index -38)
+- Garg, Sheetal, and Bhagyashree Raghavan. "Comparison of machine learning algorithms for the classification of spinal cord tumor." Irish Journal of Medical Science (1971-) Volume 193, pages 571–575, 2024, https://link.springer.com/article/10.1007/s11845-023-03487-3, 2024 (Scopus Indexed, Q3 Rank, H index -38)
 
 **2022**
 
-- Sheetal Garg, and S. R. Bhagyashree. "COMPARATIVE ANALYSIS OF VARIOUS FILTERS FOR DENOISING OF THE SPINAL CORD MRIs." Biomedical Engineering: Applications, Basis and Communications (2022): 2250027, DOI: 10.4015/S1016237222500272, June 2022(Scopus Indexed, Q4 Rank, H index -23)
+- Sheetal Garg, and S. R. Bhagyashree. "COMPARATIVE ANALYSIS OF VARIOUS FILTERS FOR DENOISING OF THE SPINAL CORD MRIs." Biomedical Engineering: Applications, Basis and Communications (2022): 2250027, DOI: 10.4015/S1016237222500272, June 2022(Scopus Indexed, Q4 Rank, H index -23)
 
 **2017**
 
-- Dr. S R Bhagyashree, Kiran Nagaraj, Fall Caroline H. D. Martin Prince & Murali Krishna, “Diagnosis of Dementia by Machine learning methods in Epidemiological studies: a pilot exploratory study from south India”, Springer-Social psychiatry and psychiatric epidemiology, 53(1), pp 77-86, July 2017, ISSN 0933-7954, DOI: 10.1007/s00127-017-1410-0, (Scopus Indexed, Q1 Rank, H index -108)
+- Dr. S R Bhagyashree, Kiran Nagaraj, Fall Caroline H. D. Martin Prince & Murali Krishna, “Diagnosis of Dementia by Machine learning methods in Epidemiological studies: a pilot exploratory study from south India”, Springer-Social psychiatry and psychiatric epidemiology, 53(1), pp 77-86, July 2017, ISSN 0933-7954, DOI: 10.1007/s00127-017-1410-0, (Scopus Indexed, Q1 Rank, H index -108)
 - Bhagya Shree S R and Dr. H S Sheshadri, “Diagnosis of Alzheimer’s disease using naïve Bayesian classifier”, Springer –NCAA, vol. 27, Issue-6, pp 1-10, Aug-16, ISSN: 0941-0643, doi.org/ 10.1007/s00521-016-2416-3, (Scopus Indexed, Q2 Rank, H index -57)
 
 **2016**
 
-- S R Bhagya Shree, Dr. H S Sheshadri, Dr. Murali Krishna “Diagnosis of Alzheimer’s Disease Using Rule Based Approach”, Indian Journal of Science and Technology, Vo9, Issue3, PP 1-6, April 2016, ISSN: 9746846, DOI: 10.17485/ijst/2016/v9i13/84496(Scopus Indexed, Q2 Rank (2016), H index -33)
+- S R Bhagya Shree, Dr. H S Sheshadri, Dr. Murali Krishna “Diagnosis of Alzheimer’s Disease Using Rule Based Approach”, Indian Journal of Science and Technology, Vo9, Issue3, PP 1-6, April 2016, ISSN: 9746846, DOI: 10.17485/ijst/2016/v9i13/84496(Scopus Indexed, Q2 Rank (2016), H index -33)
 
 **IEEE PROCEEDINGS**
 
@@ -2326,20 +2318,20 @@ Attender
 
 **2022**
 
-- Dr. Bhagyashree S R and Murali Krishna, "Diagnosis of Alzheimer’s Disease using Multi- Layer Perceptron Network," 2022 IEEE India Council International Subsections Conference (INDISCON), August 2022, pp. 1-5, IEEE ISBN:978-1-6654-6601-1, DOI: 10.1109/INDISCON54605.2022.9862895
+- Dr. Bhagyashree S R and Murali Krishna, "Diagnosis of Alzheimer’s Disease using Multi-Layer Perceptron Network," 2022 IEEE India Council International Subsections Conference (INDISCON), August 2022, pp. 1-5, IEEE ISBN:978-1-6654-6601-1, DOI: 10.1109/INDISCON54605.2022.9862895
 - Dr. Bhagyashree S R and Muralikrishna, "Clinical Diagnosis of Alzheimer’s Disease Employing Support Vector Machine," 2022 IEEE International Conference on Distributed Computing and Electrical Circuits and Electronics (ICDCECE), June 2022, pp. 1-5, IEEE ISBN:978-1-6654-8316-2 DOI: 10.1109/ICDCECE53908.2022.9792897.
 
 **2017**
 
-- Dr. Bhagyashree S R and Prajwala Simha S N “Image Encryption using Discrete Radon Transformation and Non-chaotic Substitution” Proc. of IEEE International Conference on Signal Processing and Communication, Vol. 2, Tamil Nadu, India, November 2017, pp. 1-4, IEEE ISBN: 978-1-5090-3239-6, 2017, DOI: 10.1109/ICECCT.2017.8117847
+- Dr. Bhagyashree S R and Prajwala Simha S N “Image Encryption using Discrete Radon Transformation and Non-chaotic Substitution” Proc. of IEEE International Conference on Signal Processing and Communication, Vol. 2, Tamil Nadu, India, November 2017, pp. 1-4, IEEE ISBN: 978-1-5090-3239-6, 2017, DOI: 10.1109/ICECCT.2017.8117847
 
 **2015**
 
-- Dr. H S Sheshadri, S R Bhagya Shree and Murali Krishna, “Diagnosis of Alzheimer’s disease employing neuropsychological and classification techniques”, Kuala Lumpur, Malaysia, August 24th-27th, 2015, IEEE ISBN: 978-1-4673-6537-6/15, DOI: 10.1109/ICITCS.2015.7292973
+- Dr. H S Sheshadri, S R Bhagya Shree and Murali Krishna, “Diagnosis of Alzheimer’s disease employing neuropsychological and classification techniques”, Kuala Lumpur, Malaysia, August 24th-27th, 2015, IEEE ISBN: 978-1-4673-6537-6/15, DOI: 10.1109/ICITCS.2015.7292973
 
 **2014**
 
-- S R Bhagya Shree, Dr. H S Sheshadri, R Shiva Kumar and H S Vinay Kumar, “Design of Embedded system for tracking and locating the patient suffering from Alzheimer’s disease”, PARK College of Engineering and Technology, Coimbatore-641659, Tamil Nadu, India, Dec 18th – 20th, 2014, IEEE ISBN: 978-1-4799-3975-6, DOI: 10.1109/ICCIC.2014.7238291
+- S R Bhagya Shree, Dr. H S Sheshadri, R Shiva Kumar and H S Vinay Kumar, “Design of Embedded system for tracking and locating the patient suffering from Alzheimer’s disease”, PARK College of Engineering and Technology, Coimbatore-641659, Tamil Nadu, India, Dec 18th – 20th, 2014, IEEE ISBN: 978-1-4799-3975-6, DOI: 10.1109/ICCIC.2014.7238291
 - S R Bhagya Shree and Dr. H S Sheshadri, “An initial investigation in the diagnosis of Alzheimer\`s disease using various classification techniques”, PARK College of Engineering and Technology, Coimbatore-641659, Tamil Nadu, India, Dec 18th – 20th, 2014, IEEE Digital Explore IEEE ISBN: 978-1-4799-3975-6, DOI:10.1109/ICCIC.2014.7238300
 - Bhagya Shree S R and Dr. H S Sheshadri, “An approach to preprocess data in the diagnosis of Alzheimer\`s disease”, Changchun, China, 13-14 Dec. 2014. IEEE Digital explores IEEE ISBN No 978-1-4799-4765-2, pp135-139, EI Compendex Accession No. 2015160075195 Article no. 7062522, DOI:10.1109/CCIOT.2014.7062522
 - S R Bhagya Shree, P Chandra Shekar, A Arjun, GR Manoj, A Nithin and Ravitheja S Raj, “Automated Medication Dispensing System”, K L University, Vijayawada, AP, 11th -13th September 2014, IEEE Digital explore IEEE ISSN: 2151-7703 DOI:10.1109/WOCN.2014.6923079
@@ -2376,38 +2368,38 @@ Attender
 
 - S R Bhagya Shree, Dr. H S Sheshadri and S Joshi, “A Review on the Method of Diagnosing Alzheimer’s Disease using Data Mining”, International Journal of Engineering Research & Technology (IJERT), vol. 3, Issue-3, pp 2417-2420, Mar-14, ISSN: 2278-0181
 - Bhagya Shree S R, Yathisha L “Design of UPS using SOC Technology”, International Journal of Electronics, Electrical and Computational System” Vol.-2, Issue-2, pp 135 – 139, Feb-14, ISSN 2348-117X.
-- S R Bhagya Shree, “An Approach in the Diagnosis of Alzheimer Disease – A Survey”, International Journal of Engineering Trends and Technology (IJETT) Vol. 7, issue- 1, pp 41- 43, Jan-14, doi.org/10.1109/CCIOT.2014.7062522, ISSN: 2231-5381
+- S R Bhagya Shree, “An Approach in the Diagnosis of Alzheimer Disease – A Survey”, International Journal of Engineering Trends and Technology (IJETT) Vol. 7, issue- 1, pp 41-43, Jan-14, doi.org/10.1109/CCIOT.2014.7062522, ISSN: 2231-5381
 - Chandan G N, S R Bhagya Shree and Pavithra A C, “Wired and Wireless Online Transaction System on ARM9”, IJCA, pp 19-23, Jul-15, ISBN 973-93-80888-47-3
 - S R Bhagya Shree, Anitha Raghavendra and Supraja Pranesh “MICROCONTROLLER BASED OIL DISPENSING UNIT”, IJEEDC Vol.1 issue 10 ISSN: 2320-2084 pp 1 – 2, Dec-13.
 
 **INTERNATIONAL CONFERENCE**
 
-**2026-2027**
+**2026**
 
 - Bhagyashree S R , Bhuvan H, Yatheesh S, Gagan K B, Vismith P U “Design and implementation of an IoT–Enabled Solar–Powered wireless charging station for electric vehicles " 2nd International Conference (ICCIDC 2026) Held in Bali, Indonesia from 26-28 November 2026
+- Ashvini Alashetty, Saliha Bathool, H. R. Archana, Shaista Tarannum, A. P. Jyothi, Shreyanka Subbarayappa & S R Bhagyashree “A Longitudinal Analysis of Crop Production Trends and Economic Value Across Canadian Provinces” Published 01 May 2026
 
-**2025-2026**
+**2025**
 
-- Ashvini Alashetty, Saliha Bathool, H. R. Archana, Shaista Tarannum, A. P. Jyothi, Shreyanka Subbarayappa & S R Bhagyashree “A Longitudinal Analysis of Crop Production Trends and Economic Value Across Canadian Provinces” Published 01 May 2026
 - Dr. Bhagyashree S R, presenter of the paper titled ANF-DRL: Adaptive Neuro Fuzzy and Deep Reinforcement Learning for Optimized Energy Efficiency in wireless sensor networks, presented at ICCCNet-2025 on 1st-3rd August.
 - Dr. Bhagyashree S R, presenter of the paper titled MCAD: A Machine Learning-Based Cyberattacks Detector in Software -Defined Networking (SDN) for Healthcare Systems, presented at ICCCNet-2025 on 1st-3rd August.
 
-**2023-2024**
+**2024**
 
 - Dr. Bhagyashree S R participated as a delegate in the 9th International Conference on Human Values in Higher Education (ICHVHE 2024).
 - Dr. Bhagyashree S R participated /presented in a two-day conference on Education 2.0: NEW HORIZON IN TEACHING, LEARNING, AND ASSESSMENT jointly organised by the Teaching & Learning Centre of BITS-Pilani, Hyderabad campus, the Teaching and Learning Centre BITS Pilani KK Birla, Goa campus, and Bhavan's Vivekananda College of Science, Humanities and Commerce, Sainikpuri, Telangana on 3rd-4th January 2024.
 - Dr Bhagyashree S R, Lavita Joyce, Chandrakant J, Hannan A, K Chethan S “Bridging the gap in micro grid solutions for reliable and continuous renewable energy” in the 3rd World Conference on Bangkok, Thailand.
 
-**2022-2023**
+**2022**
 
-- Dr Bhagyashree S R and Murali Krishna, “Diagnosis of Alzheimer’s using Multi-Layer Perceptron Network ” , IEEE India Council (INDISCON 2022), organised by IEEE Bhubaneshwar Sub-section, Odisha, Convener during 15th – 17th July 2022
+- Dr Bhagyashree S R and Murali Krishna, “Diagnosis of Alzheimer’s using Multi-Layer Perceptron Network ”, IEEE India Council (INDISCON 2022), organised by IEEE Bhubaneshwar Sub-section, Odisha, Convener during 15th – 17th July 2022
 - Dr. Bhagyashree S R, Dhanush, Chetan, Mahadeva Deepak “Impact of music on Depression – A Survey”, ICRTST 2022, ATME College of Engineering, Mysuru, 14th and 15th July 2022.
 - Dr. Bhagyashree S R, Dhanush, Chetan, Mahadeva Deepak “Impact of Pranayama on Health care”, ICRTST 2022, ATME College of Engineering, Mysuru, 14th and 15th July 2022.
 - Dr. Bhagyashree S R, Dhanush, Chetan, Mahadeva Deepak “Impact of Yoga on Health care”, ICRTST 2022, ATME College of Engineering, Mysuru, 14th and 15th July 2022.
-
-**2021-2022**
-
 - Dr. Bhagyashree S R and Murali Krishna “Clinical Diagnosis of Alzheimer’s Disease Employing Support Vector Machine” 2022 IEEE International Conference on Distributed Computing and Electrical Circuits and Electronics (ICDCECE), organized by Ballari Institute of Technology & Management, Ballari, India on 23rd & 24th April 2022
+
+**2021**
+
 - Dr. Bhagyashree S R, Pradeep Kumar Y “A survey on Neuropsychiatric Tools and Machine Learning Approaches used in the Diagnosis of Depression” in ICRTST-2021 organized by ATME College of Engineering, Mysuru, 8th and 9th July 2021
 - Dr Bhagyashree S R, Chaitra B, Dhanush M C, Chandan R V, D Rajkumar “Automatic watering to the plants and detection of wild animals around the field”, ICRTST 2021, ATME College of Engineering, Mysuru, 8th and 9th July 2021.
 - Dr S R Bhagyashree, Ragashree P, Ananya C and Thanya M. “A REVIEW ON COVID-19, ICRTST 2021, ATME College of Engineering, Mysuru, 8th and 9th July 2021.
@@ -2415,36 +2407,33 @@ Attender
 - Dr. Bhagyashree S R, Sangeetha V, Shruthi A, Saima Sadaf “Sampark-IoT Based Display Board”, ICRTST 2021, ATME College of Engineering, Mysuru, 8th and 9th July 2021.
 - Dr. Bhagyashree S R, Abhishek S, Priya Prasad, Ranjitha N “Self-Activated Medicaments Dispensing System”, ICRTST 2021, ATME College of Engineering, Mysuru, 8th and 9th July 2021.
 
-**2020-2021**
+**2020**
 
 - Dr Bhagyashree S R, Pradeep Kumar Y “Machine Learning and EEG in Diagnosing Depression: A Survey” ICRTST 2020, ATME College of Engineering, Mysuru, 17th & 18th June 2020.
 - Dr Bhagyashree S R “Diagnosis of Alzheimer’s Disease using multi-layer perceptron network for urban population” ICRTST 2020, ATME College of Engineering, Mysuru, 17th & 18th June 2020.
 
-**2018-2019**
+**2019**
 
 - Mrs. Sheetal Garg & Dr. Bhagyashree S R, “Detection and Classification of tumours using Medical Imaging Techniques: A Survey”, ICICV 2019, Francis Xavier Engineering College, Tirunelveli, 14thand 15th February 2019.
+
+**2018**
+
 - Dr. Bhagyashree S R, Sonal Singh T, Likhitha S Padmini and Kiran J, “Vehicle speed warning system and wildlife detection system to avoid wildlife-vehicle collisions”, ICERECT – 2018, PESCE, Mandya, August 2018.
 
-**2017-2018**
+**2017**
 
 - Dr. Bhagyashree S R and Prajwala Simha S N, “Image Encryption using Discrete Radon Transformation and Non-chaotic Substitution” Proc. of IEEE International Conference on Signal Processing and Communication, Coimbatore, Tamil Nadu, India, Feb 2017 (IEEE ISBN: 978-1-5090-3239-6, 2017 Vol. 2, pp. 1-4).
 
-**2015-2016**
+**2015**
 
-- 1.Bhagya Shree S R, Dr Caroline HD Fall and Dr Martin Prince, Dr. Murali Krishna, Dr.
-- Sheshadri H S, Dr. Kumaran Kalyanaraman, Dr. Vijay Dhanivas “Diagnosis of Dementia
-- using Rule Based Approach in the Community in South India”, World Psychiatric Congress,
-- Cochin, Sept.2015.
-- Dr. H S Sheshadri, S R Bhagya Shree and Murali Krishna, “Diagnosis of Alzheimer’s disease employing neuropsychological and classification techniques”, Kuala Lumpur, Malaysia, 24th - 27th August 2015(IEEE Digital explore IEEE ISBN: 978-1-4673-6537-6/15, doi.org/10.1109/ICITCS.2015.7292973)
+- Bhagya Shree S R, Dr Caroline HD Fall and Dr Martin Prince, Dr. Murali Krishna, Dr. Sheshadri H S, Dr. Kumaran Kalyanaraman, Dr. Vijay Dhanivas “Diagnosis of Dementia using Rule Based Approach in the Community in South India”, World Psychiatric Congress, Cochin, Sept.2015.
+- Dr. H S Sheshadri, S R Bhagya Shree and Murali Krishna, “Diagnosis of Alzheimer’s disease employing neuropsychological and classification techniques”, Kuala Lumpur, Malaysia, 24th -27th August 2015(IEEE Digital explore IEEE ISBN: 978-1-4673-6537-6/15, doi.org/10.1109/ICITCS.2015.7292973)
+- S R Bhagya Shree, Kiran, Chandan, Pradeep, Hamsini, Revathi and Apoorva, “Automated moisture level control of irrigation field for improving the yield of a crop”, at 2nd International Conference on Networks Information and communication, ICNIC – 2015, 18th -20th May 2015 at SVCE, Bangalore.
 
-**2014-2015**
+**2014**
 
-- S R Bhagya Shree, Kiran, Chandan, Pradeep, Hamsini, Revathi and Apoorva, “Automated moisture level control of irrigation field for improving the yield of a crop”, at 2nd International Conference on Networks Information and communication, ICNIC – 2015, 18th - 20th May 2015 at SVCE, Bangalore.
 - Bhagyashree S R and Dr. H S Sheshadri, “An approach to preprocess data in the diagnosis of Alzheimer\`s disease”, Changchun, China, 13-14 Dec. 2014. (IEEE Digital explore IEEE ISBN No 978-1-4799-4765-2, pp135-139, EI Compendex Accession No. 2015160075195 Article no. 7062522″, doi.org/10.1109/CCIOT.2014.7062522)
 - S R Bhagyashree, P Chandra Shekar, A Arjun, GR Manoj, A Nithin and Ravitheja S Raj, “Automated Medication Dispensing System”, K L University, Vijayawada, AP, 11th -13th September 2014 (IEEE Digital explore IEEE ISSN: 2151-7703 doi.org/10.1109/WOCN.2014.6923079)
-
-**2013-2014**
-
 - S. R. Bhagya Shree G. N. Chandan, R. Anitha, P. Supraja and L. Shwethashree, “A Vital Parameter Monitoring System using GSM”, Elsevier proceedings, Sri Venkateshwara College of Engineering, ICNIC-2014, 18th- 20th May 2014, SVCE, Bangalore.
 
 ## Proposal/Funding/Project Financial Assistance
