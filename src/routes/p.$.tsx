@@ -127,13 +127,15 @@ function resolvePageTitle(page: Page, key: string): string {
   );
 }
 
-// Faculty no longer at ATME: old /p/<profile> key -> department slug.
+// Faculty no longer listed under any department: old /p/<profile> key ->
+// department slug.
 const REMOVED_FACULTY_PROFILES: Record<string, string> = {
   "dr-parthasarathy-l": "eee",
   "mr-ravikumar-s": "me",
   "dr-pavithra-m-s": "cy",
   "darshini-y": "csd",
   "pushpa-p": "csd",
+  "lakshmi-shree-c-v": "cse",
 };
 
 export const Route = createFileRoute("/p/$")({
