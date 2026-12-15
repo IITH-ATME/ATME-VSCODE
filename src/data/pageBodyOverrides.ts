@@ -3929,11 +3929,11 @@ National Service Scheme provides the students an opportunity to understand the c
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
 | **Sl No** | **Activity** | **Date** | **Organizing Unit** | **Report Links** |
-| 1 | National Unity Day | 31st October 2026 | NSS | [Link](https://pub-1025be799f8d4e0fbf3e476b293c054f.r2.dev/pdfs/nss/2026-27/1-National-Unity-Day.pdf) |
-| 2 | Mysore City Clean Drive | 1st November 2026 | NSS | [Link](https://pub-1025be799f8d4e0fbf3e476b293c054f.r2.dev/pdfs/nss/2026-27/2-Mysuru-City-Clean-Drive.pdf) |
-| 3 | Blood Donation & Health Check-up Camp | 24th November 2026 | Red-Cross | [Link](https://pub-1025be799f8d4e0fbf3e476b293c054f.r2.dev/pdfs/nss/2026-27/3-Blood-Donation-and-Health-Camp.pdf) |
-| 4 | Rashtriya Aikyatha Sapthaha | 25th November 2026 | NSS | [Link](https://pub-1025be799f8d4e0fbf3e476b293c054f.r2.dev/pdfs/nss/2026-27/4-Rashtriya-Aikyatha-Sapthaha.pdf) |
-| 5 | Constitution Day | 26th November 2026 | NSS | [Link](https://pub-1025be799f8d4e0fbf3e476b293c054f.r2.dev/pdfs/nss/2026-27/5-Constitution-Day.pdf) |
+| 1 | National Unity Day | 31st October 2026 | NSS | [Link](/pdfs/nss/2026-27/1-National-Unity-Day.pdf) |
+| 2 | Mysore City Clean Drive | 1st November 2026 | NSS | [Link](/pdfs/nss/2026-27/2-Mysuru-City-Clean-Drive.pdf) |
+| 3 | Blood Donation & Health Check-up Camp | 24th November 2026 | Red-Cross | [Link](/pdfs/nss/2026-27/3-Blood-Donation-and-Health-Camp.pdf) |
+| 4 | Rashtriya Aikyatha Sapthaha | 25th November 2026 | NSS | [Link](/pdfs/nss/2026-27/4-Rashtriya-Aikyatha-Sapthaha.pdf) |
+| 5 | Constitution Day | 26th November 2026 | NSS | [Link](/pdfs/nss/2026-27/5-Constitution-Day.pdf) |
 
 #### [NSS & RED-CROSS ACTIVITIES: AY: 2025-26](/p/nss-unit)
 
