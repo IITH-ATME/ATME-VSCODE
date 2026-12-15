@@ -3924,7 +3924,9 @@ National Service Scheme provides the students an opportunity to understand the c
 | 9 | Chiranth N | CV | Co-ordinator |
 | 10 | Raju S R | ME | Co-ordinator |
 
-#### [NSS & RED-CROSS ACTIVITIES: AY: 2026-27](/p/nss-unit)
+#### [NSS & RED-CROSS ACTIVITIES](/p/nss-unit)
+
+#### [NSS & RED-CROSS ACTIVITIES: AY: 2026-27](/p/nss-unit?ay=2026-27)
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
@@ -3935,7 +3937,7 @@ National Service Scheme provides the students an opportunity to understand the c
 | 4 | Rashtriya Aikyatha Sapthaha | 25th November 2026 | NSS | <a href="https://pub-1025be799f8d4e0fbf3e476b293c054f.r2.dev/pdfs/nss/2026-27/4-Rashtriya-Aikyatha-Sapthaha.pdf" target="_blank" rel="noopener">Link</a> |
 | 5 | Constitution Day | 26th November 2026 | NSS | <a href="https://pub-1025be799f8d4e0fbf3e476b293c054f.r2.dev/pdfs/nss/2026-27/5-Constitution-Day.pdf" target="_blank" rel="noopener">Link</a> |
 
-#### [NSS & RED-CROSS ACTIVITIES: AY: 2025-26](/p/nss-unit)
+#### [NSS & RED-CROSS ACTIVITIES: AY: 2025-26](/p/nss-unit?ay=2025-26)
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
@@ -3954,7 +3956,7 @@ National Service Scheme provides the students an opportunity to understand the c
 | 12 | World No Tobacco Day | 31st May 2026 | NSS | [Link](/pdfs/nss/12-World-No-Tobacco-Day-Report.pdf) |
 | 13 | International Yoga Day | 22nd June 2026 | NSS | [Link](/pdfs/nss/13-International-Yoga-Day-Report.pdf) |
 
-#### [NSS & RED-CROSS ACTIVITIES: AY: 2024-25](/p/nss-unit)
+#### [NSS & RED-CROSS ACTIVITIES: AY: 2024-25](/p/nss-unit?ay=2024-25)
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
@@ -3974,7 +3976,7 @@ National Service Scheme provides the students an opportunity to understand the c
 | 13 | Namma Nadige Aroghyadedege<br>Awareness on Alzheimer’s disease | 12 September 2024 | NSS | [Link](/pdfs/nss/2024-25/10.-Namma-Nadige-Arogydedege.pdf) |
 | 14 | Inner wheel cancer detection camp | 28 & 29 August 2024 | Red-Cross | [Link](/pdfs/nss/2024-25/11.-Inner-wheel-cancer-detection-camp.pdf) |
 
-#### [NSS & RED-CROSS ACTIVITIES: AY: 2023-24](/p/nss-unit)
+#### [NSS & RED-CROSS ACTIVITIES: AY: 2023-24](/p/nss-unit?ay=2023-24)
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
@@ -3989,7 +3991,7 @@ National Service Scheme provides the students an opportunity to understand the c
 | 8 | Health Check-Up Camp | 05 Dec 2023 | Red-Cross | [Link](/pdfs/nss/2023-24/Health-check-up.pdf) |
 | 9 | Blood Donation Camp | 04 Dec 2023 | Red-Cross | [Link](/pdfs/nss/2023-24/Blood-donation.pdf) |
 
-#### [NSS & RED-CROSS ACTIVITIES: AY: 2022-23](/p/nss-unit)
+#### [NSS & RED-CROSS ACTIVITIES: AY: 2022-23](/p/nss-unit?ay=2022-23)
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
@@ -4010,7 +4012,7 @@ National Service Scheme provides the students an opportunity to understand the c
 | 14 | Global Hand washing Day | 15 Oct 2022 | NSS | [Link](/pdfs/nss/2022-23/Global-handwash-report.pdf) |
 | 15 | Traffic Management  during Dasara Festival | 28 Sep to 5 Oct 2022 | NSS | [Link](/pdfs/nss/2022-23/Traffic-management-report.pdf) |
 
-#### [NSS & RED-CROSS ACTIVITIES: AY: 2021-22](/p/nss-unit)
+#### [NSS & RED-CROSS ACTIVITIES: AY: 2021-22](/p/nss-unit?ay=2021-22)
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
@@ -4029,7 +4031,7 @@ National Service Scheme provides the students an opportunity to understand the c
 | 12 | Orientation Program by Youth for Seva | 23 Nov 2021 | NSS | [Link](/pdfs/nss/2021-22/12.-Youth-for-Seva-Orientation-Program.pdf) |
 | 13 | NSS Camp | 27 Sep to 1 Oct 2021 | NSS & Red-Cross | [Link](/pdfs/nss/2021-22/13.-NSS-Camp-at-Biligere-Hundi-Village.pdf) |
 
-#### [NSS & RED-CROSS ACTIVITIES: AY: 2020-21](/p/nss-unit)
+#### [NSS & RED-CROSS ACTIVITIES: AY: 2020-21](/p/nss-unit?ay=2020-21)
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
@@ -4039,7 +4041,7 @@ National Service Scheme provides the students an opportunity to understand the c
 | 3 | Covid Care and Covid Mitra | 16 May to 6 Jun 2022 | NSS | [Link](/pdfs/nss/2020-21/3.-Covid-care-report.pdf) |
 | 4 | Covid-19 RTPCR test for Students | 7 Jan 2021 | NSS | [Link](/pdfs/nss/2020-21/4.-Covid-19-RTPCR-Test-Drive.pdf) |
 
-#### [NSS & RED-CROSS ACTIVITIES: AY: 2019-20](/p/nss-unit)
+#### [NSS & RED-CROSS ACTIVITIES: AY: 2019-20](/p/nss-unit?ay=2019-20)
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
@@ -4050,7 +4052,7 @@ National Service Scheme provides the students an opportunity to understand the c
 | 4 | Swachh Bharath Abhiyan Awareness | 15 Oct 2019 | NSS | [Link](/pdfs/nss/2019-20/4.-Swachh-Bharath-Abhiyan-Awareness-Computer-Science-Department.pdf) |
 | 5 | Traffic Awareness and Traffic Rules | 20 Aug 2019 | NSS | [Link](/pdfs/nss/2019-20/5.-Traffic-awareness-and-traffic-rules.pdf) |
 
-#### [NSS & RED-CROSS ACTIVITIES: AY: 2018-19](/p/nss-unit)
+#### [NSS & RED-CROSS ACTIVITIES: AY: 2018-19](/p/nss-unit?ay=2018-19)
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
@@ -4060,7 +4062,7 @@ National Service Scheme provides the students an opportunity to understand the c
 | 3 | Marathon – Run for Hope | 24 Apr 2019 | NSS | [Link](/pdfs/nss/2018-19/3.-Run-for-Hope.pdf) |
 | 4 | Ayudh – Motivational Program | 16 Nov 2018 | NSS | [Link](/pdfs/nss/2018-19/4.-Ayudh.pdf) |
 
-#### [NSS & RED-CROSS ACTIVITIES: AY: 2017-18](/p/nss-unit)
+#### [NSS & RED-CROSS ACTIVITIES: AY: 2017-18](/p/nss-unit?ay=2017-18)
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |
@@ -4069,7 +4071,7 @@ National Service Scheme provides the students an opportunity to understand the c
 | 2 | Blood donation and Eye Check-up camp | 16 Mar 2018 | Red-Cross | [Link](/pdfs/nss/2017-18/2.-Voluntary-Blood-Donation-2.pdf) |
 | 3 | Swachhata Pakhwada | 7 Sep 2017 | NSS | [Link](/pdfs/nss/2017-18/3.-Swachh-Bharath-Abhiyan-Awareness-Computer-Science-Department.pdf) |
 
-#### [NSS & RED-CROSS ACTIVITIES: AY: 2016-17](/p/nss-unit)
+#### [NSS & RED-CROSS ACTIVITIES: AY: 2016-17](/p/nss-unit?ay=2016-17)
 
 |     |     |     |     |     |
 | --- | --- | --- | --- | --- |

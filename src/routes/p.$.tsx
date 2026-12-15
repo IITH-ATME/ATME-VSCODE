@@ -2001,6 +2001,45 @@ function RehostedPage() {
                   const escKey = key.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
                   const selfLink = `/p/${escKey}`;
 
+                  // Inside any accordion item, detect nested
+                  // `#### [Label](selfLink#hash)` or `(selfLink?query)` section
+                  // markers and turn them into a nested TabbedAccordion (used
+                  // e.g. for per-department Scholar detail PDFs under "Scholars
+                  // Details", and the per-year NSS activity tables under one
+                  // main item). Page-body overrides use the `?query` form,
+                  // because sanitizeMarkdown strips `#hash` heading links.
+                  const nestedHeadRe = new RegExp(
+                    `^#{2,6}\\s+\\[([^\\]]+)\\]\\(${selfLink}[#?][^)]+\\)\\s*$`,
+                    "gm",
+                  );
+                  const buildNestedContent = (body: string, prefix: string) => {
+                    const nm = [...body.matchAll(nestedHeadRe)];
+                    if (nm.length >= 2) {
+                      const nestedPreface = body.slice(0, nm[0].index ?? 0).trim();
+                      const nestedItems = nm.map((m, ni) => {
+                        const start = (m.index ?? 0) + m[0].length;
+                        const end = ni + 1 < nm.length ? (nm[ni + 1].index ?? body.length) : body.length;
+                        return { label: m[1].trim(), body: body.slice(start, end).trim() };
+                      });
+                      return (
+                        <>
+                          {nestedPreface && (
+                            <div>{renderMd(nestedPreface, `${prefix}-pre`)}</div>
+                          )}
+                          <TabbedAccordion
+                            items={nestedItems.map((nit, nii) => ({
+                              label: nit.label,
+                              content: nit.body ? (
+                                <div>{renderMd(nit.body, `${prefix}-n-${nii}`)}</div>
+                              ) : null,
+                            }))}
+                          />
+                        </>
+                      );
+                    }
+                    return body ? <div>{renderMd(body, prefix)}</div> : null;
+                  };
+
                   // Sectioned page: 3+ `#### [TITLE](selflink)` headings each
                   // followed by their own block (typically a table). The
                   // source site rendered these as tabs; we render them as a
@@ -2027,9 +2066,7 @@ function RehostedPage() {
                           <TabbedAccordion
                             items={items.map((it, ii) => ({
                               label: it.label,
-                              content: it.body ? (
-                                <div>{renderMd(it.body, `sec-${ii}`)}</div>
-                              ) : null,
+                              content: buildNestedContent(it.body, `sec-${ii}`),
                             }))}
                           />
                         </>
@@ -2056,41 +2093,6 @@ function RehostedPage() {
                         items.push({ label: m[1], body: stripped.slice(start, end).trim() });
                       });
                       const preface = stripped.slice(0, matches[0].index ?? 0).trim();
-                      // Inside any tab body, detect nested `#### [Label](selfLink#hash)`
-                      // section markers and turn them into a nested
-                      // TabbedAccordion (used e.g. for per-department Scholar
-                      // detail PDFs under "Scholars Details").
-                      const nestedHeadRe = new RegExp(
-                        `^#{2,6}\\s+\\[([^\\]]+)\\]\\(${selfLink}#[^)]+\\)\\s*$`,
-                        "gm",
-                      );
-                      const buildTabContent = (body: string, ii: number) => {
-                        const nm = [...body.matchAll(nestedHeadRe)];
-                        if (nm.length >= 2) {
-                          const nestedPreface = body.slice(0, nm[0].index ?? 0).trim();
-                          const nestedItems = nm.map((m, ni) => {
-                            const start = (m.index ?? 0) + m[0].length;
-                            const end = ni + 1 < nm.length ? (nm[ni + 1].index ?? body.length) : body.length;
-                            return { label: m[1].trim(), body: body.slice(start, end).trim() };
-                          });
-                          return (
-                            <>
-                              {nestedPreface && (
-                                <div>{renderMd(nestedPreface, `tab-${ii}-pre`)}</div>
-                              )}
-                              <TabbedAccordion
-                                items={nestedItems.map((nit, nii) => ({
-                                  label: nit.label,
-                                  content: nit.body ? (
-                                    <div>{renderMd(nit.body, `tab-${ii}-n-${nii}`)}</div>
-                                  ) : null,
-                                }))}
-                              />
-                            </>
-                          );
-                        }
-                        return body ? <div>{renderMd(body, `tab-${ii}`)}</div> : null;
-                      };
                       return (
                         <>
                           {preface && (
@@ -2099,7 +2101,7 @@ function RehostedPage() {
                           <TabbedAccordion
                             items={items.map((it, ii) => ({
                               label: it.label,
-                              content: buildTabContent(it.body, ii),
+                              content: buildNestedContent(it.body, `tab-${ii}`),
                             }))}
                           />
                         </>
