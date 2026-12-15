@@ -561,7 +561,14 @@ function RehostedPage() {
             const pdfCell = row.find((c) => pdfLinkRe.test(c))!;
             const m = pdfCell.match(pdfLinkRe)!;
             const nonPdfCells = row.filter((c) => c && !pdfLinkRe.test(c) && !/^[-:\s]+$/.test(c) && !/^\*?\*?\d+\.?\*?\*?$/.test(c.trim()));
-            const descCell = nonPdfCells.sort((a, b) => b.length - a.length)[0];
+            // Prefer the longest non-date cell, so a date like "26th November
+            // 2026" never wins over a shorter activity name.
+            const isDateCell = (c: string) =>
+              /^[\d\s&,.\-–stndrh]*\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?[\s,]+\d{4}$/i.test(
+                c.replace(/[*_`]/g, "").trim(),
+              );
+            const nonDateCells = nonPdfCells.filter((c) => !isDateCell(c));
+            const descCell = (nonDateCells.length ? nonDateCells : nonPdfCells).sort((a, b) => b.length - a.length)[0];
             const title = (descCell || m[1]).replace(/[*_`]/g, "").trim();
             items.push({ title, url: m[2] });
           }
