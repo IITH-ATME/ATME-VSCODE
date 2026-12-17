@@ -8,6 +8,8 @@ interface PopupEvent {
   date: string;
   poster: string;
   posterPdf: string;
+  /** Last day of the event (YYYY-MM-DD). The popup stops showing it after this day. */
+  endDate: string;
 }
 
 // Upcoming events shown on the home page popup. Thumbnails below the poster
@@ -18,16 +20,10 @@ const POSTER_RATIO = 1600 / 1131;
 const CHROME_PX = 225;
 const POPUP_EVENTS: PopupEvent[] = [
   {
-    slug: "tech-prayoga-2026",
-    title: "Tech Prayoga 2026",
-    date: "16.12.2026 · 9 AM onwards",
-    poster: "/images/events/tech-prayoga-2026-poster.jpg",
-    posterPdf: "/pdfs/events/Tech-Prayoga-2026-Poster.pdf",
-  },
-  {
     slug: "technovate-2026",
     title: "Technovate 2026",
     date: "16.12.2026 · 09:30 AM",
+    endDate: "2026-12-16",
     poster: "/images/events/technovate-2026-poster.jpg",
     posterPdf: "/pdfs/events/Technovate-2026-Poster.pdf",
   },
@@ -35,19 +31,33 @@ const POPUP_EVENTS: PopupEvent[] = [
     slug: "tech-avishkar-3-hackathon-2026",
     title: "Tech Avishkar 3.0",
     date: "17 & 18.12.2026 · 24 Hours",
+    endDate: "2026-12-18",
     poster: "/images/events/tech-avishkar-3-hackathon-2026-poster.jpg",
     posterPdf: "/images/events/tech-avishkar-3-hackathon-2026-poster.jpg",
   },
 ];
 
+// Today's date in the visitor's time zone, as YYYY-MM-DD.
+function todayIso(): string {
+  const d = new Date();
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
+
 export function EventsPopup() {
   const [open, setOpen] = useState(false);
   const [show, setShow] = useState(false);
   const [active, setActive] = useState(0);
+  const [events, setEvents] = useState<PopupEvent[]>([]);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
     if (window.location.pathname !== "/") return;
+    // Only upcoming or ongoing events; past events never pop up.
+    const today = todayIso();
+    const upcoming = POPUP_EVENTS.filter((e) => e.endDate >= today);
+    if (upcoming.length === 0) return;
+    setEvents(upcoming);
     const t = setTimeout(() => {
       setOpen(true);
       requestAnimationFrame(() => setShow(true));
@@ -66,10 +76,10 @@ export function EventsPopup() {
     return () => window.removeEventListener("keydown", onKey);
   }, [open]);
 
-  if (!open) return null;
+  if (!open || events.length === 0) return null;
 
   function go(step: number) {
-    setActive((i) => (i + step + POPUP_EVENTS.length) % POPUP_EVENTS.length);
+    setActive((i) => (i + step + events.length) % events.length);
   }
 
   function close() {
@@ -77,8 +87,8 @@ export function EventsPopup() {
     setTimeout(() => setOpen(false), 250);
   }
 
-  const ev = POPUP_EVENTS[active];
-  const many = POPUP_EVENTS.length > 1;
+  const ev = events[active];
+  const many = events.length > 1;
 
   return (
     <div
@@ -159,9 +169,9 @@ export function EventsPopup() {
         {many && (
           <div
             className="grid gap-2 border-t border-border bg-[#129199]/5 p-2"
-            style={{ gridTemplateColumns: `repeat(${POPUP_EVENTS.length}, minmax(0, 1fr))` }}
+            style={{ gridTemplateColumns: `repeat(${events.length}, minmax(0, 1fr))` }}
           >
-            {POPUP_EVENTS.map((e, i) => (
+            {events.map((e, i) => (
               <button
                 key={e.slug}
                 type="button"
@@ -172,10 +182,10 @@ export function EventsPopup() {
                   i === active ? "border-[#f5c518] shadow-md" : "border-transparent opacity-70 hover:opacity-100"
                 }`}
               >
-                <img src={e.poster} alt="" className={`h-11 w-8 shrink-0 rounded object-cover ${POPUP_EVENTS.length > 2 ? "hidden @sm:block" : ""}`} loading="eager" />
+                <img src={e.poster} alt="" className={`h-11 w-8 shrink-0 rounded object-cover ${events.length > 2 ? "hidden @sm:block" : ""}`} loading="eager" />
                 <span className="min-w-0">
                   <span className="line-clamp-2 @sm:text-xs text-[11px] font-semibold leading-tight text-foreground">{e.title}</span>
-                  {POPUP_EVENTS.length <= 2 && (
+                  {events.length <= 2 && (
                     <span className="hidden @sm:block truncate text-[10px] text-muted-foreground">{e.date}</span>
                   )}
                 </span>
